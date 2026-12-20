@@ -1,0 +1,97 @@
+{
+ "n_years": 3,
+ "rayon_m": 1.0,
+ "taches_par_annee": {
+  "2017": 152592,
+  "2020": 244583,
+  "2023": 286100
+ },
+ "presence_taches": {
+  "2017": {
+   "1 an(s)": 64876,
+   "2 an(s)": 25515,
+   "3 an(s)": 62201
+  },
+  "2020": {
+   "1 an(s)": 113897,
+   "2 an(s)": 68551,
+   "3 an(s)": 62135
+  },
+  "2023": {
+   "1 an(s)": 153095,
+   "2 an(s)": 70564,
+   "3 an(s)": 62441
+  }
+ },
+ "presence_taches_score_0.6": {
+  "2017": {
+   "1 an(s)": 7,
+   "2 an(s)": 9,
+   "3 an(s)": 31
+  },
+  "2020": {
+   "1 an(s)": 17,
+   "2 an(s)": 16,
+   "3 an(s)": 73
+  },
+  "2023": {
+   "1 an(s)": 42,
+   "2 an(s)": 38,
+   "3 an(s)": 264
+  }
+ },
+ "changements_objets": {
+  "2017": {
+   "total": 9142,
+   "une_seule_annee": 2319,
+   "absent_d_une_seule_autre": 6823
+  },
+  "2020": {
+   "total": 11073,
+   "une_seule_annee": 2097,
+   "absent_d_une_seule_autre": 8976
+  },
+  "2023": {
+   "total": 14727,
+   "une_seule_annee": 3091,
+   "absent_d_une_seule_autre": 11636
+  }
+ },
+ "couleur_statut": {
+  "2017": {
+   "incertain": 297,
+   "une_seule_annee": 37,
+   "persistant": 11,
+   "partiel": 6
+  },
+  "2020": {
+   "incertain": 42,
+   "une_seule_annee": 26,
+   "persistant": 5,
+   "partiel": 1
+  },
+  "2023": {
+   "incertain": 225,
+   "une_seule_annee": 60,
+   "persistant": 13,
+   "partiel": 12
+  }
+ },
+ "couleur_teinte": {
+  "2017": {
+   "orange": 212,
+   "bleu": 104,
+   "rouge": 35
+  },
+  "2020": {
+   "rouge": 27,
+   "orange": 24,
+   "bleu": 23
+  },
+  "2023": {
+   "bleu": 229,
+   "orange": 44,
+   "rouge": 37
+  }
+ }
+}

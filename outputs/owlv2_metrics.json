@@ -1,0 +1,187 @@
+{
+ "n_scored": 1004,
+ "n_labeled": 949,
+ "n_animal": 7,
+ "status": "mesuré",
+ "par_requete": {
+  "sheep": {
+   "n": 949,
+   "n_pos": 7,
+   "tp": 0,
+   "fp": 1,
+   "fn": 7,
+   "precision": 0.0,
+   "precision_ic95": [
+    0.0,
+    0.793
+   ],
+   "recall": 0.0,
+   "recall_ic95": [
+    0.0,
+    0.354
+   ],
+   "average_precision": 0.065,
+   "score_moyen_animaux": 0.004,
+   "score_moyen_non_animaux": 0.0
+  },
+  "cow": {
+   "n": 949,
+   "n_pos": 7,
+   "tp": 0,
+   "fp": 1,
+   "fn": 7,
+   "precision": 0.0,
+   "precision_ic95": [
+    0.0,
+    0.793
+   ],
+   "recall": 0.0,
+   "recall_ic95": [
+    0.0,
+    0.354
+   ],
+   "average_precision": 0.007,
+   "score_moyen_animaux": 0.0,
+   "score_moyen_non_animaux": 0.0
+  },
+  "goat": {
+   "n": 949,
+   "n_pos": 7,
+   "tp": 0,
+   "fp": 2,
+   "fn": 7,
+   "precision": 0.0,
+   "precision_ic95": [
+    0.0,
+    0.658
+   ],
+   "recall": 0.0,
+   "recall_ic95": [
+    0.0,
+    0.354
+   ],
+   "average_precision": 0.007,
+   "score_moyen_animaux": 0.0,
+   "score_moyen_non_animaux": 0.001
+  },
+  "animal": {
+   "n": 949,
+   "n_pos": 7,
+   "tp": 0,
+   "fp": 16,
+   "fn": 7,
+   "precision": 0.0,
+   "precision_ic95": [
+    0.0,
+    0.194
+   ],
+   "recall": 0.0,
+   "recall_ic95": [
+    0.0,
+    0.354
+   ],
+   "average_precision": 0.006,
+   "score_moyen_animaux": 0.0,
+   "score_moyen_non_animaux": 0.006
+  },
+  "an aerial photo of a sheep": {
+   "n": 949,
+   "n_pos": 7,
+   "tp": 0,
+   "fp": 8,
+   "fn": 7,
+   "precision": 0.0,
+   "precision_ic95": [
+    0.0,
+    0.324
+   ],
+   "recall": 0.0,
+   "recall_ic95": [
+    0.0,
+    0.354
+   ],
+   "average_precision": 0.028,
+   "score_moyen_animaux": 0.027,
+   "score_moyen_non_animaux": 0.012
+  },
+  "an aerial photo of a cow": {
+   "n": 949,
+   "n_pos": 7,
+   "tp": 1,
+   "fp": 25,
+   "fn": 6,
+   "precision": 0.038,
+   "precision_ic95": [
+    0.007,
+    0.189
+   ],
+   "recall": 0.143,
+   "recall_ic95": [
+    0.026,
+    0.513
+   ],
+   "average_precision": 0.032,
+   "score_moyen_animaux": 0.04,
+   "score_moyen_non_animaux": 0.012
+  },
+  "a person": {
+   "n": 949,
+   "n_pos": 7,
+   "tp": 1,
+   "fp": 57,
+   "fn": 6,
+   "precision": 0.017,
+   "precision_ic95": [
+    0.003,
+    0.091
+   ],
+   "recall": 0.143,
+   "recall_ic95": [
+    0.026,
+    0.513
+   ],
+   "average_precision": 0.017,
+   "score_moyen_animaux": 0.031,
+   "score_moyen_non_animaux": 0.016
+  }
+ },
+ "n_personne": 79,
+ "personne_a_person": {
+  "n": 949,
+  "n_pos": 79,
+  "tp": 30,
+  "fp": 28,
+  "fn": 49,
+  "precision": 0.517,
+  "precision_ic95": [
+   0.392,
+   0.641
+  ],
+  "recall": 0.38,
+  "recall_ic95": [
+   0.281,
+   0.49
+  ],
+  "average_precision": 0.431,
+  "score_moyen_personnes": 0.086,
+  "score_moyen_autres": 0.01
+ },
+ "score_max_par_requete": {
+  "sheep": 0.145,
+  "cow": 0.162,
+  "goat": 0.323,
+  "animal": 0.391,
+  "an aerial photo of a sheep": 0.33,
+  "an aerial photo of a cow": 0.497,
+  "a person": 0.322
+ },
+ "n_au_dessus_0.1": {
+  "sheep": 1,
+  "cow": 1,
+  "goat": 2,
+  "animal": 18,
+  "an aerial photo of a sheep": 9,
+  "an aerial photo of a cow": 26,
+  "a person": 58
+ }
+}

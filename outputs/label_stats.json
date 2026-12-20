@@ -1,0 +1,354 @@
+{
+ "n_labels": 1004,
+ "provenance": {
+  "ia_consensus": 927,
+  "ia_arbitrage": 69,
+  "ia_desaccord": 8
+ },
+ "labels": {
+  "pas_animal": 738,
+  "objet": 125,
+  "personne": 79,
+  "incertain": 55,
+  "animal": 7
+ },
+ "labels_par_annee": {
+  "2017": {
+   "pas_animal": 281,
+   "objet": 29,
+   "personne": 21,
+   "incertain": 12,
+   "animal": 2
+  },
+  "2020": {
+   "pas_animal": 133,
+   "objet": 45,
+   "personne": 19,
+   "incertain": 13,
+   "animal": 2
+  },
+  "2023": {
+   "pas_animal": 324,
+   "objet": 51,
+   "personne": 39,
+   "incertain": 30,
+   "animal": 3
+  }
+ },
+ "labels_par_rubrique": {
+  "blob_aleatoire": {
+   "pas_animal": 60
+  },
+  "blob_aleatoire_2017": {
+   "pas_animal": 30
+  },
+  "blob_top": {
+   "pas_animal": 67,
+   "objet": 5,
+   "personne": 3,
+   "incertain": 3,
+   "animal": 2
+  },
+  "blob_top_2017": {
+   "pas_animal": 38,
+   "personne": 2
+  },
+  "changement_aleatoire": {
+   "pas_animal": 34,
+   "objet": 3,
+   "incertain": 2,
+   "personne": 1
+  },
+  "changement_top": {
+   "pas_animal": 56,
+   "personne": 9,
+   "incertain": 7,
+   "objet": 7,
+   "animal": 1
+  },
+  "changement_type_mouton": {
+   "pas_animal": 54,
+   "incertain": 17,
+   "objet": 8,
+   "personne": 5,
+   "animal": 1
+  },
+  "changement_type_mouton_2017": {
+   "pas_animal": 43,
+   "animal": 2,
+   "incertain": 2,
+   "objet": 1,
+   "personne": 1
+  },
+  "couleur_bleu_aleatoire": {
+   "pas_animal": 119,
+   "objet": 20,
+   "personne": 2,
+   "incertain": 1
+  },
+  "couleur_orange": {
+   "pas_animal": 92,
+   "objet": 27,
+   "incertain": 6,
+   "personne": 3
+  },
+  "couleur_rouge": {
+   "objet": 53,
+   "personne": 44,
+   "incertain": 2
+  },
+  "grappe_qui_change": {
+   "pas_animal": 54,
+   "incertain": 7,
+   "animal": 1
+  },
+  "grappe_qui_change_2017": {
+   "pas_animal": 9,
+   "incertain": 1
+  },
+  "une_seule_annee_aleatoire_2017": {
+   "pas_animal": 35,
+   "incertain": 3,
+   "personne": 1
+  },
+  "une_seule_annee_top_2017": {
+   "pas_animal": 47,
+   "personne": 8,
+   "incertain": 4,
+   "objet": 1
+  }
+ },
+ "labels_par_source": {
+  "blob": {
+   "pas_animal": 195,
+   "personne": 5,
+   "objet": 5,
+   "incertain": 3,
+   "animal": 2
+  },
+  "changement": {
+   "pas_animal": 332,
+   "incertain": 43,
+   "personne": 25,
+   "objet": 20,
+   "animal": 5
+  },
+  "couleur": {
+   "pas_animal": 211,
+   "objet": 100,
+   "personne": 49,
+   "incertain": 9
+  }
+ },
+ "precision_couleur": {
+  "2017|bleu": {
+   "n": 22,
+   "n_tranchees": 22,
+   "n_incertain": 0,
+   "personne": 0,
+   "objet": 0,
+   "animal": 0,
+   "pas_animal": 22,
+   "precision": 0.0,
+   "ic95": [
+    0.0,
+    0.149
+   ]
+  },
+  "2017|orange": {
+   "n": 60,
+   "n_tranchees": 60,
+   "n_incertain": 0,
+   "personne": 0,
+   "objet": 3,
+   "animal": 0,
+   "pas_animal": 57,
+   "precision": 0.05,
+   "ic95": [
+    0.017,
+    0.137
+   ]
+  },
+  "2017|rouge": {
+   "n": 35,
+   "n_tranchees": 33,
+   "n_incertain": 2,
+   "personne": 9,
+   "objet": 24,
+   "animal": 0,
+   "pas_animal": 0,
+   "precision": 1.0,
+   "ic95": [
+    0.896,
+    1.0
+   ]
+  },
+  "2020|bleu": {
+   "n": 11,
+   "n_tranchees": 10,
+   "n_incertain": 1,
+   "personne": 0,
+   "objet": 8,
+   "animal": 0,
+   "pas_animal": 2,
+   "precision": 0.8,
+   "ic95": [
+    0.49,
+    0.943
+   ]
+  },
+  "2020|orange": {
+   "n": 24,
+   "n_tranchees": 21,
+   "n_incertain": 3,
+   "personne": 1,
+   "objet": 10,
+   "animal": 0,
+   "pas_animal": 10,
+   "precision": 0.524,
+   "ic95": [
+    0.324,
+    0.717
+   ]
+  },
+  "2020|rouge": {
+   "n": 27,
+   "n_tranchees": 27,
+   "n_incertain": 0,
+   "personne": 11,
+   "objet": 16,
+   "animal": 0,
+   "pas_animal": 0,
+   "precision": 1.0,
+   "ic95": [
+    0.875,
+    1.0
+   ]
+  },
+  "2023|bleu": {
+   "n": 109,
+   "n_tranchees": 109,
+   "n_incertain": 0,
+   "personne": 2,
+   "objet": 12,
+   "animal": 0,
+   "pas_animal": 95,
+   "precision": 0.128,
+   "ic95": [
+    0.078,
+    0.204
+   ]
+  },
+  "2023|orange": {
+   "n": 44,
+   "n_tranchees": 41,
+   "n_incertain": 3,
+   "personne": 2,
+   "objet": 14,
+   "animal": 0,
+   "pas_animal": 25,
+   "precision": 0.39,
+   "ic95": [
+    0.257,
+    0.543
+   ]
+  },
+  "2023|rouge": {
+   "n": 37,
+   "n_tranchees": 37,
+   "n_incertain": 0,
+   "personne": 24,
+   "objet": 13,
+   "animal": 0,
+   "pas_animal": 0,
+   "precision": 1.0,
+   "ic95": [
+    0.906,
+    1.0
+   ]
+  },
+  "toutes|bleu": {
+   "n_tranchees": 141,
+   "vrais": 22,
+   "precision": 0.156,
+   "ic95": [
+    0.105,
+    0.225
+   ]
+  },
+  "toutes|orange": {
+   "n_tranchees": 122,
+   "vrais": 30,
+   "precision": 0.246,
+   "ic95": [
+    0.178,
+    0.329
+   ]
+  },
+  "toutes|rouge": {
+   "n_tranchees": 97,
+   "vrais": 97,
+   "precision": 1.0,
+   "ic95": [
+    0.962,
+    1.0
+   ]
+  }
+ },
+ "couleur_par_statut": {
+  "incertain": {
+   "pas_animal": 176,
+   "objet": 56,
+   "personne": 16,
+   "incertain": 7
+  },
+  "partiel": {
+   "pas_animal": 6,
+   "personne": 4,
+   "objet": 4
+  },
+  "persistant": {
+   "pas_animal": 13,
+   "objet": 10,
+   "personne": 1
+  },
+  "une_seule_annee": {
+   "objet": 30,
+   "personne": 28,
+   "pas_animal": 16,
+   "incertain": 2
+  }
+ },
+ "changement_une_seule_annee": {
+  "False": {
+   "pas_animal": 156,
+   "incertain": 13,
+   "objet": 9,
+   "personne": 6,
+   "animal": 2
+  },
+  "True": {
+   "pas_animal": 176,
+   "incertain": 30,
+   "personne": 19,
+   "objet": 11,
+   "animal": 3
+  }
+ },
+ "confirmes": {
+  "animal|2017": 2,
+  "animal|2020": 2,
+  "animal|2023": 3,
+  "objet|2017": 29,
+  "objet|2020": 45,
+  "objet|2023": 51,
+  "personne|2017": 21,
+  "personne|2020": 19,
+  "personne|2023": 39
+ },
+ "animaux_par_km2_borne_basse": {
+  "2017": 0.1,
+  "2020": 0.1,
+  "2023": 0.15
+ }
+}
