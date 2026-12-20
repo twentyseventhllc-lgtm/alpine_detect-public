@@ -1,0 +1,110 @@
+length_m                                               0.50   0.75   1.00   1.25   1.50   2.00   2.50   3.00
+detector background          color                                                                          
+blob     alpage (Riffelberg) blanc (mouton)             9.0   38.0   43.0   54.0   79.0   84.0   88.0   90.0
+                             bleu                       8.0   29.0   46.0   63.0   67.0   88.0   89.0   71.0
+                             brun (chamois/bouquetin)   2.0    8.0   24.0   31.0   53.0   60.0   60.0   66.0
+                             noir (vache d'Hérens)     16.0   63.0   87.0   86.0   93.0   92.0   98.0   96.0
+                             orange                     0.0    2.0   21.0   28.0   33.0   61.0   70.0   61.0
+                             rouge                      0.0   18.0   44.0   61.0   69.0   62.0   74.0   60.0
+         glacier             blanc (mouton)             0.0    2.0   36.0   44.0   76.0   62.0   79.0   73.0
+                             bleu                      12.0   33.0   36.0   45.0   55.0   54.0   45.0   52.0
+                             brun (chamois/bouquetin)   0.0    6.0   11.0   14.0   20.0   38.0   44.0   28.0
+                             noir (vache d'Hérens)      6.0   37.0   48.0   61.0   70.0   65.0   72.0   80.0
+                             orange                     0.0    0.0    2.0    9.0   11.0   28.0   38.0   38.0
+                             rouge                      4.0    6.0   15.0   29.0   42.0   36.0   37.0   41.0
+         moraine             blanc (mouton)            10.0   23.0   33.0   40.0   62.0   60.0   72.0   76.0
+                             bleu                      32.0   69.0   74.0   86.0   85.0   92.0   73.0   84.0
+                             brun (chamois/bouquetin)  22.0   66.0   66.0   72.0   74.0   82.0   82.0   72.0
+                             noir (vache d'Hérens)     51.0   71.0   89.0   80.0   85.0   84.0   88.0   86.0
+                             orange                    15.0   22.0   57.0   61.0   57.0   71.0   64.0   63.0
+                             rouge                     34.0   61.0   73.0   73.0   90.0   83.0   74.0   71.0
+         prairie             blanc (mouton)             9.0   29.0   48.0   59.0   73.0   76.0   82.0   79.0
+                             bleu                      18.0   39.0   60.0   51.0   61.0   77.0   52.0   70.0
+                             brun (chamois/bouquetin)   5.0   14.0   26.0   43.0   39.0   50.0   47.0   44.0
+                             noir (vache d'Hérens)     26.0   46.0   61.0   72.0   73.0   76.0   64.0   65.0
+                             orange                     5.0    7.0   12.0   32.0   41.0   56.0   61.0   42.0
+                             rouge                      4.0   30.0   47.0   43.0   47.0   60.0   63.0   52.0
+couleur  alpage (Riffelberg) blanc (mouton)             0.0    0.0    0.0    0.0    0.0    0.0    2.0    2.0
+                             bleu                      13.0   87.0   98.0  100.0  100.0  100.0  100.0  100.0
+                             brun (chamois/bouquetin)   0.0    0.0    0.0    0.0    3.0   10.0   13.0   16.0
+                             noir (vache d'Hérens)      0.0    0.0    0.0    0.0    0.0    0.0    0.0    2.0
+                             orange                     0.0   56.0   86.0  100.0  100.0  100.0  100.0  100.0
+                             rouge                      6.0   72.0  100.0  100.0  100.0  100.0  100.0  100.0
+         glacier             blanc (mouton)             0.0    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+                             bleu                      24.0   92.0   96.0  100.0  100.0  100.0  100.0  100.0
+                             brun (chamois/bouquetin)   0.0    0.0    2.0    5.0   30.0   59.0   64.0   78.0
+                             noir (vache d'Hérens)      0.0    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+                             orange                    14.0   93.0   93.0  100.0  100.0  100.0  100.0  100.0
+                             rouge                      9.0   88.0  100.0  100.0  100.0  100.0  100.0  100.0
+         moraine             blanc (mouton)             0.0    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+                             bleu                      13.0  100.0  100.0  100.0  100.0   98.0  100.0   97.0
+                             brun (chamois/bouquetin)   0.0    0.0    0.0   28.0   62.0   90.0   94.0   85.0
+                             noir (vache d'Hérens)      0.0    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+                             orange                    30.0   98.0  100.0  100.0  100.0  100.0  100.0  100.0
+                             rouge                     17.0   94.0  100.0  100.0  100.0  100.0  100.0  100.0
+         prairie             blanc (mouton)             0.0    0.0    0.0    0.0    0.0    0.0    0.0    0.0
+                             bleu                      24.0   87.0   95.0  100.0  100.0  100.0  100.0  100.0
+                             brun (chamois/bouquetin)   0.0    0.0    0.0    0.0    3.0    3.0    6.0   12.0
+                             noir (vache d'Hérens)      0.0    0.0    0.0    0.0    0.0    0.0    0.0    6.0
+                             orange                     3.0   74.0   91.0  100.0   97.0  100.0  100.0  100.0
+                             rouge                      4.0   82.0   94.0   98.0   97.0  100.0  100.0  100.0
+                                                       taille_min_90pct_m
+detector background          color                                       
+blob     alpage (Riffelberg) blanc (mouton)                          3.00
+                             bleu                                     NaN
+                             brun (chamois/bouquetin)                 NaN
+                             noir (vache d'Hérens)                   1.50
+                             orange                                   NaN
+                             rouge                                    NaN
+         glacier             blanc (mouton)                           NaN
+                             bleu                                     NaN
+                             brun (chamois/bouquetin)                 NaN
+                             noir (vache d'Hérens)                    NaN
+                             orange                                   NaN
+                             rouge                                    NaN
+         moraine             blanc (mouton)                           NaN
+                             bleu                                     NaN
+                             brun (chamois/bouquetin)                 NaN
+                             noir (vache d'Hérens)                    NaN
+                             orange                                   NaN
+                             rouge                                    NaN
+         prairie             blanc (mouton)                           NaN
+                             bleu                                     NaN
+                             brun (chamois/bouquetin)                 NaN
+                             noir (vache d'Hérens)                    NaN
+                             orange                                   NaN
+                             rouge                                    NaN
+couleur  alpage (Riffelberg) blanc (mouton)                           NaN
+                             bleu                                    1.00
+                             brun (chamois/bouquetin)                 NaN
+                             noir (vache d'Hérens)                    NaN
+                             orange                                  1.25
+                             rouge                                   1.00
+         glacier             blanc (mouton)                           NaN
+                             bleu                                    0.75
+                             brun (chamois/bouquetin)                 NaN
+                             noir (vache d'Hérens)                    NaN
+                             orange                                  0.75
+                             rouge                                   1.00
+         moraine             blanc (mouton)                           NaN
+                             bleu                                    0.75
+                             brun (chamois/bouquetin)                 NaN
+                             noir (vache d'Hérens)                    NaN
+                             orange                                  0.75
+                             rouge                                   0.75
+         prairie             blanc (mouton)                           NaN
+                             bleu                                    1.00
+                             brun (chamois/bouquetin)                 NaN
+                             noir (vache d'Hérens)                    NaN
+                             orange                                  1.00
+                             rouge                                   1.00
+Candidats par hectare sur fond sans objet injecté :
+ detector  background         
+blob      alpage (Riffelberg)    254.0
+          glacier                282.0
+          moraine                192.0
+          prairie                159.0
+couleur   alpage (Riffelberg)      1.0
+          glacier                  8.0
+          moraine                 11.0
+          prairie                  2.0

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Étiquetage : animaux sur SWISSIMAGE</title>
+<style>
+  :root { --bg:#f4f2ee; --ink:#1d1d1b; --mute:#6b6a66; --line:#d9d5cc; --animal:#1f7a3a; --non:#9a3324; --pers:#1f4f9a; --unc:#8a6d1d; --focus:#c2187c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.4 -apple-system, "Helvetica Neue", sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; z-index:5; background:#fffdf8; border-bottom:1px solid var(--line); padding:10px 18px; display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0; font-weight:650; }
+  .stat { color:var(--mute); }
+  .stat b { color:var(--ink); }
+  .pill { border:1px solid var(--line); background:#fff; border-radius:16px; padding:4px 10px; cursor:pointer; font:inherit; }
+  .pill.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  #save { margin-left:auto; font-size:12px; }
+  #save.ok { color:var(--animal); } #save.err { color:var(--non); font-weight:600; }
+  .help { font-size:12px; color:var(--mute); padding:6px 18px; }
+  kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 4px; background:#fff; font-size:11px; }
+  main { display:grid; grid-template-columns:1fr; gap:14px; padding:14px 18px 80px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:8px; outline:none; }
+  .card.focus { border-color:var(--focus); box-shadow:0 0 0 2px var(--focus); }
+  .card img { display:block; max-width:100%; height:auto; image-rendering:auto; background:#ddd; }
+  .meta { font-size:12px; color:var(--mute); margin:6px 0; display:flex; gap:10px; flex-wrap:wrap; }
+  .meta a { color:var(--pers); }
+  .btns { display:flex; gap:8px; }
+  .btns button { flex:1; font:inherit; padding:7px 0; border-radius:6px; border:1px solid var(--line); background:#faf9f6; cursor:pointer; }
+  .btns button[data-l=animal].sel { background:var(--animal); color:#fff; border-color:var(--animal); }
+  .btns button[data-l=pas_animal].sel { background:var(--non); color:#fff; border-color:var(--non); }
+  .btns button[data-l=personne].sel { background:var(--pers); color:#fff; border-color:var(--pers); }
+  .btns button[data-l=objet].sel { background:#b8560f; color:#fff; border-color:#b8560f; }
+  .btns button[data-l=incertain].sel { background:var(--unc); color:#fff; border-color:var(--unc); }
+  .legend { font-size:11px; color:var(--mute); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Animal / pas animal</h1>
+  <span class="stat">étiquetés <b id="nDone">0</b> / <b id="nAll">0</b></span>
+  <span class="stat">animal <b id="cA">0</b> · pas animal <b id="cN">0</b> · personne <b id="cP">0</b> · objet <b id="cO">0</b> · incertain <b id="cU">0</b></span>
+  <button class="pill on" id="fTodo">À faire</button>
+  <button class="pill" id="fAll">Tous</button>
+  <button class="pill" id="export">Exporter CSV</button>
+  <span id="save" class="stat">…</span>
+</header>
+<div class="help">
+  Chaque bandeau : <b>contexte 25,6 m</b> de l'année du candidat (repère magenta au centre) · puis <b>zoom 9,6 m au même endroit pour chaque année</b> (l'année du candidat en magenta).
+  Clavier : <kbd>A</kbd> animal · <kbd>N</kbd> pas animal · <kbd>P</kbd> personne · <kbd>O</kbd> objet humain (matériel, tente, bâche, véhicule, parasol…) · <kbd>U</kbd> incertain · <kbd>J</kbd>/<kbd>K</kbd> suivant/précédent · <kbd>M</kbd> ouvrir la carte.
+  Pour le classifieur, seule la case « animal » compte comme positive. « Personne » et « objet » comptent comme négatifs pour les animaux, mais servent à mesurer le détecteur couleur. « Incertain » est ignoré.
+</div>
+<main id="grid"></main>
+<script>
+const LBL = { a:"animal", n:"pas_animal", p:"personne", o:"objet", u:"incertain" };
+let items = [], labels = {}, onlyTodo = true, focusIdx = 0, serverOK = true;
+const grid = document.getElementById("grid");
+
+async function load() {
+  items = await (await fetch("candidates.json")).json();
+  try {
+    const r = await fetch("/api/labels"); if (!r.ok) throw 0;
+    labels = await r.json(); setSave("enregistrement : labels/labels.csv", "ok");
+  } catch (e) {
+    serverOK = false;
+    labels = JSON.parse(localStorage.getItem("labels") || "{}");
+    setSave("serveur absent : étiquettes gardées dans le navigateur, utiliser « Exporter CSV »", "err");
+  }
+  render();
+}
+function setSave(t, c) { const s = document.getElementById("save"); s.textContent = t; s.className = "stat " + c; }
+function visible() { return items.filter(it => !onlyTodo || !labels[it.id]); }
+function render() {
+  const vis = visible();
+  grid.innerHTML = "";
+  vis.forEach((it, i) => {
+    const c = document.createElement("div");
+    c.className = "card"; c.tabIndex = 0; c.dataset.id = it.id;
+    c.innerHTML = `<img loading="lazy" src="../chips/${it.id}.jpg" alt="${it.id}">
+      <div class="meta"><span>${it.source} · ${it.year}${it.other_year ? " (vs " + it.other_year + ")" : ""}</span>
+      <span>carreau ${it.tile}</span><span>score ${it.score}</span><span>E ${it.E} N ${it.N}</span>
+      <a href="${it.map}" target="_blank">map.geo.admin.ch</a><span class="legend">${it.queue}</span></div>
+      <div class="btns">${Object.entries(LBL).map(([k, l]) =>
+        `<button data-l="${l}" class="${labels[it.id] === l ? "sel" : ""}">${l.replace("_", " ")} (${k.toUpperCase()})</button>`).join("")}</div>`;
+    c.querySelectorAll("button").forEach(b => b.onclick = () => { focusIdx = i; setLabel(it.id, b.dataset.l); });
+    c.onclick = (ev) => { if (ev.target.tagName !== "BUTTON" && ev.target.tagName !== "A") { focusIdx = i; focus(); } };
+    grid.appendChild(c);
+  });
+  counts(); focusIdx = Math.min(focusIdx, vis.length - 1); focus(false);
+}
+function counts() {
+  const v = Object.values(labels);
+  document.getElementById("nDone").textContent = items.filter(it => labels[it.id]).length;
+  document.getElementById("nAll").textContent = items.length;
+  document.getElementById("cA").textContent = v.filter(x => x === "animal").length;
+  document.getElementById("cN").textContent = v.filter(x => x === "pas_animal").length;
+  document.getElementById("cP").textContent = v.filter(x => x === "personne").length;
+  document.getElementById("cO").textContent = v.filter(x => x === "objet").length;
+  document.getElementById("cU").textContent = v.filter(x => x === "incertain").length;
+}
+function focus(scroll = true) {
+  const cards = grid.querySelectorAll(".card");
+  cards.forEach(c => c.classList.remove("focus"));
+  const c = cards[focusIdx]; if (!c) return;
+  c.classList.add("focus"); if (scroll) c.scrollIntoView({ block: "center", behavior: "smooth" });
+}
+async function setLabel(id, l) {
+  labels[id] = l;
+  localStorage.setItem("labels", JSON.stringify(labels));
+  if (serverOK) {
+    try {
+      const r = await fetch("/api/label", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, label: l }) });
+      if (!r.ok) throw 0; setSave("enregistré : " + id + " → " + l, "ok");
+    } catch (e) { serverOK = false; setSave("échec d'écriture sur le serveur : étiquettes gardées dans le navigateur, exporter en CSV", "err"); }
+  }
+  const card = grid.querySelector(`.card[data-id="${id}"]`);
+  card.querySelectorAll("button").forEach(b => b.classList.toggle("sel", b.dataset.l === l));
+  counts();
+  if (onlyTodo) { card.style.opacity = .35; }
+  focusIdx = Math.min(focusIdx + 1, grid.querySelectorAll(".card").length - 1); focus();
+}
+document.addEventListener("keydown", (ev) => {
+  const vis = visible(), cards = grid.querySelectorAll(".card"); const c = cards[focusIdx]; if (!c) return;
+  const k = ev.key.toLowerCase();
+  if (LBL[k]) { setLabel(c.dataset.id, LBL[k]); ev.preventDefault(); }
+  else if (k === "j" || k === "arrowdown") { focusIdx = Math.min(focusIdx + 1, cards.length - 1); focus(); ev.preventDefault(); }
+  else if (k === "k" || k === "arrowup") { focusIdx = Math.max(focusIdx - 1, 0); focus(); ev.preventDefault(); }
+  else if (k === "m") { window.open(c.querySelector("a").href, "_blank"); }
+});
+document.getElementById("fTodo").onclick = () => { onlyTodo = true; focusIdx = 0; toggle(); render(); };
+document.getElementById("fAll").onclick = () => { onlyTodo = false; focusIdx = 0; toggle(); render(); };
+function toggle() { document.getElementById("fTodo").classList.toggle("on", onlyTodo); document.getElementById("fAll").classList.toggle("on", !onlyTodo); }
+document.getElementById("export").onclick = () => {
+  const rows = ["id,label"].concat(Object.entries(labels).map(([i, l]) => i + "," + l));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([rows.join("\n") + "\n"], { type: "text/csv" }));
+  a.download = "labels_export.csv"; a.click();
+};
+load();
+</script>
+</body>
+</html>

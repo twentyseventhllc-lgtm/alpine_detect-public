@@ -1,0 +1,20 @@
+2623-1091  blobs={2020: 11252, 2023: 11145}  changements={2023: 367, 2020: 310}  soleil={2020: 147.7, 2023: 166.2}  (76s)
+2623-1092  blobs={2020: 8799, 2023: 12756}  changements={2023: 521, 2020: 327}  soleil={2020: 129.7, 2023: 157.3}  (78s)
+2623-1093  blobs={2020: 8368, 2023: 9894}  changements={2023: 462, 2020: 308}  soleil={2020: 141.4, 2023: 163.3}  (78s)
+2623-1094  blobs={2020: 4962, 2023: 5984}  changements={2023: 785, 2020: 693}  soleil={2020: None, 2023: None}  (78s)
+2624-1091  blobs={2020: 16476, 2023: 17826}  changements={2020: 265, 2023: 198}  soleil={2020: 146.7, 2023: 159.0}  (140s)
+2624-1092  blobs={2020: 12633, 2023: 16677}  changements={2023: 541, 2020: 333}  soleil={2020: 137.0, 2023: 164.4}  (140s)
+2624-1093  blobs={2020: 14131, 2023: 15345}  changements={2023: 652, 2020: 537}  soleil={2020: 145.6, 2023: 162.4}  (140s)
+2624-1094  blobs={2020: 10442, 2023: 10874}  changements={2023: 770, 2020: 680}  soleil={2020: 151.5, 2023: 170.4}  (140s/opt/homebrew/Cellar/python@3.12/3.12.13/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+ments={2023: 297, 2020: 163}  soleil={2020: 146.2, 2023: 166.9}  (193s)
+2625-1094  blobs={2020: 11355, 2023: 11760}  changements={2023: 736, 2020: 423}  soleil={2020: 148.9, 2023: 172.9}  (193s)
+2626-1091  blobs={2020: 11264, 2023: 16432}  changements={2023: 374, 2020: 327}  soleil={2020: 141.1, 2023: 158.4}  (239s)
+2626-1092  blobs={2020: 10203, 2023: 11770}  changements={2023: 359, 2020: 233}  soleil={2020: 142.4, 2023: 163.8}  (240s)
+2626-1093  blobs={2020: 15809, 2023: 17697}  changements={2023: 394, 2020: 158}  soleil={2020: 146.0, 2023: 169.1}  (242s)
+2626-1094  blobs={2020: 12785, 2023: 13335}  changements={2023: 369, 2020: 234}  soleil={2020: 150.7, 2023: 170.5}  (242s)
+2627-1091  blobs={2020: 15731, 2023: 19930}  changements={2023: 340, 2020: 226}  soleil={2020: 147.4, 2023: 157.5}  (285s)
+2627-1092  blobs={2020: 9380, 2023: 10512}  changements={2023: 203, 2020: 159}  soleil={2020: 138.3, 2023: 165.0}  (286s)
+2627-1093  blobs={2020: 8431, 2023: 8821}  changements={2023: 166, 2020: 160}  soleil={2020: 141.7, 2023: 165.0}  (288s)
+2627-1094  blobs={2020: 7246, 2023: 7564}  changements={2023: 128, 2020: 81}  soleil={2020: 149.4, 2023: 176.0}  (288s)
+Carreaux à refaire avec la direction médiane du soleil : ['2623-1091', '2623-1092', '2623-1094', '2627-1092']

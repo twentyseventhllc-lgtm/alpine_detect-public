@@ -1,0 +1,82 @@
+1. Téléchargement
+3. Assemblage
+{'target': 'animal', 'positifs': ['animal'], 'n_labels': 589, 'n_pos': 7, 'n_train': 442, 'n_test': 147, 'n_pos_train': 3, 'n_pos_test': 4}
+Pas assez d'étiquettes pour entraîner et évaluer honnêtement : il faut au moins 15 positifs et 15 négatifs dans l'entraînement et 3 positifs dans le test. Actuel : {'target': 'animal', 'positifs': ['animal'], 'n_labels': 589, 'n_pos': 7, 'n_train': 442, 'n_test': 147, 'n_pos_train': 3, 'n_pos_test': 4}.
+   740823 candidats, 36174 détections, 1004 vignettes à étiqueter
+{
+ "tiles": [
+  "2623-1091",
+  "2623-1092",
+  "2623-1093",
+  "2623-1094",
+  "2624-1091",
+  "2624-1092",
+  "2624-1093",
+  "2624-1094",
+  "2625-1091",
+  "2625-1092",
+  "2625-1093",
+  "2625-1094",
+  "2626-1091",
+  "2626-1092",
+  "2626-1093",
+  "2626-1094",
+  "2627-1091",
+  "2627-1092",
+  "2627-1093",
+  "2627-1094"
+ ],
+ "years": [
+  2017,
+  2020,
+  2023
+ ],
+ "area_km2": 20,
+ "n_candidates": {
+  "blob|2017": 152592,
+  "blob|2020": 244583,
+  "blob|2023": 286100,
+  "changement|2017": 9142,
+  "changement|2020": 11073,
+  "changement|2023": 14727,
+  "couleur|2017": 8215,
+  "couleur|2020": 4544,
+  "couleur|2023": 9847
+ },
+ "n_detections": {
+  "blob|2017": 47,
+  "blob|2020": 106,
+  "blob|2023": 344,
+  "changement|2017": 9142,
+  "changement|2020": 11073,
+  "changement|2023": 14727,
+  "couleur|2017": 351,
+  "couleur|2020": 74,
+  "couleur|2023": 310
+ },
+ "labels": {
+  "pas_animal": 738,
+  "objet": 125,
+  "personne": 79,
+  "incertain": 55,
+  "animal": 7
+ },
+ "labels_by_source": {
+  "blob|animal": 2,
+  "blob|incertain": 3,
+  "blob|objet": 5,
+  "blob|pas_animal": 195,
+  "blob|personne": 5,
+  "changement|animal": 5,
+  "changement|incertain": 43,
+  "changement|objet": 20,
+  "changement|pas_animal": 332,
+  "changement|personne": 25,
+  "couleur|incertain": 9,
+  "couleur|objet": 100,
+  "couleur|pas_animal": 211,
+  "couleur|personne": 49
+ },
+ "minutes": 0.0
+}
+Terminé. Étiquetage : .venv/bin/python -m alpdet.label_server  ->  http://127.0.0.1:8765/work/label/

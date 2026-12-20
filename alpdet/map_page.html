@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Carte : animaux et personnes, Zermatt 2017 / 2020 / 2023</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #14171a; --panel: #1d2125; --line: #2c3238; --txt: #e8eaed; --mute: #9aa3ab;
+    --animal: #ffd60a; --personne: #ff2bd6; --objet: #22d3ee; --vivant: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--txt);
+    font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  #app { display: grid; grid-template-columns: 320px 1fr; height: 100%; }
+  aside { background: var(--panel); border-right: 1px solid var(--line); overflow-y: auto; padding: 18px 18px 30px; }
+  h1 { font-size: 17px; margin: 0 0 4px; }
+  .sub { color: var(--mute); font-size: 12.5px; margin-bottom: 16px; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); margin: 20px 0 8px; font-weight: 600; }
+  .seg { display: flex; gap: 6px; }
+  .seg button { flex: 1; padding: 7px 0; border: 1px solid var(--line); background: #252a2f; color: var(--txt);
+    border-radius: 6px; cursor: pointer; font: inherit; }
+  .seg button.on { background: #e8eaed; color: #111; border-color: #e8eaed; font-weight: 600; }
+  .row { display: flex; align-items: center; gap: 10px; padding: 6px 4px; border-radius: 6px; cursor: pointer; user-select: none; }
+  .row:hover { background: #252a2f; }
+  .row input { margin: 0; accent-color: #e8eaed; }
+  .row .lbl { flex: 1; }
+  .row .n { color: var(--mute); font-variant-numeric: tabular-nums; font-size: 12.5px; }
+  .sw { width: 14px; height: 14px; border-radius: 50%; border: 2px solid #000; flex: none; }
+  .sw.sq { border-radius: 3px; }
+  .sw.ring { background: transparent !important; border: 2px solid #fff; }
+  .note { color: var(--mute); font-size: 12px; margin-top: 6px; }
+  .alist div { padding: 6px 8px; border-radius: 6px; cursor: pointer; display: flex; gap: 8px; align-items: center; font-size: 13px; }
+  .alist div:hover { background: #252a2f; }
+  .alist .y { color: var(--mute); font-variant-numeric: tabular-nums; }
+  main { position: relative; overflow: hidden; cursor: grab; background: #0c0e10; }
+  main.drag { cursor: grabbing; }
+  #stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+  #stage img { display: block; image-rendering: auto; }
+  #marks { position: absolute; inset: 0; pointer-events: none; }
+  .m { position: absolute; transform: translate(-50%, -50%); border: 2px solid #000; pointer-events: auto; cursor: pointer;
+    box-shadow: 0 0 0 1.5px rgba(255,255,255,.55); }
+  .m.animal { width: 18px; height: 18px; border-radius: 50%; background: var(--animal); z-index: 4; }
+  .m.personne { width: 11px; height: 11px; border-radius: 50%; background: var(--personne); z-index: 3; }
+  .m.objet { width: 10px; height: 10px; border-radius: 2px; background: var(--objet); z-index: 2; }
+  .m.vivant_non_verifie { width: 9px; height: 9px; border-radius: 50%; background: transparent; border: 2px solid #fff;
+    box-shadow: 0 0 0 1px #000; z-index: 1; }
+  .m.other-year { opacity: .45; }
+  .m:hover, .m.sel { outline: 3px solid #fff; outline-offset: 2px; z-index: 9; }
+  .zoom { position: absolute; right: 14px; top: 14px; display: flex; flex-direction: column; gap: 6px; z-index: 20; }
+  .zoom button { width: 34px; height: 34px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel);
+    color: var(--txt); font-size: 18px; cursor: pointer; }
+  .scale { position: absolute; left: 14px; bottom: 14px; background: rgba(20,23,26,.85); padding: 4px 8px; border-radius: 4px;
+    font-size: 12px; z-index: 20; }
+  .scale .bar { height: 4px; background: #fff; margin-top: 3px; }
+  .yeartag { position: absolute; left: 14px; top: 14px; background: rgba(20,23,26,.85); padding: 6px 10px; border-radius: 6px;
+    font-weight: 600; z-index: 20; }
+  #pop { position: absolute; z-index: 30; width: 540px; max-width: calc(100% - 28px); background: var(--panel); border: 1px solid var(--line);
+    border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,.5); display: none; }
+  #pop .hd { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  #pop .hd b { flex: 1; }
+  #pop .x { background: none; border: 0; color: var(--mute); font-size: 20px; cursor: pointer; line-height: 1; }
+  #pop img { width: 100%; display: block; }
+  #pop .bd { padding: 10px 12px; font-size: 13px; }
+  #pop .bd div { margin: 2px 0; }
+  #pop .k { color: var(--mute); }
+  #pop a { color: #7cc4ff; }
+  .warn { margin-top: 18px; padding: 10px; border: 1px solid #5a4a14; background: #2a2412; border-radius: 6px; font-size: 12.5px; color: #f3e3a7; }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside>
+    <h1>Animaux et personnes</h1>
+    <div class="sub">Alpages de Zermatt, 20 km² (E 2623–2628, N 1091–1095), SWISSIMAGE à 1 m pour le fond.</div>
+
+    <h2>Fond de carte</h2>
+    <div class="seg" id="base"></div>
+
+    <h2>Code couleur</h2>
+    <label class="row"><input type="checkbox" data-cat="animal" checked><span class="sw" style="background:var(--animal)"></span><span class="lbl">Animal</span><span class="n" data-n="animal"></span></label>
+    <label class="row"><input type="checkbox" data-cat="personne" checked><span class="sw" style="background:var(--personne)"></span><span class="lbl">Personne</span><span class="n" data-n="personne"></span></label>
+    <label class="row"><input type="checkbox" data-cat="objet"><span class="sw sq" style="background:var(--objet)"></span><span class="lbl">Objet humain</span><span class="n" data-n="objet"></span></label>
+    <label class="row"><input type="checkbox" data-cat="vivant_non_verifie"><span class="sw ring"></span><span class="lbl">Vivant probable, non vérifié</span><span class="n" data-n="vivant_non_verifie"></span></label>
+    <div class="note">Les trois premières catégories sont étiquetées. La dernière vient du classifieur « vivant » (p ≥ 0,5), sans vérification : sur un échantillon regardé à l'œil, environ 5 sur 8 sont des personnes.</div>
+
+    <h2>Années des points</h2>
+    <div class="seg" id="years"></div>
+    <label class="row" style="margin-top:6px"><input type="checkbox" id="sync"><span class="lbl">Seulement l'année du fond</span></label>
+    <div class="note">Les points d'une autre année que le fond sont pâlis : l'animal ou la personne n'est pas sur cette image.</div>
+
+    <h2>Les animaux</h2>
+    <div class="alist" id="alist"></div>
+
+    <div class="warn">Étiquettes faites par des agents IA (deux passes aveugles et un arbitrage), pas par un humain. Cliquer un point pour voir la vignette des trois années et l'ouvrir sur map.geo.admin.ch.</div>
+  </aside>
+  <main id="map">
+    <div id="stage"><img id="img" alt="fond SWISSIMAGE"></div>
+    <div id="marks"></div>
+    <div class="yeartag" id="ytag"></div>
+    <div class="zoom"><button id="zin" title="Zoom avant">+</button><button id="zout" title="Zoom arrière">−</button><button id="zfit" title="Tout voir">⤢</button></div>
+    <div class="scale"><span id="sclbl"></span><div class="bar" id="scbar"></div></div>
+    <div id="pop"><div class="hd"><span class="sw" id="psw"></span><b id="ptitle"></b><button class="x" id="pclose">×</button></div><img id="pimg" alt=""><div class="bd" id="pbody"></div></div>
+  </main>
+</div>
+<script>
+const GEO = /*GEO*/null, YEARS = /*YEARS*/null, PTS = /*POINTS*/null;
+const CAT = { animal: "Animal", personne: "Personne", objet: "Objet humain", vivant_non_verifie: "Vivant probable (non vérifié)" };
+const PROV = { ia_consensus: "IA : accord des deux passes", ia_arbitrage: "IA : tranché par l'arbitre", ia_desaccord: "IA : désaccord" };
+const W = GEO.width_m / GEO.px_m, H = GEO.height_m / GEO.px_m;
+const map = document.getElementById("map"), stage = document.getElementById("stage"), img = document.getElementById("img"),
+      marks = document.getElementById("marks"), pop = document.getElementById("pop");
+let base = YEARS[YEARS.length - 1], s = 1, tx = 0, ty = 0, sel = null;
+const show = { animal: true, personne: true, objet: false, vivant_non_verifie: false };
+const yearOn = Object.fromEntries(YEARS.map(y => [y, true]));
+
+PTS.forEach(p => { p.x = (p.E - GEO.e0) / GEO.px_m; p.y = (GEO.n1 - p.N) / GEO.px_m; });
+
+// compteurs
+for (const c in CAT) document.querySelector(`[data-n="${c}"]`).textContent =
+  YEARS.map(y => PTS.filter(p => p.cat === c && p.year === y).length).join(" / ");
+document.querySelectorAll(".n").forEach(e => e.title = YEARS.join(" / "));
+
+// boutons de fond et d'années
+const baseSeg = document.getElementById("base"), yearSeg = document.getElementById("years");
+YEARS.forEach(y => {
+  const b = document.createElement("button"); b.textContent = y; b.onclick = () => setBase(y); baseSeg.appendChild(b);
+  const c = document.createElement("button"); c.textContent = y; c.className = "on";
+  c.onclick = () => { yearOn[y] = !yearOn[y]; c.classList.toggle("on", yearOn[y]); draw(); }; yearSeg.appendChild(c);
+});
+function setBase(y) {
+  base = y; img.src = `carte/fond_${y}.jpg`;
+  [...baseSeg.children].forEach(b => b.classList.toggle("on", +b.textContent === y));
+  document.getElementById("ytag").textContent = `Fond ${y}`;
+  draw();
+}
+document.querySelectorAll("[data-cat]").forEach(i => i.onchange = () => { show[i.dataset.cat] = i.checked; draw(); });
+document.getElementById("sync").onchange = draw;
+
+// liste des animaux
+const al = document.getElementById("alist");
+PTS.filter(p => p.cat === "animal").sort((a, b) => a.year - b.year).forEach(p => {
+  const d = document.createElement("div");
+  d.innerHTML = `<span class="sw" style="background:var(--animal)"></span><span class="y">${p.year}</span><span>E ${Math.round(p.E)} · N ${Math.round(p.N)}</span>`;
+  d.onclick = () => { setBase(p.year); zoomTo(p, 1.5); openPop(p); };
+  al.appendChild(d);
+});
+
+// dessin des points (taille fixe à l'écran)
+const els = PTS.map(p => {
+  const e = document.createElement("div"); e.className = `m ${p.cat}`; e.title = `${CAT[p.cat]} · ${p.year}`;
+  e.onclick = ev => { ev.stopPropagation(); openPop(p); }; marks.appendChild(e); return e;
+});
+function visible(p) {
+  if (!show[p.cat] || !yearOn[p.year]) return false;
+  if (document.getElementById("sync").checked && p.year !== base) return false;
+  return true;
+}
+function draw() {
+  stage.style.transform = `translate(${tx}px,${ty}px) scale(${s})`;
+  const w = map.clientWidth, h = map.clientHeight;
+  PTS.forEach((p, i) => {
+    const e = els[i], X = p.x * s + tx, Y = p.y * s + ty;
+    const on = visible(p) && X > -20 && Y > -20 && X < w + 20 && Y < h + 20;
+    e.style.display = on ? "" : "none";
+    if (on) { e.style.left = X + "px"; e.style.top = Y + "px"; e.classList.toggle("other-year", p.year !== base); e.classList.toggle("sel", p === sel); }
+  });
+  // échelle
+  const target = 120 / s * GEO.px_m, nice = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000].find(v => v >= target * 0.6) || 2000;
+  document.getElementById("scbar").style.width = (nice / GEO.px_m * s) + "px";
+  document.getElementById("sclbl").textContent = nice >= 1000 ? `${nice / 1000} km` : `${nice} m`;
+  if (sel && pop.style.display === "block") placePop();
+}
+function fit() {
+  const w = map.clientWidth, h = map.clientHeight; s = Math.min(w / W, h / H) * 0.98;
+  tx = (w - W * s) / 2; ty = (h - H * s) / 2; draw();
+}
+function zoomAt(f, cx, cy) {
+  const ns = Math.max(Math.min(map.clientWidth / W, map.clientHeight / H) * 0.5, Math.min(s * f, 12));
+  tx = cx - (cx - tx) * ns / s; ty = cy - (cy - ty) * ns / s; s = ns; draw();
+}
+function zoomTo(p, ns) { s = ns; tx = map.clientWidth / 2 - p.x * s; ty = map.clientHeight / 2 - p.y * s; draw(); }
+map.addEventListener("wheel", e => { e.preventDefault(); const r = map.getBoundingClientRect();
+  zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+let drag = null;
+map.addEventListener("mousedown", e => { if (e.target.closest(".m, #pop, .zoom")) return; drag = { x: e.clientX, y: e.clientY, tx, ty, moved: false }; map.classList.add("drag"); });
+window.addEventListener("mousemove", e => { if (!drag) return; tx = drag.tx + e.clientX - drag.x; ty = drag.ty + e.clientY - drag.y;
+  drag.moved = drag.moved || Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y) > 3; draw(); });
+window.addEventListener("mouseup", () => { if (drag && !drag.moved) closePop(); drag = null; map.classList.remove("drag"); });
+map.addEventListener("dblclick", e => { if (e.target.closest(".m, #pop, .zoom")) return; const r = map.getBoundingClientRect(); zoomAt(2, e.clientX - r.left, e.clientY - r.top); });
+document.getElementById("zin").onclick = () => zoomAt(1.6, map.clientWidth / 2, map.clientHeight / 2);
+document.getElementById("zout").onclick = () => zoomAt(1 / 1.6, map.clientWidth / 2, map.clientHeight / 2);
+document.getElementById("zfit").onclick = fit;
+window.addEventListener("resize", draw);
+
+// fenêtre d'information
+function openPop(p) {
+  sel = p;
+  document.getElementById("psw").style.background = getComputedStyle(document.documentElement).getPropertyValue(`--${p.cat === "vivant_non_verifie" ? "vivant" : p.cat}`);
+  document.getElementById("psw").className = "sw" + (p.cat === "objet" ? " sq" : p.cat === "vivant_non_verifie" ? " ring" : "");
+  document.getElementById("ptitle").textContent = `${CAT[p.cat]} · ${p.year}`;
+  const pi = document.getElementById("pimg");
+  if (p.chip) { pi.src = `../work/chips/${p.id}.jpg`; pi.style.display = ""; } else pi.style.display = "none";
+  const prov = PROV[p.prov] || (p.prov.startsWith("p=") ? `classifieur « vivant », ${p.prov}, non vérifié` : `humain (${p.prov})`);
+  document.getElementById("pbody").innerHTML =
+    `<div><span class="k">Vignette :</span> contexte ${p.year}, puis zoom 9,6 m de chaque année</div>` +
+    `<div><span class="k">Étiquette :</span> ${prov}</div>` +
+    `<div><span class="k">Détecteur :</span> ${p.source}${p.colour ? " (" + p.colour + ")" : ""}</div>` +
+    `<div><span class="k">LV95 :</span> E ${p.E.toFixed(1)} · N ${p.N.toFixed(1)}</div>` +
+    `<div><span class="k">id :</span> <code>${p.id}</code></div>` +
+    `<div style="margin-top:6px"><a href="${p.url}" target="_blank" rel="noopener">Ouvrir sur map.geo.admin.ch (image ${p.year})</a></div>`;
+  pop.style.display = "block"; draw();
+}
+function placePop() {
+  // à droite, à gauche, en dessous ou au-dessus du point : la première place où la fenêtre ne le cache pas
+  const X = sel.x * s + tx, Y = sel.y * s + ty, w = map.clientWidth, h = map.clientHeight, pw = pop.offsetWidth, ph = pop.offsetHeight;
+  const clampL = L => Math.max(10, Math.min(L, w - pw - 10)), clampT = T => Math.max(10, Math.min(T, h - ph - 10));
+  const opts = [[X + 18, clampT(Y - ph / 2)], [X - pw - 18, clampT(Y - ph / 2)], [clampL(X - pw / 2), Y + 18], [clampL(X - pw / 2), Y - ph - 18]];
+  const ok = ([L, T]) => L >= 10 && T >= 10 && L + pw <= w - 10 && T + ph <= h - 10;
+  const [L, T] = opts.find(ok) || (Y < h / 2 ? opts[2] : opts[3]);
+  pop.style.left = L + "px"; pop.style.top = T + "px";
+}
+function closePop() { sel = null; pop.style.display = "none"; draw(); }
+document.getElementById("pclose").onclick = closePop;
+document.getElementById("pimg").onload = () => sel && placePop();
+
+img.onload = () => { if (!fit.done) { fit.done = true; fit(); } };
+setBase(base);
+</script>
+</body>
+</html>

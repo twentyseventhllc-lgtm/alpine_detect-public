@@ -1,0 +1,16 @@
+# Python environment (see requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw swisstopo photos, 2.5 GB: download again with alpdet/tiles.py
+data/raw/
+
+# Caches rebuilt by the code
+work/tiles/
+work/zones/*.pkl
+work/test_warped_2020.npy
+
+# Moving-surface runs, rebuilt by alpdet/flow/aletsch_evolue.py and gorner_evolue.py
+work/**/evolue_*.npz

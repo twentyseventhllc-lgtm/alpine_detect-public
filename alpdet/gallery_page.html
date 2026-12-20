@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Galerie des détections : alpages Riffelberg / Gornergrat</title>
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; font:13px/1.45 -apple-system, "Helvetica Neue", sans-serif; background:#f4f2ee; color:#1d1d1b; }
+  header { position:sticky; top:0; z-index:3; background:#fffdf8; border-bottom:1px solid #d9d5cc; padding:10px 18px; }
+  h1 { font-size:16px; margin:0 0 4px; }
+  .sum { color:#6b6a66; font-size:12px; }
+  .filters { margin-top:6px; display:flex; gap:6px; flex-wrap:wrap; }
+  .filters button { font:inherit; border:1px solid #d9d5cc; background:#fff; border-radius:14px; padding:3px 10px; cursor:pointer; }
+  .filters button.on { background:#1d1d1b; color:#fff; border-color:#1d1d1b; }
+  main { display:grid; grid-template-columns:repeat(auto-fill, minmax(790px, 1fr)); gap:12px; padding:12px 18px 60px; }
+  .card { margin:0; background:#fff; border:1px solid #d9d5cc; border-radius:8px; padding:8px; }
+  .card img { display:block; max-width:100%; height:256px; background:#ddd; }
+  figcaption { margin-top:6px; color:#4a4945; font-size:12px; }
+  figcaption a { color:#1f4f9a; }
+  .lab { color:#1f7a3a; font-weight:600; }
+  code { font-size:11px; color:#6b6a66; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Détections ({{N_SHOWN}} affichées sur {{N_TOTAL}})</h1>
+  <div class="sum">{{SUMMARY}}. Bandeau : contexte 25,6 m (repère magenta) · zoom 9,6 m au même endroit pour chaque année (année du candidat en magenta).
+  Les liens map.geo.admin.ch ouvrent la couche SWISSIMAGE de l'année du candidat, avec un repère sur le point.</div>
+  <div class="filters" id="f"></div>
+</header>
+<main id="g">
+{{CARDS}}
+</main>
+<script>
+const cards = [...document.querySelectorAll(".card")];
+const dims = { source: new Set(cards.map(c => c.dataset.source)), year: new Set(cards.map(c => c.dataset.year)),
+               label: new Set(cards.map(c => c.dataset.label || "non étiqueté")) };
+const active = { source: null, year: null, label: null };
+const f = document.getElementById("f");
+for (const [k, vals] of Object.entries(dims)) {
+  for (const v of ["tous", ...[...vals].sort()]) {
+    const b = document.createElement("button"); b.textContent = (v === "tous" ? k + " : tous" : v);
+    b.className = v === "tous" ? "on" : ""; b.dataset.k = k; b.dataset.v = v;
+    b.onclick = () => { active[k] = v === "tous" ? null : v;
+      f.querySelectorAll(`button[data-k=${k}]`).forEach(x => x.classList.toggle("on", x === b)); apply(); };
+    f.appendChild(b);
+  }
+}
+function apply() {
+  cards.forEach(c => {
+    const lab = c.dataset.label || "non étiqueté";
+    c.style.display = (!active.source || c.dataset.source === active.source) && (!active.year || c.dataset.year === active.year)
+      && (!active.label || lab === active.label) ? "" : "none";
+  });
+}
+</script>
+</body>
+</html>
