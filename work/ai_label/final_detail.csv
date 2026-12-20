@@ -1,0 +1,1005 @@
+id,label_a,agent_a,confidence_a,years_visible_a,note_a,label_b,agent_b,confidence_b,years_visible_b,note_b,label_c,label,label_source
+2023_2624-1092_c7121x5258,pas_animal,A_a1,haute,"[2017, 2020, 2023]","petit caillou au-dessus d'un bloc, identique 3 années",pas_animal,B_b4,haute,"[2017, 2020, 2023]",bloc rocheux identique les 3 années,,pas_animal,ia_consensus
+2023_2624-1091_c9377x0899,pas_animal,A_a1,haute,[],"sol pâle uniforme, rien au centre",pas_animal,B_b3,moyenne,[],"sol nu, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_b8428x4374,pas_animal,A_a1,haute,"[2017, 2020, 2023]","rocher clair avec ombre, identique 3 années",pas_animal,B_b4,haute,"[2017, 2020, 2023]",rocher avec ombre identique les 3 années,,pas_animal,ia_consensus
+2020_2624-1094_c7542x0015,incertain,A_a1,basse,[2020],"deux points verdâtres sur eau sombre, 2020 seule",pas_animal,B_b3,haute,[],ombre au bord du levé,pas_animal,pas_animal,ia_arbitrage
+2023_2626-1092_o7618x4895,pas_animal,A_a1,haute,"[2017, 2020, 2023]","pierrier, neige fraîche en 2023",pas_animal,B_b4,haute,[],blocs avec neige fraîche,,pas_animal,ia_consensus
+2023_2624-1092_b7380x2325,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher blanc triangulaire identique 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre blanche identique les 3 années,,pas_animal,ia_consensus
+2023_2625-1092_b9790x5405,pas_animal,A_a1,haute,"[2017, 2020, 2023]","rochers et fissure sombre, identiques 3 années",pas_animal,B_b3,haute,"[2017, 2020, 2023]",creux sombre entre rochers identique,,pas_animal,ia_consensus
+2023_2625-1091_b0912x2850,pas_animal,A_a1,haute,[],"éboulis uniforme, rien de net",pas_animal,B_b4,haute,[],"éboulis, petit point sombre",,pas_animal,ia_consensus
+2023_2626-1094_b5373x2814,pas_animal,A_a1,haute,"[2017, 2020, 2023]","rocher blanc avec ombre, identique 3 années",pas_animal,B_b3,haute,"[2017, 2020, 2023]",bloc blanc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2624-1091_o7706x5466,pas_animal,A_a1,haute,[2017],eau de fonte bleue sur neige 2017,pas_animal,B_b3,haute,[2017],"neige, glace et eau bleue",,pas_animal,ia_consensus
+2017_2626-1092_c6678x5183,personne,A_a1,haute,[2017],"marcheurs avec ombres longues sur route, groupe",personne,B_b3,haute,[2017],deux silhouettes avec ombres longues sur la route,,personne,ia_consensus
+2023_2624-1092_c5490x3040,personne,A_a1,moyenne,[2023],"petite tache blanche, ombre longue et fine, 2023 seule",personne,B_b4,moyenne,[2023],"silhouette claire avec ombre longue et fine, seulement 2023",,personne,ia_consensus
+2020_2624-1092_b1838x4049,personne,A_a1,moyenne,[2020],"deux silhouettes à ombres longues près d'un sentier, 2020",personne,B_b2,moyenne,[2020],"deux silhouettes à ombre longue et fine, 2020",,personne,ia_consensus
+2023_2623-1094_b8886x8675,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher gris identique 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rocher fixe,,pas_animal,ia_consensus
+2020_2624-1093_c6911x6975,pas_animal,A_a1,haute,[],"herbe uniforme, rien au centre",pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2017_2627-1091_c0547x9995,pas_animal,A_a1,haute,[],glace au bord du levé,pas_animal,B_b2,haute,[],"glacier, bord du levé",,pas_animal,ia_consensus
+2023_2623-1091_o7847x4565,pas_animal,A_a1,haute,[2023],"blocs de moraine, recalage variable",pas_animal,B_b2,moyenne,[2023],"éboulis, blocs et ombres",,pas_animal,ia_consensus
+2023_2624-1092_b0301x4388,pas_animal,A_a1,haute,"[2017, 2020, 2023]",dalle rocheuse avec ombre identique 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",rocher avec ombre identique les 3 années,,pas_animal,ia_consensus
+2020_2625-1093_c8847x4208,incertain,A_a1,basse,[2020],"taches blanches en bord d'ombre 2020, cachées autres années",incertain,B_b4,basse,[2020],"taches crème au pied d'un rocher, moutons ou blocs",,incertain,ia_consensus
+2017_2623-1094_b6620x6314,pas_animal,A_a1,moyenne,"[2017, 2020, 2023]",petit caillou clair présent 3 années,pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",petite pierre pâle fixe,,pas_animal,ia_consensus
+2017_2627-1094_b4339x1117,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher pâle identique 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rocher clair identique,,pas_animal,ia_consensus
+2023_2627-1091_b8409x2083,pas_animal,A_a1,haute,"[2017, 2020, 2023]",petit rocher blanc identique 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",caillou clair fixe,,pas_animal,ia_consensus
+2017_2626-1094_b3567x9100,pas_animal,A_a1,haute,"[2017, 2020, 2023]",deux rochers blancs identiques 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",deux blocs blancs identiques les 3 années,,pas_animal,ia_consensus
+2017_2627-1091_c7114x9968,pas_animal,A_a1,haute,[],"glacier au bord du levé, débris",pas_animal,B_b3,moyenne,[2017],petite tache sombre sur glacier,,pas_animal,ia_consensus
+2023_2625-1094_b5357x2106,pas_animal,A_a1,haute,"[2017, 2020, 2023]","forêt, couronnes d'arbres",pas_animal,B_b3,haute,[],"forêt, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_c8631x6835,pas_animal,A_a1,moyenne,[],"pâturage uniforme, rien de net",pas_animal,B_b3,haute,[],"prairie, rien au centre",,pas_animal,ia_consensus
+2023_2627-1091_b0621x6743,pas_animal,A_a1,haute,[],neige et glace,pas_animal,B_b1,haute,[],neige uniforme,,pas_animal,ia_consensus
+2017_2627-1093_b9996x8423,pas_animal,A_a1,haute,[],"bord du levé, ombres d'arbres sur blocs",pas_animal,B_b4,haute,[],"bord du levé, ombres d'arbres",,pas_animal,ia_consensus
+2023_2627-1091_o0712x3115,incertain,A_a1,basse,[2023],"tache brune ~1 m avec ombre, 2023 seule, moraine",incertain,B_b3,basse,[2023],"forme brune ~1 m avec ombre, 2023 seul, chamois possible",,incertain,ia_consensus
+2020_2625-1092_c2379x5694,incertain,A_a1,basse,[2020],"tache bleutée ~0,5 m, 2020 seule, sans ombre",pas_animal,B_b2,basse,[2020],tache pâle floue sans ombre,pas_animal,pas_animal,ia_arbitrage
+2020_2623-1093_o4811x9364,objet,A_a1,moyenne,[2020],"point orange vif 2020 seule, couleur artificielle",incertain,B_b1,basse,[2020],"point orange vif 0,4 m sur pente, 2020 seule",objet,objet,ia_arbitrage
+2020_2623-1094_c9339x7608,pas_animal,A_a1,moyenne,"[2017, 2020]","caillou blanc présent 2017 et 2020, ombre 2023",pas_animal,B_b1,haute,"[2017, 2020]",caillou clair fixe dans l'herbe,,pas_animal,ia_consensus
+2017_2627-1091_c9036x9998,pas_animal,A_a1,haute,[],glacier au bord du levé,pas_animal,B_b1,moyenne,[2017],"glacier au bord du levé, tache d'eau bleue",,pas_animal,ia_consensus
+2020_2625-1092_o9086x3217,objet,A_a1,moyenne,"[2017, 2020, 2023]","bord de voie ferrée, identique 3 années",pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",bord de voie ferrée et ombre,objet,objet,ia_arbitrage
+2017_2625-1091_o3450x5826,pas_animal,A_a1,haute,[2017],glace bleue et rochers sur neige,pas_animal,B_b3,haute,[2017],"glace, eau bleue et bloc",,pas_animal,ia_consensus
+2020_2623-1092_c0003x7584,pas_animal,A_a1,haute,[],"bord du levé, arbres dans l'ombre",pas_animal,B_b1,haute,[],forêt sombre au bord du levé,,pas_animal,ia_consensus
+2020_2624-1093_o4355x5194,objet,A_a1,haute,[2020],"véhicule blanc et bleu sur piste, 2020 seule",objet,B_b1,haute,[2020],véhicule blanc et bleu sur route 2020,,objet,ia_consensus
+2020_2625-1091_o0285x3582,incertain,A_a1,basse,[2020],"tache brune diffuse sans ombre, 2020 seule",incertain,B_b3,basse,[2020],"ovale brun ~1,2 m sans ombre nette sur éboulis, 2020 seul",,incertain,ia_consensus
+2020_2626-1094_b4702x0625,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher blanc identique 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc blanc fixe les 3 années,,pas_animal,ia_consensus
+2020_2624-1094_c8826x6080,pas_animal,A_a1,moyenne,[],"pâturage, rien de net au centre",pas_animal,B_b2,moyenne,"[2017, 2020, 2023]","petite tache fixe, pierre ou buisson",,pas_animal,ia_consensus
+2017_2627-1091_b6656x0851,pas_animal,A_a1,moyenne,"[2017, 2020, 2023]","petits cailloux dans l'herbe, stables",pas_animal,B_b1,haute,"[2017, 2020, 2023]",petit caillou clair fixe dans pâturage,,pas_animal,ia_consensus
+2023_2624-1092_o5457x0588,personne,A_a1,haute,[2023],"silhouette rose, ombre longue et fine, 2023 seule",personne,B_b2,haute,[2023],"silhouette avec ombre longue et fine, 2023",,personne,ia_consensus
+2023_2627-1093_o9991x5628,pas_animal,A_a1,haute,[2023],plaque de neige dans l'ombre 2023,pas_animal,B_b4,haute,[2023],"neige bleutée dans l'ombre, bord du levé",,pas_animal,ia_consensus
+2023_2627-1092_c2862x9482,incertain,A_a1,basse,[2023],"forme blanche en croissant, trop fine pour un mouton",incertain,B_b2,basse,[2023],"tache blanche plate allongée, 2023 seule",,incertain,ia_consensus
+2023_2626-1091_b4298x7353,pas_animal,A_a1,moyenne,[2023],rocher dépassant de la neige,pas_animal,B_b3,haute,[2023],rocher émergeant de la neige,,pas_animal,ia_consensus
+2017_2625-1094_o8124x0866,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2023_2625-1093_c4566x4027,pas_animal,A_a1,moyenne,[],"pâturage, rien de net",pas_animal,B_b1,haute,[],"pâturage caillouteux, rien au centre",,pas_animal,ia_consensus
+2023_2626-1092_o5344x3850,pas_animal,A_a1,haute,[],"ombre de rocher, neige 2023",pas_animal,B_b2,haute,[2023],plaques de neige dans l'ombre,,pas_animal,ia_consensus
+2020_2626-1092_o6967x5017,objet,A_a1,moyenne,[2020],"zone bâtie, objet orange au bord du toit",objet,B_b3,haute,[2020],matériel orange au pied d'un bâtiment,,objet,ia_consensus
+2017_2624-1092_c0942x4454,pas_animal,A_a1,haute,[],limite d'ombre sur pâturage,pas_animal,B_b4,haute,[],bord d'ombre sur herbe,,pas_animal,ia_consensus
+2023_2626-1092_o5621x4440,pas_animal,A_a1,haute,[],"ombre profonde, neige 2023",pas_animal,B_b2,haute,[2023],ombre et neige bleutée,,pas_animal,ia_consensus
+2017_2625-1094_o0642x2003,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2020_2625-1093_b6387x4892,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher pâle identique 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair fixe,,pas_animal,ia_consensus
+2017_2624-1093_c5195x4799,personne,A_a1,haute,[2017],silhouettes à ombres longues près de la gare,personne,B_b2,haute,[2017],"deux silhouettes à ombres longues sur quai, 2017 seule",,personne,ia_consensus
+2023_2626-1093_o1195x9638,personne,A_a1,basse,[2023],"silhouette blanche et rouge sur éboulis, 2023 seule",incertain,B_b1,basse,[2023],"forme blanche et rose 2023 : personne, mouton marqué ou sac",personne,personne,ia_arbitrage
+2017_2626-1092_c1853x4620,personne,A_a1,haute,[2017],"deux silhouettes sombres à ombres longues, 2017",personne,B_b3,haute,[2017],deux silhouettes parallèles avec ombres longues,,personne,ia_consensus
+2023_2625-1092_o2727x4252,personne,A_a1,moyenne,[2023],"point rose avec ombre allongée sur dalles, 2023",personne,B_b2,moyenne,[2023],"petite silhouette rouge, ombre fine, sur sentier",,personne,ia_consensus
+2017_2626-1094_o1097x0379,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b4,haute,[2017],mélèze jauni,,pas_animal,ia_consensus
+2017_2623-1093_c0002x9424,pas_animal,A_a1,haute,[],rocher au bord du levé,pas_animal,B_b4,haute,[],"bord du levé, rochers",,pas_animal,ia_consensus
+2020_2624-1093_o5208x0589,objet,A_a1,basse,[2020],"point orange clair vif 2020 seule, artificiel",objet,B_b2,basse,[2020],"point lumineux dans l'ombre, reflet probable",,objet,ia_consensus
+2017_2627-1091_b3712x7659,pas_animal,A_a1,haute,[],"glacier, crevasse et eau de fonte",pas_animal,B_b4,haute,[2017],crevasse bleue sur glacier,,pas_animal,ia_consensus
+2020_2623-1093_c9480x7176,objet,A_a1,basse,"[2017, 2020]","ovale blanc régulier 2017 et 2020, absent 2023",objet,B_b1,basse,"[2017, 2020]","objet blanc allongé 1 m, absent en 2023",,objet,ia_consensus
+2017_2623-1092_c4256x0832,pas_animal,A_a1,haute,[],limite ombre et végétation,pas_animal,B_b3,moyenne,[],"ombre et herbe, rien au centre",,pas_animal,ia_consensus
+2020_2626-1092_b7853x0108,pas_animal,A_a1,haute,"[2017, 2020, 2023]",cailloux d'éboulis identiques 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",petit trou sombre fixe dans moraine,,pas_animal,ia_consensus
+2023_2626-1092_b9075x9270,pas_animal,A_a1,moyenne,[],"pâturage caillouteux, rien de net au centre",pas_animal,B_b1,haute,[],"pâturage caillouteux, rien de net",,pas_animal,ia_consensus
+2023_2624-1091_b0089x2696,pas_animal,A_a1,haute,"[2020, 2023]",blocs de moraine,pas_animal,B_b4,moyenne,[],éboulis avec ombres,,pas_animal,ia_consensus
+2017_2626-1094_b4510x8288,pas_animal,A_a1,moyenne,"[2017, 2020, 2023]","petits cailloux dans l'herbe, stables",pas_animal,B_b1,haute,[],"pâturage, rien au centre",,pas_animal,ia_consensus
+2017_2624-1093_o5883x3098,objet,A_a1,haute,[2017],"véhicules rouge et orange sur plateforme, 2017",objet,B_b4,haute,[2017],véhicules sur parking,,objet,ia_consensus
+2017_2625-1094_b0253x6715,pas_animal,A_a1,moyenne,[],pâturage avec petits cailloux,pas_animal,B_b4,moyenne,[],herbe avec petits cailloux,,pas_animal,ia_consensus
+2017_2626-1091_o2431x8209,pas_animal,A_a1,haute,[2017],"neige, rochers et eau de fonte",pas_animal,B_b1,haute,[2017],névé avec eau de fonte bleue,,pas_animal,ia_consensus
+2017_2625-1094_o9145x1458,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèzes jaunis 2017,,pas_animal,ia_consensus
+2017_2625-1094_c7067x3121,pas_animal,A_a1,moyenne,[],herbe; buisson sombre fixe à côté,pas_animal,B_b1,haute,[],"pâturage, buissons sombres fixes autour",,pas_animal,ia_consensus
+2023_2626-1092_o6901x4804,pas_animal,A_a1,moyenne,[],neige dans l'ombre au bord d'un toit,objet,B_b3,moyenne,"[2017, 2020, 2023]",bord de toit de bâtiment,objet,objet,ia_arbitrage
+2017_2626-1091_b9570x2937,pas_animal,A_a1,moyenne,[2017],ombre de bloc plus marquée en 2017,pas_animal,B_b4,moyenne,[2017],ombre de caillou dans éboulis,,pas_animal,ia_consensus
+2017_2624-1094_o9677x2528,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017 dans l'ombre,pas_animal,B_b2,haute,[2017],mélèze jauni dans l'ombre,,pas_animal,ia_consensus
+2023_2624-1094_c3574x5218,pas_animal,A_a1,moyenne,[],"petits points blancs, cailloux ou fleurs",pas_animal,B_b2,moyenne,[],"herbe, rien de net au centre",,pas_animal,ia_consensus
+2020_2624-1094_c8964x6112,pas_animal,A_a1,moyenne,[2020],"petit point clair, fleur ou caillou",pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2624-1093_o5102x4749,personne,A_a1,haute,[2023],"place fréquentée, silhouettes à ombres longues",personne,B_b3,haute,[2023],personnes avec ombres sur une place fréquentée,,personne,ia_consensus
+2020_2624-1094_o0718x6497,objet,A_a1,haute,[2020],"objet bleu près d'un bâtiment, 2020 seule",objet,B_b2,haute,[2020],véhicule bleu près bâtiment,,objet,ia_consensus
+2017_2624-1093_o2682x6086,objet,A_a1,haute,"[2017, 2020, 2023]","objet rectangulaire rouge, aspect variable selon années",objet,B_b2,moyenne,"[2017, 2020, 2023]","barres rouges géométriques, objets variés au même lieu",,objet,ia_consensus
+2017_2626-1091_b6508x9995,pas_animal,A_a1,haute,[],rochers au bord du levé,pas_animal,B_b1,haute,[],rochers et herbe au bord du levé,,pas_animal,ia_consensus
+2023_2623-1092_o5074x7503,objet,A_a1,haute,[2023],"tentes ou sacs rouge, bleu, jaune, 2023",objet,B_b4,haute,[2023],"objets rouge, bleu, jaune rectangulaires, matériel",,objet,ia_consensus
+2023_2626-1092_c2689x2280,pas_animal,A_a1,haute,"[2017, 2020, 2023]","rocher au bord d'une mare, fixe",pas_animal,B_b4,haute,"[2017, 2023]","bloc dans une mare, fixe",,pas_animal,ia_consensus
+2023_2624-1094_c1718x5818,incertain,A_a1,basse,[2023],"tache blanche carrée ~0,8 m, position change chaque année",objet,B_b1,moyenne,"[2017, 2020, 2023]","objet blanc carré fixe en lisière, les 3 années",objet,objet,ia_arbitrage
+2020_2624-1094_c1534x5635,pas_animal,A_a1,haute,[],"bord de piste et herbe, rien au centre",pas_animal,B_b3,haute,[],"bord de chemin, rien au centre",,pas_animal,ia_consensus
+2017_2626-1091_o2719x6750,pas_animal,A_a1,haute,[2017],eau de fonte bleue sur neige,pas_animal,B_b4,haute,[2017],flaque bleue sur glacier,,pas_animal,ia_consensus
+2023_2626-1093_o7834x5852,pas_animal,A_a1,haute,"[2017, 2020, 2023]",champ de blocs identique 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",champ de blocs,,pas_animal,ia_consensus
+2023_2623-1092_c9456x4338,pas_animal,A_a1,moyenne,"[2017, 2020, 2023]",caillou clair en bord d'ombre,pas_animal,B_b4,haute,"[2017, 2020, 2023]",cailloux au bord d'une ombre de falaise,,pas_animal,ia_consensus
+2017_2627-1093_o4281x3146,objet,A_a1,haute,[2017],"véhicule ou conteneur rouge, chantier 2017",objet,B_b3,haute,[2017],véhicule ou conteneur rouge sur chantier,,objet,ia_consensus
+2023_2626-1092_o5533x4330,pas_animal,A_a1,haute,[],"ombre profonde, neige 2023",pas_animal,B_b4,haute,[2023],neige bleutée dans l'ombre,,pas_animal,ia_consensus
+2017_2627-1091_b3685x0713,pas_animal,A_a1,haute,"[2017, 2020, 2023]",cailloux dans l'herbe identiques 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",cailloux fixes dans pâturage,,pas_animal,ia_consensus
+2023_2624-1094_b4213x6297,pas_animal,A_a1,moyenne,"[2017, 2020, 2023]","petit rocher blanc dans un creux, 3 années",pas_animal,B_b2,haute,"[2017, 2020, 2023]",petite pierre blanche fixe,,pas_animal,ia_consensus
+2017_2625-1091_c1543x3848,pas_animal,A_a1,moyenne,[2017],"rocher avec ombre, moraine mal recalée",pas_animal,B_b3,basse,[2017],"bloc blanc avec ombre, terrain différent ensuite",,pas_animal,ia_consensus
+2023_2627-1092_o6945x2680,pas_animal,A_a1,haute,"[2017, 2020, 2023]","creux sombre entre rochers, identique",pas_animal,B_b1,moyenne,"[2017, 2020, 2023]",creux sombre fixe entre blocs,,pas_animal,ia_consensus
+2017_2625-1091_o7792x8749,pas_animal,A_a1,haute,[2017],névé et eau de fonte 2017,pas_animal,B_b1,haute,[2017],névé avec eau de fonte bleue,,pas_animal,ia_consensus
+2023_2624-1094_c2427x6538,pas_animal,A_a1,moyenne,[],"pâturage uniforme, rien au centre",pas_animal,B_b4,moyenne,[2023],trait pâle flou dans l'herbe,,pas_animal,ia_consensus
+2023_2624-1092_o0663x7182,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher avec ombre identique 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre brune avec ombre identique,,pas_animal,ia_consensus
+2023_2627-1091_b5920x1333,pas_animal,A_a1,haute,"[2017, 2020, 2023]","rocher arrondi avec ombre, identique",pas_animal,B_b3,haute,"[2017, 2020, 2023]",bloc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2020_2626-1094_o4176x0292,objet,A_a1,moyenne,[2020],"objets rouges et blancs près d'une terrasse, 2020",incertain,B_b1,basse,[2020],"formes rondes rouges par paires 2020, personnes ou objets",objet,objet,ia_arbitrage
+2020_2626-1092_o6680x5546,personne,A_a1,basse,[2020],tache rouge et sombre sur terrasse fréquentée,objet,B_b2,basse,[2020],"objets rouge, noir, blanc sur terrasse",personne,personne,ia_arbitrage
+2017_2626-1091_b2977x9996,pas_animal,A_a1,haute,[],gravier au bord du levé,pas_animal,B_b2,moyenne,[],"bord du levé, gravier",,pas_animal,ia_consensus
+2023_2626-1092_o5523x4363,pas_animal,A_a1,haute,[],"ombre profonde, neige 2023",pas_animal,B_b1,haute,[],ombre avec plaques de neige,,pas_animal,ia_consensus
+2023_2627-1092_o3669x1430,pas_animal,A_a1,haute,[],"blocs dans l'ombre, neige 2023",pas_animal,B_b2,moyenne,[2023],"ombre entre blocs, neige bleutée",,pas_animal,ia_consensus
+2023_2627-1092_b6098x6111,pas_animal,A_a1,haute,[],gravier uniforme,pas_animal,B_b2,haute,[],gravier,,pas_animal,ia_consensus
+2020_2623-1094_c8051x6783,pas_animal,A_a1,moyenne,"[2017, 2020]","pierre grise 2017 et 2020, terrain remanié 2023",pas_animal,B_b1,haute,"[2017, 2020]",rocher gris fixe près d'un chalet,,pas_animal,ia_consensus
+2020_2625-1094_c9834x2833,pas_animal,A_a1,moyenne,[],"herbe, rochers fixes autour",pas_animal,B_b2,moyenne,[],"herbe, pierre fixe",,pas_animal,ia_consensus
+2017_2626-1091_o6617x9540,pas_animal,A_a1,haute,[2017],bord de névé,pas_animal,B_b3,haute,[],bord de neige et rochers,,pas_animal,ia_consensus
+2017_2624-1094_c0545x3870,pas_animal,A_a1,haute,"[2017, 2020, 2023]",arbres,pas_animal,B_b4,haute,[2017],mélèze jauni en forêt,,pas_animal,ia_consensus
+2023_2626-1094_o4134x0153,objet,A_a1,haute,[2023],parasols rouges et blancs sur terrasse,objet,B_b3,haute,[2023],motif peint rouge et blanc près d'un bâtiment,,objet,ia_consensus
+2020_2624-1094_c2621x6042,pas_animal,A_a1,moyenne,[],"herbe près d'une route, rien au centre",pas_animal,B_b3,moyenne,[],herbe près d'un chemin,,pas_animal,ia_consensus
+2017_2625-1092_o9243x2805,objet,A_a1,moyenne,"[2017, 2020, 2023]","piquet rouge-blanc fixe, ombre longue en 2017",objet,B_b1,haute,"[2017, 2020, 2023]","borne ou balise fixe avec ombre, les 3 années",,objet,ia_consensus
+2023_2627-1093_c3218x4798,incertain,A_a1,basse,[2023],"petite tache sombre et blanche, 2023 seule",animal,B_b1,moyenne,[2023],"corps blanc allongé 1,2 m, tête ou ombre noire, 2023 seule",animal,animal,ia_arbitrage
+2023_2625-1094_c6030x5364,pas_animal,A_a1,haute,[],rochers et ombres d'arbres,pas_animal,B_b2,haute,"[2017, 2020, 2023]",ombres de rochers,,pas_animal,ia_consensus
+2017_2626-1091_o1394x8278,pas_animal,A_a1,haute,[2017],"glacier, eau de fonte bleue 2017",pas_animal,B_b3,haute,[2017],flaque bleue sur glacier,,pas_animal,ia_consensus
+2023_2627-1092_c2406x8158,incertain,A_a1,basse,[2023],"petit point brun-rouge ~0,4 m sans ombre nette, 2023",personne,B_b3,moyenne,[2023],"petite silhouette sombre-violette, autre personne sur sentier",objet,incertain,ia_desaccord
+2020_2624-1094_c6456x6161,pas_animal,A_a1,moyenne,[],pâturage uniforme,pas_animal,B_b3,moyenne,[],"herbe, petit point pâle",,pas_animal,ia_consensus
+2017_2625-1094_c4160x6883,pas_animal,A_a1,haute,[],"blocs dans l'ombre, neige 2023",pas_animal,B_b4,haute,[],rochers dans l'ombre,,pas_animal,ia_consensus
+2017_2626-1094_o6802x0708,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b4,haute,[2017],mélèze jauni en forêt,,pas_animal,ia_consensus
+2020_2626-1092_o7098x4898,objet,A_a1,moyenne,"[2017, 2020, 2023]","voie ou câble et bâtiment, structure fixe",objet,B_b3,moyenne,[2020],poutre ou structure de bâtiment dans l'ombre,,objet,ia_consensus
+2023_2626-1092_o6454x5052,incertain,A_a1,basse,[2023],taches rougeâtres au bord d'une terrasse,personne,B_b3,basse,[2023],"taches roses près d'un bâtiment, personnes probables",personne,personne,ia_arbitrage
+2020_2624-1093_c9414x4606,pas_animal,A_a1,moyenne,"[2017, 2020]",plaque pierreuse claire dans l'herbe,pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",traînées rocheuses claires,,pas_animal,ia_consensus
+2023_2624-1094_b8687x5339,objet,A_a1,haute,[2023],"cabane ou caisse en bois, 2023",objet,B_b1,haute,[2023],"caisses ou bancs blancs avec ombre, 2023",,objet,ia_consensus
+2023_2626-1092_o7260x5381,personne,A_a1,moyenne,[2023],"terrasse bondée, personnes assises aux tables",personne,B_b4,moyenne,[2023],terrasse du sommet avec foule,,personne,ia_consensus
+2017_2626-1094_c0806x5265,pas_animal,A_a1,haute,"[2020, 2023]","blocs, dans l'ombre en 2017",pas_animal,B_b1,haute,[],éboulis partiellement à l'ombre,,pas_animal,ia_consensus
+2017_2627-1094_c7509x2241,pas_animal,A_a1,moyenne,[2017],pierre claire dans l'herbe,pas_animal,B_b3,moyenne,"[2017, 2020, 2023]",petit caillou clair,,pas_animal,ia_consensus
+2017_2627-1091_c7798x9995,pas_animal,A_a1,haute,[],glacier au bord du levé,pas_animal,B_b3,haute,[],glacier au bord du levé,,pas_animal,ia_consensus
+2017_2625-1094_c7096x3025,pas_animal,A_a1,moyenne,[],"pâturage boisé, rien au centre",pas_animal,B_b4,haute,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2623-1094_b8813x7721,pas_animal,A_a1,basse,[2023],"petites taches claires, cailloux probables",incertain,B_b2,basse,[2023],"petites taches blanches, 2023 seule",animal,incertain,ia_desaccord
+2017_2624-1093_c5161x5452,objet,A_a1,haute,[2017],"caisse ou conteneur gris-bleu, 2017 seule",objet,B_b1,haute,[2017],"caisses ou matériel bleu-gris rectangulaire, 2017 seule",,objet,ia_consensus
+2020_2627-1091_c2349x9991,pas_animal,A_a1,moyenne,[2020],débris rocheux sur glacier,pas_animal,B_b1,moyenne,[2020],débris rocheux sur glacier au bord du levé,,pas_animal,ia_consensus
+2017_2625-1094_o9458x0713,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]","mélèze jauni 2017, vert ensuite",,pas_animal,ia_consensus
+2017_2627-1091_c9801x9994,pas_animal,A_a1,haute,[],glacier au bord du levé,pas_animal,B_b4,haute,[],glacier en bord de levé,,pas_animal,ia_consensus
+2020_2624-1092_o5432x0798,personne,A_a1,haute,[2020],marcheur rouge avec ombre longue sur sentier,personne,B_b3,haute,[2020],petite silhouette avec point rouge sur sentier,,personne,ia_consensus
+2023_2626-1092_b0016x8164,pas_animal,A_a1,moyenne,"[2017, 2023]",petits cailloux blancs,pas_animal,B_b4,moyenne,"[2017, 2023]",petits cailloux clairs,,pas_animal,ia_consensus
+2023_2626-1093_o8744x3057,pas_animal,A_a1,haute,"[2017, 2020, 2023]",champ de blocs identique,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre claire dans éboulis identique,,pas_animal,ia_consensus
+2017_2623-1093_c1690x2782,pas_animal,A_a1,haute,[],rochers et ombres,pas_animal,B_b2,haute,[],ombres d'arbres sur roche,,pas_animal,ia_consensus
+2023_2626-1091_c2828x1439,pas_animal,A_a1,haute,[],"sol pâle de moraine, rien",pas_animal,B_b3,haute,[],"neige ou glace, rien au centre",,pas_animal,ia_consensus
+2020_2624-1091_b4920x2314,pas_animal,A_a1,haute,[],éboulis de moraine,pas_animal,B_b1,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2023_2627-1091_c0592x1486,pas_animal,A_a1,haute,[],"moraine pâle, rien au centre",pas_animal,B_b3,moyenne,[],roche claire avec fissure sombre,,pas_animal,ia_consensus
+2023_2624-1094_c7138x6148,pas_animal,A_a1,moyenne,[],herbe près d'une piste,pas_animal,B_b2,haute,[],herbe près de route,,pas_animal,ia_consensus
+2017_2626-1094_c9585x3630,pas_animal,A_a1,haute,[],blocs dans l'ombre,pas_animal,B_b1,moyenne,[],rocher éclairé dans zone d'ombre,,pas_animal,ia_consensus
+2017_2625-1094_o8073x1222,pas_animal,A_a1,haute,[2017],petit mélèze jauni en 2017,pas_animal,B_b1,haute,[2017],mélèze jauni en 2017 dans éboulis,,pas_animal,ia_consensus
+2020_2624-1094_b4360x9756,pas_animal,A_a1,haute,"[2017, 2020, 2023]",pierre ronde blanche identique 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",caillou blanc identique les 3 années,,pas_animal,ia_consensus
+2020_2626-1091_b4738x0601,pas_animal,A_a1,moyenne,"[2017, 2020, 2023]",petits cailloux blancs,pas_animal,B_b2,haute,"[2017, 2020, 2023]",petites pierres fixes,,pas_animal,ia_consensus
+2023_2623-1092_c0153x0729,incertain,A_a1,basse,[2023],"bloc blanc anguleux ~1,5 m avec ombre, 2023 seule",pas_animal,B_b4,basse,[2023],"bloc blanc anguleux ~2 m, trop large pour un mouton",incertain,incertain,ia_arbitrage
+2023_2624-1094_b8944x7787,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher clair identique 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",rocher gris identique les 3 années,,pas_animal,ia_consensus
+2023_2625-1093_c8448x8433,pas_animal,A_a1,moyenne,"[2017, 2020, 2023]","petits rochers et ombres sur pente, stables",pas_animal,B_b2,moyenne,[],pente caillouteuse,,pas_animal,ia_consensus
+2023_2626-1094_b3384x8934,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher blanc identique 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc blanc avec ombre fixe,,pas_animal,ia_consensus
+2017_2624-1094_o8306x0941,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b2,haute,[2017],mélèze jauni 2017,,pas_animal,ia_consensus
+2017_2626-1091_b0224x9996,pas_animal,A_a1,haute,[],cailloux au bord du levé,pas_animal,B_b2,moyenne,[],"bord du levé, gravier",,pas_animal,ia_consensus
+2017_2623-1092_c4327x6677,pas_animal,A_a1,moyenne,[2017],"creux sombre sur roche, ombre longue 2017",pas_animal,B_b4,moyenne,[2017],petit trou sombre sur rocher,,pas_animal,ia_consensus
+2017_2625-1094_o7554x1457,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b2,haute,[2017],mélèze orange 2017,,pas_animal,ia_consensus
+2023_2623-1094_c8330x6612,objet,A_a1,moyenne,[2023],"objet blanc rond près d'un bâtiment, parasol probable",objet,B_b4,moyenne,[2023],"objet blanc rond près d'une maison, parasol probable",,objet,ia_consensus
+2017_2625-1094_o5058x2598,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b1,haute,[2017],mélèzes jaunis en 2017,,pas_animal,ia_consensus
+2023_2625-1092_o3045x4390,personne,A_a1,moyenne,"[2017, 2020, 2023]","personnes près d'un banc, différentes chaque année",personne,B_b1,moyenne,[2023],"silhouettes sombres, blanches et rouges près d'un banc",,personne,ia_consensus
+2017_2625-1094_o9156x1363,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2017_2626-1092_o0517x3123,objet,A_a1,moyenne,"[2017, 2020, 2023]","balise rouge-blanc fixe, ombre longue en 2017",objet,B_b3,haute,"[2017, 2020, 2023]","poteau ou balise avec longue ombre fine, fixe",,objet,ia_consensus
+2023_2625-1092_o2054x5064,personne,A_a1,moyenne,[2023],"silhouette orange et bleue avec ombre, 2023 seule",personne,B_b4,moyenne,[2023],"taches orange et bleue avec ombres fines, seulement 2023",,personne,ia_consensus
+2020_2623-1094_c2764x1785,pas_animal,A_a1,haute,[],arbres dans l'ombre,pas_animal,B_b3,haute,[],"ombre de forêt, rien au centre",,pas_animal,ia_consensus
+2017_2624-1093_c4758x5699,personne,A_a1,moyenne,[2017],"silhouette sombre à ombre longue sur piste, 2017",personne,B_b3,moyenne,[2017],silhouettes sombres allongées avec ombre longue sur chemin,,personne,ia_consensus
+2023_2624-1093_c7646x1546,objet,A_a1,moyenne,"[2017, 2020, 2023]","ouvrage en béton, petite tache en 2023",incertain,B_b3,basse,[2023],"tache grise floue ~1 m sur ouvrage clair, 2023 seul",objet,objet,ia_arbitrage
+2020_2627-1091_o7700x7551,pas_animal,A_a1,haute,[],neige et blocs de moraine,pas_animal,B_b3,moyenne,[2020],neige et rochers,,pas_animal,ia_consensus
+2017_2627-1091_o0243x8105,pas_animal,A_a1,haute,[2017],"neige, eau de fonte bleue 2017",pas_animal,B_b2,haute,[2017],glace sale et eau de fonte,,pas_animal,ia_consensus
+2017_2623-1093_c0865x7082,pas_animal,A_a1,moyenne,"[2017, 2020]",caillou clair en bord d'ombre d'arbre,pas_animal,B_b2,moyenne,"[2017, 2020]",pierre pâle près ombre,,pas_animal,ia_consensus
+2023_2623-1094_c3647x4923,pas_animal,A_a1,haute,[],forêt,pas_animal,B_b3,haute,[],"forêt, rien au centre",,pas_animal,ia_consensus
+2023_2626-1094_o4353x8451,personne,A_a1,haute,[2023],marcheur orange avec ombre longue sur piste,personne,B_b3,haute,[2023],silhouette orange avec ombre sur chemin,,personne,ia_consensus
+2023_2623-1092_c3032x4526,pas_animal,A_a1,haute,[],blocs et ombre,pas_animal,B_b1,haute,[],rochers et ombre,,pas_animal,ia_consensus
+2017_2624-1094_c8733x6620,pas_animal,A_a1,moyenne,[],"pâturage, petits points clairs",pas_animal,B_b2,basse,[2017],point minuscule,,pas_animal,ia_consensus
+2020_2624-1093_o6091x3061,objet,A_a1,haute,[2020],"conteneur orange et véhicule gris, 2020",objet,B_b4,haute,[2020],benne orange et véhicule gris,,objet,ia_consensus
+2023_2625-1092_b2341x8445,pas_animal,A_a1,haute,"[2017, 2020, 2023]",petit caillou blanc identique 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",cailloux blancs identiques les 3 années,,pas_animal,ia_consensus
+2023_2624-1093_b5518x9068,pas_animal,A_a1,moyenne,[],pâturage uniforme,pas_animal,B_b2,haute,[],herbe,,pas_animal,ia_consensus
+2017_2623-1094_b0011x6158,pas_animal,A_a1,moyenne,[],herbe au bord du levé,pas_animal,B_b1,moyenne,[],herbe et rocher au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_o8918x5281,objet,A_a1,moyenne,[2023],"matériel de chantier coloré sur gravier, 2023",objet,B_b1,moyenne,[2023],"objet rond bleu près de matériel entreposé, 2023",,objet,ia_consensus
+2020_2624-1092_c3354x8962,pas_animal,A_a1,haute,[],ombre et rochers,pas_animal,B_b2,haute,[],ombre et rochers,,pas_animal,ia_consensus
+2023_2625-1093_b9208x3629,pas_animal,A_a1,haute,"[2017, 2020, 2023]",groupe de rochers identique 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rochers avec creux sombres,,pas_animal,ia_consensus
+2023_2624-1093_c5723x8587,personne,A_a1,haute,[2023],deux marcheurs à ombres longues sur sentier,personne,B_b4,haute,[2023],randonneurs avec ombres longues sur un chemin,,personne,ia_consensus
+2023_2624-1091_o1777x0031,pas_animal,A_a1,haute,[],blocs de moraine,pas_animal,B_b1,haute,[],rochers et ombres,,pas_animal,ia_consensus
+2023_2626-1092_o6910x4302,pas_animal,A_a1,haute,[],"rochers dans l'ombre, neige 2023",pas_animal,B_b4,haute,[],rochers et neige dans l'ombre,,pas_animal,ia_consensus
+2017_2627-1091_c4505x9991,pas_animal,A_a1,haute,[],glacier au bord du levé,pas_animal,B_b3,haute,[2017],crevasse ou flaque sur glacier,,pas_animal,ia_consensus
+2023_2624-1093_c1913x1156,pas_animal,A_a1,haute,[],arbres dans l'ombre,pas_animal,B_b3,haute,[],"ombre de forêt, rien au centre",,pas_animal,ia_consensus
+2023_2627-1091_c9994x9432,pas_animal,A_a1,haute,[],glacier au bord du levé,pas_animal,B_b3,haute,[2023],crevasse de glacier au bord du levé,,pas_animal,ia_consensus
+2020_2624-1093_c6808x7064,pas_animal,A_a1,moyenne,[],pâturage uniforme,pas_animal,B_b1,haute,[],"pâturage, rien au centre",,pas_animal,ia_consensus
+2017_2625-1091_o3650x4902,pas_animal,A_a1,haute,[2017],neige et eau de fonte 2017,pas_animal,B_b1,haute,[2017],névé avec eau de fonte et rocher,,pas_animal,ia_consensus
+2023_2625-1091_o7493x7141,pas_animal,A_a1,haute,[2023],neige et débris rocheux,pas_animal,B_b1,haute,[2023],affleurement de débris sur neige,,pas_animal,ia_consensus
+2023_2626-1093_o3746x9028,pas_animal,A_a1,haute,[2023],plaque de neige dans l'ombre 2023,pas_animal,B_b4,moyenne,[2023],reflets bleus dans l'ombre d'un rocher,,pas_animal,ia_consensus
+2023_2625-1092_c1308x4560,pas_animal,A_a1,moyenne,[],"pâturage et sentier, rien au centre",pas_animal,B_b1,haute,[],pâturage sec avec sentier,,pas_animal,ia_consensus
+2023_2624-1094_b8558x5432,objet,A_a1,haute,[2023],"cabanes ou tentes blanches avec ombres, 2023",objet,B_b1,haute,[2023],"tentes ou caisses blanches avec ombre, 2023 seule",,objet,ia_consensus
+2017_2627-1091_o5845x7263,pas_animal,A_a1,haute,"[2017, 2020]","blocs sur glacier, eau de fonte",pas_animal,B_b3,haute,"[2017, 2020]",bloc et eau sur glacier,,pas_animal,ia_consensus
+2017_2623-1091_c4551x5884,pas_animal,A_a1,haute,[],rochers dans l'ombre,pas_animal,B_b4,haute,[],ombre avec rochers éclairés,,pas_animal,ia_consensus
+2020_2625-1091_o7082x4322,incertain,A_a1,basse,[2020],"tache brunâtre diffuse sans ombre, 2020 seule",incertain,B_b4,basse,[2020],"trait fin orangé ~1 m, seulement 2020, objet ou débris",,incertain,ia_consensus
+2023_2626-1092_c1836x4551,personne,A_a1,haute,[2023],"silhouette claire à ombre longue, autre marcheur proche",personne,B_b1,moyenne,[2023],silhouettes avec ombres fines sur terrain clair 2023,,personne,ia_consensus
+2017_2625-1093_o5908x9487,objet,A_a1,basse,"[2017, 2020, 2023]","point blanc fixe 3 années, rouge et ombre 2017",personne,B_b4,haute,[2017],"silhouette rouge et blanche, ombre longue et fine",personne,personne,ia_arbitrage
+2023_2625-1091_c2019x0411,incertain,A_a1,basse,[2023],"petite tache sombre allongée, 2023 seule",pas_animal,B_b4,moyenne,[2023],petit point sombre dans éboulis,incertain,incertain,ia_arbitrage
+2017_2625-1092_b2439x2650,pas_animal,A_a1,haute,"[2017, 2020, 2023]",petit caillou blanc identique 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",petit caillou clair identique les 3 années,,pas_animal,ia_consensus
+2023_2624-1093_o6138x2811,objet,A_a1,haute,[2023],"tente ou bâche orange et objet gris, 2023",objet,B_b1,haute,[2023],"bâche ou matériel orange et caisse grise, chantier",,objet,ia_consensus
+2017_2626-1094_o0365x0347,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b2,haute,[2017],mélèze jauni 2017,,pas_animal,ia_consensus
+2023_2627-1092_o8213x2805,pas_animal,A_a1,haute,[],"ombre de rocher, neige 2023",pas_animal,B_b1,haute,[],"rochers, ombre et neige",,pas_animal,ia_consensus
+2023_2624-1094_c3857x5675,incertain,A_a1,basse,[2023],"deux petites taches blanches ~0,5 m, 2023 seule",incertain,B_b1,basse,[2023],"tache blanche 0,7 m sans ombre, 2023, neige ou objet",,incertain,ia_consensus
+2023_2627-1091_o7826x3440,pas_animal,A_a1,haute,"[2017, 2020, 2023]",tache brune sur roche identique 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",tache brune fixe,,pas_animal,ia_consensus
+2023_2626-1094_b0388x2860,objet,A_a1,basse,"[2017, 2020, 2023]","disque blanc vif fixe 3 années, ombre fine",pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",tache blanche ronde fixe les 3 années,pas_animal,pas_animal,ia_arbitrage
+2017_2626-1092_c0603x2547,objet,A_a1,moyenne,"[2017, 2020, 2023]",bord de toit de bâtiment,objet,B_b3,moyenne,"[2017, 2020, 2023]","matériaux au pied d'un bâtiment, changeants selon années",,objet,ia_consensus
+2020_2624-1094_o2306x4860,objet,A_a1,haute,"[2017, 2020, 2023]",toits de bâtiments,objet,B_b1,haute,"[2017, 2020, 2023]",toit de bâtiment et son ombre,,objet,ia_consensus
+2020_2624-1094_c6952x1462,objet,A_a1,haute,"[2017, 2020, 2023]",pied de poteau près de la voie ferrée,objet,B_b3,haute,"[2017, 2020, 2023]",poteau de caténaire près de la voie ferrée,,objet,ia_consensus
+2017_2623-1093_c0006x8945,pas_animal,A_a1,haute,[],arbre au bord du levé,pas_animal,B_b2,haute,[],"bord du levé, buisson",,pas_animal,ia_consensus
+2023_2624-1093_b4265x6565,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher identique 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierre pâle fixe,,pas_animal,ia_consensus
+2023_2624-1093_c3383x8858,pas_animal,A_a1,moyenne,[],"pâturage, petit creux stable",pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2624-1093_o5911x3050,objet,A_a1,haute,[2023],camion blanc et rouge près d'un bâtiment,objet,B_b2,haute,[2023],véhicule blanc et rouge,,objet,ia_consensus
+2020_2624-1091_b2221x6088,pas_animal,A_a1,haute,[],gravier,pas_animal,B_b1,haute,[],"gravier, rien de net",,pas_animal,ia_consensus
+2023_2624-1094_c8686x5339,objet,A_a1,haute,[2023],"cabane ou caisse en bois avec ombre, 2023",objet,B_b2,haute,[2023],"objets blancs à toit noir, bancs ou caisses",,objet,ia_consensus
+2020_2626-1091_o0036x3107,incertain,A_a1,basse,[2020],"tache brune ~1 m sans ombre, moraine remaniée",pas_animal,B_b2,moyenne,[2020],pierre brune plate dans éboulis,pas_animal,pas_animal,ia_arbitrage
+2023_2623-1092_o5130x7502,objet,A_a1,haute,[2023],"tentes ou véhicules jaune, bleu, sombre sur moraine",objet,B_b3,haute,[2023],"caisses ou matériel jaune, rouge et bleu",,objet,ia_consensus
+2023_2626-1091_o0557x3397,incertain,A_a1,basse,[2023],"tache brune ~1,5 m avec ombre, 2023 seule",pas_animal,B_b4,basse,[2023],"bloc brun ~2,5 m sur moraine, trop gros pour un ongulé",pas_animal,pas_animal,ia_arbitrage
+2020_2626-1094_o4167x0258,objet,A_a1,moyenne,[2020],"objets rouges et blancs sur pré, 2020",objet,B_b4,moyenne,[2020],objets rouges et blancs en paires près d'un refuge,,objet,ia_consensus
+2023_2625-1091_o2470x9649,incertain,A_a1,basse,[2023],"tache brune sur éboulis, 2023 seule",pas_animal,B_b2,basse,[2023],tache brune irrégulière sur gravier,pas_animal,pas_animal,ia_arbitrage
+2023_2623-1092_b7372x1317,pas_animal,A_a1,moyenne,"[2017, 2020, 2023]","petit caillou avec ombre, 3 années",pas_animal,B_b2,haute,"[2017, 2020, 2023]",petite pierre avec ombre fixe,,pas_animal,ia_consensus
+2020_2623-1094_o1850x7689,objet,A_a1,haute,[2020],"bâche ou tente bleue, 2020 seule",objet,B_b3,haute,[2020],"objet bleu, bâche ou tente, près d'un cabanon",,objet,ia_consensus
+2017_2624-1094_o8349x4908,objet,A_a1,haute,[2017],"chantier, objet rouge et poutres",objet,B_b1,haute,[2017],"matériel de chantier, objet rouge et poutres",,objet,ia_consensus
+2017_2626-1092_o7475x5362,objet,A_a1,moyenne,"[2017, 2020, 2023]",terrasse avec tables et parasols,objet,B_b4,moyenne,"[2017, 2020, 2023]",terrasse avec tables et chaises,,objet,ia_consensus
+2017_2624-1093_c0805x2469,incertain,A_a1,basse,[2017],tache bleutée pâle près d'une arche rocheuse,incertain,B_b3,basse,[2017],"tache claire bleutée ~1 m près d'un rocher, seulement 2017",,incertain,ia_consensus
+2023_2624-1094_c3526x2262,pas_animal,A_a1,haute,[],forêt,pas_animal,B_b4,haute,[],forêt dans l'ombre,,pas_animal,ia_consensus
+2023_2626-1092_o6819x4513,pas_animal,A_a1,haute,[],"rochers dans l'ombre, neige 2023",pas_animal,B_b1,haute,[],rochers à l'ombre et neige,,pas_animal,ia_consensus
+2020_2624-1093_c5173x5463,objet,A_a1,haute,[2017],"caisse gris-bleu au bord d'une piste, 2017",objet,B_b4,moyenne,"[2020, 2023]",piquet à ombre fine en bord de route,,objet,ia_consensus
+2017_2625-1093_o0009x7031,objet,A_a1,moyenne,"[2017, 2020, 2023]","balise fixe, rouge et ombre longue en 2017",objet,B_b1,haute,"[2017, 2020, 2023]",balise rouge et blanche fixe avec ombre,,objet,ia_consensus
+2020_2626-1091_o3970x3451,pas_animal,A_a1,basse,[2020],caillou brun parmi le gravier,pas_animal,B_b1,haute,"[2020, 2023]",pierre brunâtre fixe dans éboulis,,pas_animal,ia_consensus
+2017_2627-1091_b8167x7187,pas_animal,A_a1,moyenne,[2017],"ombres de pierres, soleil bas 2017",pas_animal,B_b2,moyenne,[],ombres de cailloux dans gravier,,pas_animal,ia_consensus
+2023_2627-1091_c5463x9989,pas_animal,A_a1,haute,[],glacier au bord du levé,pas_animal,B_b1,haute,[],glacier au bord du levé,,pas_animal,ia_consensus
+2017_2627-1094_o0050x3049,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b2,haute,[2017],mélèze orange dans l'ombre,,pas_animal,ia_consensus
+2023_2623-1094_c7734x1335,pas_animal,A_a1,haute,[],arbres,pas_animal,B_b1,haute,"[2017, 2020, 2023]",conifère,,pas_animal,ia_consensus
+2017_2626-1094_c8500x0353,pas_animal,A_a1,haute,[],rive de lac,pas_animal,B_b4,haute,[],rive de lac,,pas_animal,ia_consensus
+2017_2624-1094_c9651x0005,pas_animal,A_a1,haute,[],arbres au bord du levé,pas_animal,B_b4,haute,[],"bord du levé, forêt",,pas_animal,ia_consensus
+2023_2626-1092_o7392x5172,objet,A_a1,haute,"[2017, 2020, 2023]","bâtiment, fenêtres bleues en 2023",objet,B_b2,haute,[2023],"formes bleues sur bâtiment, bâches",,objet,ia_consensus
+2017_2626-1094_o5448x1220,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b2,haute,[2017],mélèze orange dans l'ombre,,pas_animal,ia_consensus
+2020_2623-1091_b8033x1473,pas_animal,A_a1,haute,"[2020, 2023]",petit rocher blanc de moraine,pas_animal,B_b3,moyenne,[],"moraine, rien de distinct",,pas_animal,ia_consensus
+2017_2625-1094_b4985x9276,pas_animal,A_a1,haute,"[2017, 2020, 2023]",rocher pâle identique 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",cailloux pâles identiques les 3 années,,pas_animal,ia_consensus
+2023_2626-1091_b2618x4323,pas_animal,A_a1,haute,[],moraine,pas_animal,B_b4,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2020_2624-1092_c1270x2197,incertain,A_a1,basse,[2020],"minuscule point sombre et rose, 2020 seule",incertain,B_b2,basse,[2020],"minuscule paire sombre-claire, personne possible",,incertain,ia_consensus
+2023_2625-1091_o9594x4412,pas_animal,A_a1,haute,[2023],"blocs avec ombres, moraine",pas_animal,B_b3,moyenne,[2023],ombre entre blocs,,pas_animal,ia_consensus
+2017_2624-1094_o1860x6753,objet,A_a1,haute,"[2017, 2020]",élément rouge sur mur de bâtiment,objet,B_b1,haute,"[2017, 2020]",élément rouge sur toit de chalet,,objet,ia_consensus
+2020_2624-1093_c6355x3126,pas_animal,A_a1,moyenne,[],pâturage uniforme,pas_animal,B_b3,haute,[],"herbe, rien au centre",,pas_animal,ia_consensus
+2023_2626-1092_o5585x4365,pas_animal,A_a1,haute,[],"ombre profonde, neige 2023",pas_animal,B_b1,haute,[],ombre de versant avec plaques de neige,,pas_animal,ia_consensus
+2023_2623-1091_o7946x1601,pas_animal,A_a1,haute,[],blocs de moraine,pas_animal,B_b4,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2023_2624-1094_c0525x0008,pas_animal,A_a1,haute,[],arbres dans l'ombre au bord du levé,pas_animal,B_b1,haute,"[2020, 2023]",cime de conifère en forêt au bord du levé,,pas_animal,ia_consensus
+2017_2626-1092_o4845x5723,personne,A_a1,haute,[2017],"point rouge avec ombre longue, autres marcheurs proches",personne,B_b4,haute,[2017],"silhouette rouge, ombre longue fine, sentier avec randonneurs",,personne,ia_consensus
+2017_2626-1094_o4139x2230,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèze jauni 2017,,pas_animal,ia_consensus
+2023_2624-1094_c1322x6670,incertain,A_a1,basse,[2023],"petite tache blanc-bleu sans ombre, 2023 seule",incertain,B_b1,basse,[2023],"tache blanche 0,7 m sans ombre près d'un mur, 2023",,incertain,ia_consensus
+2017_2627-1093_o5884x1679,objet,A_a1,moyenne,"[2017, 2020, 2023]",objet rouge vif fixe 3 années sur éboulis,objet,B_b2,moyenne,"[2017, 2020, 2023]","tache rouge vif fixe, balise peinte probable",,objet,ia_consensus
+2023_2625-1092_o2016x5210,personne,A_a1,moyenne,[2023],"ombre longue et fine, pied rouge, 2023",personne,B_b4,haute,[2023],"randonneurs avec ombres longues, silhouette rouge au centre",,personne,ia_consensus
+2023_2626-1092_c0963x8364,pas_animal,A_a1,moyenne,"[2020, 2023]",petits cailloux blancs,pas_animal,B_b4,moyenne,[2023],petits cailloux blancs,,pas_animal,ia_consensus
+2017_2625-1091_c0646x0869,pas_animal,A_a1,haute,[],ombre et végétation au bord d'une piste,pas_animal,B_b3,haute,"[2017, 2020, 2023]",ombre d'arbres sur sol clair,,pas_animal,ia_consensus
+2020_2624-1094_c2401x5041,objet,A_a1,haute,"[2017, 2020, 2023]",toits de bâtiments,objet,B_b2,haute,"[2017, 2020, 2023]",toit de bâtiment,,objet,ia_consensus
+2023_2624-1091_o2640x5877,incertain,A_a1,basse,[2023],"masse brune arrondie ~1,3 m avec ombre, ligne courbe",incertain,B_b3,basse,[2023],"forme claire ronde avec grande ombre, seulement 2023, bloc ou bête",,incertain,ia_consensus
+2020_2624-1094_c8909x6038,pas_animal,A_a1,moyenne,[],pâturage uniforme,pas_animal,B_b1,haute,[],"pâturage uniforme, rien au centre",,pas_animal,ia_consensus
+2020_2623-1094_c7598x6549,objet,A_a1,moyenne,[2020],"matériel et caisses près d'une piste, 2020",objet,B_b2,basse,[2020],objets sombres près véhicules,,objet,ia_consensus
+2017_2625-1094_c7958x1914,pas_animal,A_a1,haute,[],blocs dans l'ombre,pas_animal,B_b4,moyenne,[],"forêt sombre, rien de net",,pas_animal,ia_consensus
+2017_2624-1092_c3157x2973,pas_animal,A_a1,basse,[2017],"petit point blanc sans ombre, 2017 seule",pas_animal,B_b2,basse,[2017],petit point pâle,,pas_animal,ia_consensus
+2017_2626-1094_o5933x0762,pas_animal,A_a1,haute,"[2017, 2020, 2023]",mélèze jauni en 2017,pas_animal,B_b2,haute,[2017],mélèzes jaunis dans l'ombre,,pas_animal,ia_consensus
+2023_2623-1094_c8918x0702,pas_animal,A_a2,haute,[],"ombre de forêt, rien au centre",pas_animal,B_b3,haute,"[2017, 2020, 2023]",couronnes d'arbres et ombre de forêt,,pas_animal,ia_consensus
+2017_2624-1093_c2572x5576,animal,A_a2,moyenne,[2017],"tache blanche 2017 seule, près d'un groupe de moutons",animal,B_b1,moyenne,[2017],"taches crème ovales avec ombre, en groupe, 2017 seule : moutons",,animal,ia_consensus
+2020_2624-1094_c9015x0009,pas_animal,A_a2,haute,[],forêt sombre en bord de levé,pas_animal,B_b1,haute,[],forêt au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_c7210x0909,pas_animal,A_a2,haute,[],ombre de forêt,pas_animal,B_b2,haute,[],ombre de forêt,,pas_animal,ia_consensus
+2017_2624-1094_o9572x1866,pas_animal,A_a2,haute,[2017],"mélèze jauni 2017, vert ensuite",pas_animal,B_b2,haute,[2017],mélèze orange 2017,,pas_animal,ia_consensus
+2017_2625-1093_c1576x9831,incertain,A_a2,basse,[2017],"tache brune sombre avec point blanc, 2017 seulement",incertain,B_b3,basse,[2017],"tache blanche et taches sombres, 2017 seul, bêtes ou sol nu",,incertain,ia_consensus
+2023_2625-1094_c3205x2148,pas_animal,A_a2,haute,[],ombre de forêt,pas_animal,B_b2,haute,[],ombre de forêt,,pas_animal,ia_consensus
+2020_2625-1093_c9950x1384,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bord d'ombre de falaise rocheuse,pas_animal,B_b3,moyenne,[],bord d'ombre et rochers,,pas_animal,ia_consensus
+2020_2626-1093_b0430x3982,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc rocheux et ombre identiques 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair avec ombre fixe,,pas_animal,ia_consensus
+2017_2624-1091_b5634x5695,pas_animal,A_a2,moyenne,[2017],creux d'ombre bleue dans la neige 2017,pas_animal,B_b1,moyenne,[2017],"taches bleutées de fonte sur névé, plusieurs alentour",,pas_animal,ia_consensus
+2023_2626-1093_c1150x6855,personne,A_a2,moyenne,[2023],"silhouette sombre et bleue, ombre vers le haut, 2023",personne,B_b1,moyenne,[2023],"silhouette sombre et bleue sur rocher, ombre, 2023 seule",,personne,ia_consensus
+2023_2626-1092_o7410x5135,objet,A_a2,moyenne,"[2017, 2023]",taches blanches sur toit de bâtiment,objet,B_b4,moyenne,"[2017, 2023]",bord de toit de bâtiment,,objet,ia_consensus
+2017_2626-1094_o0812x0198,pas_animal,A_a2,haute,[2017],mélèze orange 2017,pas_animal,B_b2,haute,[2017],mélèzes jaunis 2017,,pas_animal,ia_consensus
+2020_2626-1094_b0389x2858,objet,A_a2,basse,"[2017, 2020, 2023]",disque blanc très brillant fixe 3 années,pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",tache blanche ronde fixe les 3 années,pas_animal,pas_animal,ia_arbitrage
+2023_2627-1091_o1795x5519,incertain,A_a2,basse,[2023],"petite tache brune sur gravier, 2023, sans forme",pas_animal,B_b2,basse,[2023],petite pierre brune avec ombre,pas_animal,pas_animal,ia_arbitrage
+2023_2626-1094_o8148x0458,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",blocs clairs d'éboulis,pas_animal,B_b1,moyenne,"[2017, 2020, 2023]",cailloux blancs en bordure d'éboulis,,pas_animal,ia_consensus
+2023_2623-1092_b4013x9075,pas_animal,A_a2,haute,"[2017, 2020, 2023]",blocs rocheux et ombres identiques,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rocher et ombres fixes,,pas_animal,ia_consensus
+2020_2624-1093_c3686x8370,pas_animal,A_a2,moyenne,[],"prairie, rien de net au centre",pas_animal,B_b4,moyenne,[],prairie avec petites taches pâles,,pas_animal,ia_consensus
+2023_2626-1092_o6525x5557,personne,A_a2,haute,[2023],"foule le long du mur, plateforme du Gornergrat",personne,B_b4,moyenne,[2023],rangée de personnes le long d'un garde-corps,,personne,ia_consensus
+2017_2627-1094_c1288x3390,pas_animal,A_a2,moyenne,[],"ombre profonde 2017, rochers ensuite",pas_animal,B_b2,haute,[],ombre et rochers,,pas_animal,ia_consensus
+2017_2625-1093_b9709x2447,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques 3 années,pas_animal,B_b4,moyenne,"[2017, 2020, 2023]",bloc clair avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2626-1092_o7353x5176,objet,A_a2,moyenne,"[2017, 2020, 2023]",bord de toit de bâtiment,objet,B_b4,moyenne,[2023],"cour de bâtiment, formes bleues",,objet,ia_consensus
+2023_2624-1092_b5489x3041,personne,A_a2,moyenne,[2023],"point blanc avec ombre fine vers le haut, 2023",personne,B_b4,moyenne,[2023],silhouette claire avec ombre longue et fine,,personne,ia_consensus
+2023_2625-1093_b4514x2051,pas_animal,A_a2,moyenne,[],"prairie caillouteuse, rien de net",pas_animal,B_b2,haute,[],"gravier uniforme, rien au centre",,pas_animal,ia_consensus
+2023_2625-1092_c5105x5255,personne,A_a2,moyenne,[2023],"silhouette sombre et rouge, ombre fine, 2023 seulement",personne,B_b3,moyenne,[2023],"petite silhouette sombre avec ombre, autre semblable à côté",,personne,ia_consensus
+2017_2625-1093_c1688x8786,objet,A_a2,basse,[2017],"ovale blanc net 2017 près d'un engin, sac probable",incertain,B_b1,basse,[2017],"tache blanche ovale 1 m, 2017 seule, sans ombre",incertain,incertain,ia_arbitrage
+2020_2625-1092_o8300x4216,personne,A_a2,basse,[2020],"point rouge-orange avec petite ombre, 2020 seulement",personne,B_b3,moyenne,[2020],"petite silhouette rouge-orange avec ombre, seulement 2020",,personne,ia_consensus
+2020_2624-1091_b7903x8768,pas_animal,A_a2,moyenne,[],"éboulis, ombres de pierres",pas_animal,B_b1,moyenne,[],ombre de caillou dans gravier,,pas_animal,ia_consensus
+2020_2623-1094_c6196x5220,pas_animal,A_a2,haute,"[2017, 2020]",pierre claire fixe 2017 et 2020,pas_animal,B_b4,haute,"[2017, 2020]",caillou clair identique 2017 et 2020,,pas_animal,ia_consensus
+2017_2627-1091_c5700x9992,pas_animal,A_a2,haute,[],glacier en bord de levé,pas_animal,B_b2,haute,[],"glacier, bord du levé",,pas_animal,ia_consensus
+2017_2624-1094_c7314x8883,incertain,A_a2,basse,[2017],petite tache claire floue 2017,pas_animal,B_b4,moyenne,"[2017, 2020, 2023]",petits cailloux pâles dans l'herbe,animal,incertain,ia_desaccord
+2020_2625-1093_c8780x4175,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]","affleurement rocheux, éclairage variable",pas_animal,B_b4,moyenne,"[2017, 2020, 2023]",rochers avec ombre présents les 3 années,,pas_animal,ia_consensus
+2023_2624-1091_b5829x2178,pas_animal,A_a2,haute,[],"gravier, rien au centre",pas_animal,B_b3,moyenne,[],"éboulis, rien de distinct",,pas_animal,ia_consensus
+2023_2624-1092_o9242x7284,pas_animal,A_a2,moyenne,[2023],neige bleutée dans l'ombre,pas_animal,B_b4,haute,[2023],neige bleutée dans l'ombre,,pas_animal,ia_consensus
+2020_2627-1093_b3853x4657,pas_animal,A_a2,haute,"[2017, 2020, 2023]",blocs rocheux identiques,pas_animal,B_b1,haute,"[2017, 2020, 2023]",blocs et ombres fixes,,pas_animal,ia_consensus
+2023_2624-1091_o0911x3530,pas_animal,A_a2,moyenne,"[2020, 2023]",pierre brune ronde sur moraine,pas_animal,B_b1,moyenne,"[2020, 2023]",pierre brunâtre avec ombre dans moraine,,pas_animal,ia_consensus
+2020_2626-1094_c4164x1208,pas_animal,A_a2,moyenne,[2020],"point pâle minuscule, pierre ou fleur",pas_animal,B_b3,moyenne,[],petit point pâle dans l'herbe,,pas_animal,ia_consensus
+2023_2626-1092_o3718x4190,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]","bloc et ombre fixes, neige en 2023",pas_animal,B_b2,haute,"[2017, 2020, 2023]","rocher et ombre, neige 2023",,pas_animal,ia_consensus
+2017_2624-1094_c7259x1966,pas_animal,A_a2,haute,[],"prairie, rien au centre",pas_animal,B_b3,haute,[],"prairie, rien au centre",,pas_animal,ia_consensus
+2020_2624-1092_c2724x0371,pas_animal,A_a2,moyenne,[],prairie avec pierres fixes,pas_animal,B_b3,moyenne,[],"herbe, rien de net au centre",,pas_animal,ia_consensus
+2017_2625-1094_o9736x0250,pas_animal,A_a2,haute,[2017],mélèze jauni 2017,pas_animal,B_b2,haute,[2017],mélèzes orange 2017,,pas_animal,ia_consensus
+2023_2626-1092_o7256x5488,personne,A_a2,haute,[2023],plusieurs personnes près de la balustrade,personne,B_b2,haute,[2023],personnes le long de la balustrade,,personne,ia_consensus
+2023_2627-1092_o9998x3558,pas_animal,A_a2,haute,[],éboulis en bord de levé,pas_animal,B_b3,haute,"[2017, 2020, 2023]",éboulis au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_c3438x5272,pas_animal,A_a2,moyenne,[],"herbe près de la route, rien de net",pas_animal,B_b4,moyenne,[],"herbe près d'une route, rien de net",,pas_animal,ia_consensus
+2023_2626-1093_o3710x6598,pas_animal,A_a2,haute,"[2017, 2020, 2023]",éboulis et ombre de bloc fixes,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierres blanches et ombre fixes,,pas_animal,ia_consensus
+2023_2626-1092_o6840x4096,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]","blocs et ombres fixes, neige 2023",pas_animal,B_b2,moyenne,[2023],"blocs, ombres et neige",,pas_animal,ia_consensus
+2020_2626-1092_c3741x2242,pas_animal,A_a2,haute,"[2017, 2020, 2023]","rive de lac, blocs fixes",pas_animal,B_b2,haute,"[2017, 2020, 2023]","rive de lac, galets",,pas_animal,ia_consensus
+2017_2624-1094_c7778x1147,pas_animal,A_a2,haute,[],ombre de forêt,pas_animal,B_b4,haute,[],forêt dans l'ombre,,pas_animal,ia_consensus
+2020_2627-1091_b5750x1320,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc blanc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2624-1092_o5837x0234,personne,A_a2,haute,[2023],"personne en rouge, groupe autour d'un rocher",personne,B_b4,haute,[2023],"groupe de personnes autour d'un rocher, silhouette rouge",,personne,ia_consensus
+2023_2623-1091_o9706x4409,pas_animal,A_a2,moyenne,[2023],ombres de pierres sur moraine,incertain,B_b2,basse,[2023],"deux taches sombres compactes, 2023 seule",pas_animal,pas_animal,ia_arbitrage
+2023_2623-1092_o5842x1152,objet,A_a2,moyenne,"[2017, 2020, 2023]","point orange fixe dans l'ombre, 3 années",objet,B_b4,moyenne,"[2017, 2020, 2023]","point orange fixe dans l'ombre, les 3 années",,objet,ia_consensus
+2017_2625-1093_o3253x6816,objet,A_a2,basse,"[2017, 2020, 2023]","balise probable : point fixe 3 années, ombre longue 2017",objet,B_b1,haute,"[2017, 2020, 2023]",balise rouge et blanche fixe avec ombre,,objet,ia_consensus
+2017_2625-1093_b4470x1036,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierres claires fixes,pas_animal,B_b4,haute,"[2017, 2020, 2023]",cailloux pâles identiques les 3 années,,pas_animal,ia_consensus
+2017_2626-1094_c0466x0026,pas_animal,A_a2,haute,[2017],"mélèze dans l'ombre, bord de levé",pas_animal,B_b1,haute,[2017],petit mélèze jauni en 2017,,pas_animal,ia_consensus
+2023_2625-1092_o5028x5254,personne,A_a2,moyenne,[2023],"silhouette sombre et rouge, ombre fine, 2023",personne,B_b3,haute,[2023],petite silhouette rose avec ombre fine sombre,,personne,ia_consensus
+2023_2624-1094_c7277x0003,pas_animal,A_a2,haute,[],forêt en bord de levé,pas_animal,B_b4,moyenne,[],"bord du levé, forêt sombre",,pas_animal,ia_consensus
+2023_2623-1092_o8612x9642,pas_animal,A_a2,moyenne,[],"éboulis, ombres de pierres",pas_animal,B_b1,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2020_2626-1094_b2923x7122,pas_animal,A_a2,haute,"[2017, 2020, 2023]",buisson vert et pierre fixes,pas_animal,B_b2,haute,"[2017, 2020, 2023]",buisson vert identique,,pas_animal,ia_consensus
+2023_2626-1092_o6111x5337,personne,A_a2,haute,[2023],personne en rouge sur la place du Gornergrat,personne,B_b1,haute,[2023],personne en rouge parmi la foule 2023,,personne,ia_consensus
+2023_2625-1093_b2697x7248,pas_animal,A_a2,haute,"[2017, 2020, 2023]",fissure et ombre de terrain fixes,pas_animal,B_b2,haute,"[2017, 2020, 2023]",fissure et pierres fixes,,pas_animal,ia_consensus
+2017_2624-1094_c3665x0009,pas_animal,A_a2,haute,[],forêt en bord de levé,pas_animal,B_b4,haute,[],"bord du levé, forêt",,pas_animal,ia_consensus
+2020_2624-1091_b7317x6664,pas_animal,A_a2,haute,[],"gravier, rien au centre",pas_animal,B_b4,haute,[],"gravier uniforme, rien de net au centre",,pas_animal,ia_consensus
+2017_2626-1094_b7197x3095,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",pierres fixes dans l'herbe,pas_animal,B_b3,moyenne,[],"herbe et cailloux, rien de net au centre",,pas_animal,ia_consensus
+2023_2623-1094_b8330x6611,objet,A_a2,basse,[2023],"disque blanc rond près d'une maison, parasol probable",incertain,B_b2,basse,[2023],rond blanc à sommet noir près cabane,objet,objet,ia_arbitrage
+2023_2627-1093_o4164x2442,pas_animal,A_a2,haute,[],"éboulis, rien au centre",pas_animal,B_b3,moyenne,"[2017, 2020, 2023]","ombres d'éboulis, rien de distinct",,pas_animal,ia_consensus
+2023_2625-1092_o3236x4380,objet,A_a2,moyenne,"[2017, 2020, 2023]","objet rectangulaire fixe 3 années, orange en 2023",personne,B_b1,moyenne,[2023],"objet fixe, deux ombres fines de personnes en 2023",personne,personne,ia_arbitrage
+2020_2625-1094_c7067x9104,pas_animal,A_a2,moyenne,"[2017, 2020]",trait clair fixe dans l'herbe,pas_animal,B_b3,moyenne,[],herbe et petits cailloux,,pas_animal,ia_consensus
+2023_2623-1091_c6236x9998,pas_animal,A_a2,haute,[],éboulis en bord de levé,pas_animal,B_b3,moyenne,"[2017, 2020, 2023]",pierres au bord du levé,,pas_animal,ia_consensus
+2017_2625-1094_o3061x3208,pas_animal,A_a2,haute,[2017],mélèze jauni 2017,pas_animal,B_b2,haute,[2017],mélèze orange dans l'ombre,,pas_animal,ia_consensus
+2023_2625-1094_c8115x5963,pas_animal,A_a2,moyenne,[],"prairie caillouteuse, rien au centre",pas_animal,B_b3,moyenne,[],"herbe près d'un chemin, rien de net",,pas_animal,ia_consensus
+2023_2625-1091_o4116x4232,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",rebord rocheux et ombre fixes,pas_animal,B_b2,haute,"[2017, 2020, 2023]",fissure rocheuse et ombre,,pas_animal,ia_consensus
+2023_2624-1094_c7349x5888,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b3,haute,[],"prairie, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_c4511x5730,incertain,A_a2,basse,[2023],"tache blanche irrégulière 2023 seule, mouton possible",incertain,B_b2,basse,[2023],"petite tache blanche, 2023 seule",,incertain,ia_consensus
+2017_2625-1093_b7192x0669,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b3,haute,"[2017, 2020, 2023]",rocher identique les 3 années,,pas_animal,ia_consensus
+2023_2626-1092_o5428x4056,pas_animal,A_a2,moyenne,[],"ombre profonde, neige bleutée 2023",pas_animal,B_b3,haute,[],ombre et neige,,pas_animal,ia_consensus
+2023_2626-1092_o4093x4731,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b3,haute,"[2017, 2020, 2023]",bloc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2627-1091_b5750x1320,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre avec ombre identique les 3 années,,pas_animal,ia_consensus
+2020_2623-1093_c0023x0518,pas_animal,A_a2,haute,[],forêt en bord de levé,pas_animal,B_b3,haute,[],ombre de forêt au bord du levé,,pas_animal,ia_consensus
+2023_2624-1092_b1431x2226,personne,A_a2,moyenne,[2023],"silhouettes sombres, rose et blanc, sur sentier 2023",personne,B_b4,haute,[2023],deux personnes avec ombres longues sur sentier,,personne,ia_consensus
+2017_2623-1091_b8446x8864,pas_animal,A_a2,haute,[],"éboulis, rien au centre",pas_animal,B_b4,haute,[],"gravier, rien de net",,pas_animal,ia_consensus
+2017_2627-1093_o3279x6164,objet,A_a2,haute,[2017],"véhicule blanc et noir sur piste, 2017",objet,B_b1,haute,[2017],"véhicule blanc et rouge, 2017 seule",,objet,ia_consensus
+2017_2626-1094_o2323x0894,pas_animal,A_a2,haute,[2017],mélèze jauni 2017,pas_animal,B_b4,haute,[2017],mélèze jauni en forêt,,pas_animal,ia_consensus
+2023_2625-1092_o3042x4989,personne,A_a2,haute,[2023],plusieurs randonneurs sur le sentier,personne,B_b2,haute,[2023],randonneurs à ombres fines sur sentier,,personne,ia_consensus
+2023_2624-1094_c3494x6272,incertain,A_a2,basse,[2023],"petit croissant blanc 2023 seul, petit pour un mouton",incertain,B_b2,basse,[2023],"petite tache blanche nette, 2023 seule",,incertain,ia_consensus
+2017_2625-1094_o7393x1984,pas_animal,A_a2,haute,[2017],mélèzes jaunis 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèzes jaunis 2017,,pas_animal,ia_consensus
+2023_2624-1092_c7152x5328,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et petite pierre fixes,pas_animal,B_b2,haute,"[2017, 2020, 2023]",bloc rocheux et caillou fixes,,pas_animal,ia_consensus
+2020_2624-1094_o1560x5387,objet,A_a2,haute,[2020],"objet rectangulaire orange, aire de jeux",objet,B_b1,moyenne,[2020],"objet rectangulaire orange sur herbe, matelas ou transat",,objet,ia_consensus
+2020_2623-1094_c0593x5208,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",rebord de terrain fixe dans la pelouse,objet,B_b4,moyenne,"[2017, 2020, 2023]","poutre ou barrière avec ombre, fixe",objet,objet,ia_arbitrage
+2017_2626-1092_b7284x1632,pas_animal,A_a2,haute,"[2017, 2020, 2023]",blocs blancs identiques,pas_animal,B_b4,haute,"[2017, 2020, 2023]",blocs blancs identiques les 3 années,,pas_animal,ia_consensus
+2020_2627-1092_b2913x4053,pas_animal,A_a2,moyenne,[],"éboulis, neige en 2023",pas_animal,B_b4,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2020_2627-1093_o5884x1677,objet,A_a2,moyenne,"[2017, 2020, 2023]","objet rouge fixe dans l'éboulis, 3 années",objet,B_b1,haute,"[2017, 2020, 2023]",objet rouge fixe dans éboulis les 3 années,,objet,ia_consensus
+2023_2623-1091_o7211x2141,pas_animal,A_a2,moyenne,[],"éboulis, ombres de pierres",pas_animal,B_b3,moyenne,[2023],ombres entre blocs d'éboulis,,pas_animal,ia_consensus
+2020_2626-1091_b0380x4690,pas_animal,A_a2,moyenne,[],"moraine caillouteuse, rien de net",pas_animal,B_b2,moyenne,[],"gravier, rien de net",,pas_animal,ia_consensus
+2017_2626-1091_o5512x8506,pas_animal,A_a2,haute,[2017],trou d'eau bleu sur glacier,pas_animal,B_b3,haute,[2017],petit trou d'eau bleu sur glacier,,pas_animal,ia_consensus
+2020_2625-1091_o8091x2504,pas_animal,A_a2,haute,"[2017, 2020, 2023]",tache de débris brune fixe,pas_animal,B_b3,haute,"[2017, 2020, 2023]",tache brune de sol identique les 3 années,,pas_animal,ia_consensus
+2023_2627-1091_b5695x1408,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierres blanches identiques,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierres blanches fixes,,pas_animal,ia_consensus
+2023_2624-1094_c6436x5574,pas_animal,A_a2,moyenne,[],"prairie près de la voie, rien de net",pas_animal,B_b2,moyenne,[],"herbe, petits points pâles",,pas_animal,ia_consensus
+2017_2625-1094_b6373x9774,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc identique 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierre triangulaire fixe,,pas_animal,ia_consensus
+2020_2624-1092_c4815x7588,pas_animal,A_a2,moyenne,[2020],taches de soleil dans l'ombre portée,pas_animal,B_b2,moyenne,[],ombre et rochers,,pas_animal,ia_consensus
+2023_2624-1093_c6649x1904,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bord de route et ombre,pas_animal,B_b3,moyenne,[],bord de route et ombre de talus,,pas_animal,ia_consensus
+2017_2626-1091_o3451x6216,pas_animal,A_a2,haute,[2017],"neige et rocher, ombre bleue",pas_animal,B_b4,haute,[2017],eau de fonte au bord du glacier,,pas_animal,ia_consensus
+2017_2623-1092_b8713x1282,pas_animal,A_a2,haute,"[2017, 2020, 2023]",petite pierre fixe,pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",petite pierre pâle fixe,,pas_animal,ia_consensus
+2020_2625-1094_c2440x2414,pas_animal,A_a2,haute,[],ombre de forêt,pas_animal,B_b2,haute,[],ombre de forêt,,pas_animal,ia_consensus
+2020_2624-1094_c2034x5593,objet,A_a2,moyenne,[2020],blocs sombres rectangulaires le long d'une conduite,objet,B_b4,moyenne,[2020],"rectangles sombres reliés par ligne brune, clôture ou matériel",,objet,ia_consensus
+2023_2623-1091_c5348x6010,pas_animal,A_a2,haute,"[2017, 2020, 2023]",rocher et ombre fixes,pas_animal,B_b2,haute,[],rochers et ombre,,pas_animal,ia_consensus
+2020_2624-1094_c9901x8210,incertain,A_a2,basse,[2020],"petit point sombre 2020 seul, sans forme",incertain,B_b3,basse,[2020],"petite tache sombre ronde au bord du chemin, seulement 2020",,incertain,ia_consensus
+2017_2627-1093_o9997x2123,pas_animal,A_a2,haute,[],éboulis en bord de levé,pas_animal,B_b2,moyenne,[],"bord du levé, éboulis",,pas_animal,ia_consensus
+2017_2624-1094_c7140x8926,pas_animal,A_a2,moyenne,[],"prairie caillouteuse, rien de net",pas_animal,B_b1,haute,[],"pâturage avec petits cailloux, rien de net",,pas_animal,ia_consensus
+2017_2625-1091_b1288x7121,pas_animal,A_a2,haute,[2017],bord de neige et ombre bleue,pas_animal,B_b1,haute,[2017],bord de névé avec eau de fonte,,pas_animal,ia_consensus
+2023_2623-1094_o1735x2825,objet,A_a2,haute,"[2017, 2020, 2023]",banc ou table fixe près de la route,objet,B_b1,moyenne,"[2017, 2020, 2023]",forme rectangulaire orange fixe au bord de route,,objet,ia_consensus
+2017_2624-1094_c7593x8694,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b1,haute,"[2017, 2020, 2023]",petit caillou clair fixe,,pas_animal,ia_consensus
+2023_2626-1094_c4841x7384,pas_animal,A_a2,moyenne,[],"prairie, point pâle minuscule",pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2020_2623-1094_o3177x5128,objet,A_a2,haute,[2020],parasols orange sur terrasse,objet,B_b3,haute,[2020],matériel orange et rouge près d'un bâtiment,,objet,ia_consensus
+2023_2626-1092_o2936x0421,objet,A_a2,basse,"[2017, 2020, 2023]","disque brun régulier fixe, couvercle probable",objet,B_b2,basse,"[2017, 2020, 2023]","disque brun-rouille fixe, couvercle probable",,objet,ia_consensus
+2023_2626-1092_o0752x8487,personne,A_a2,haute,[2023],"silhouette sombre et rouge sur sentier, 2023",personne,B_b1,haute,[2023],randonneur avec ombre sur sentier 2023,,personne,ia_consensus
+2023_2627-1094_c4190x1791,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b4,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2627-1091_b0045x0972,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",pierres fixes dans l'herbe,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierres identiques les 3 années,,pas_animal,ia_consensus
+2020_2624-1093_c9903x8736,pas_animal,A_a2,haute,[],"prairie, rien au centre",pas_animal,B_b4,haute,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2623-1094_b8774x8826,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc blanc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2626-1093_b1072x5914,pas_animal,A_a2,moyenne,[],"éboulis, rien de net",pas_animal,B_b4,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2020_2626-1092_o8113x5306,personne,A_a2,moyenne,[2020],"personne en rouge près des bancs, place bondée",personne,B_b3,haute,[2020],"personnes sur une place, une en orange au centre",,personne,ia_consensus
+2017_2626-1091_b5779x4047,pas_animal,A_a2,basse,[2017],ovales gris comme les pierres voisines,pas_animal,B_b4,moyenne,[2017],cailloux pâles,,pas_animal,ia_consensus
+2023_2625-1094_c0878x9487,incertain,A_a2,basse,[2023],"petite tache blanche 2023, pierre ou neige",pas_animal,B_b2,moyenne,[2023],"arête rocheuse, neige 2023",incertain,incertain,ia_arbitrage
+2023_2624-1094_b7458x9053,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b3,haute,"[2017, 2020, 2023]",bloc rocheux avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2624-1093_c1905x7644,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",affleurement gris fixe,pas_animal,B_b4,haute,"[2017, 2020, 2023]",pierre grise identique les 3 années,,pas_animal,ia_consensus
+2020_2624-1094_c7303x0025,pas_animal,A_a2,haute,[],ombre de forêt en bord de levé,pas_animal,B_b4,haute,[],"bord du levé, forêt sombre",,pas_animal,ia_consensus
+2020_2627-1093_c9711x7700,pas_animal,A_a2,haute,"[2017, 2020, 2023]",ombres de rochers,pas_animal,B_b1,haute,[],ombres de rochers en bord de pente claire,,pas_animal,ia_consensus
+2017_2624-1093_c6959x2221,pas_animal,A_a2,moyenne,[],bord de route et ombre,pas_animal,B_b3,moyenne,[],talus herbeux près d'un mur,,pas_animal,ia_consensus
+2020_2625-1092_o1860x2826,personne,A_a2,haute,[2020],"ouvriers en orange, ombres longues, près de la voie",personne,B_b4,haute,[2020],ouvriers en orange avec ombres longues sur la voie,,personne,ia_consensus
+2017_2626-1092_o8470x5198,personne,A_a2,basse,[2017],"point rouge avec ombre au bord du sentier, 2017",personne,B_b3,basse,[2017],"tache rose-rouge au bord du chemin, randonneurs proches",,personne,ia_consensus
+2020_2626-1091_o3038x3232,incertain,A_a2,basse,[2020],"bloc brun sur glace 2020, rocher mobile ou animal",pas_animal,B_b3,basse,[2020],tache brune lisse sans ombre sur glacier,pas_animal,pas_animal,ia_arbitrage
+2023_2623-1092_b6982x2931,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierres fixes,pas_animal,B_b1,haute,"[2017, 2020, 2023]",cailloux clairs fixes dans pâturage,,pas_animal,ia_consensus
+2020_2624-1093_c9244x4688,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",tache sombre et rigole fixes,pas_animal,B_b4,moyenne,[],"herbe et rigole rocheuse, rien de net",,pas_animal,ia_consensus
+2017_2625-1094_c8257x1745,pas_animal,A_a2,moyenne,[2017],mélèze jauni et pierre dans l'ombre,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèzes jaunis 2017,,pas_animal,ia_consensus
+2020_2623-1094_c0792x4863,incertain,A_a2,basse,[2020],petit point blanc 2020 seul près d'un bâtiment,incertain,B_b3,basse,[2020],"tache blanche ronde ~1 m sur herbe, 2020 seul",,incertain,ia_consensus
+2023_2626-1092_o8271x3871,pas_animal,A_a2,moyenne,[],éboulis et ombres,pas_animal,B_b4,haute,[],éboulis avec ombres,,pas_animal,ia_consensus
+2017_2625-1094_b5728x9344,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc identique,pas_animal,B_b3,haute,"[2017, 2020, 2023]",rocher identique les 3 années,,pas_animal,ia_consensus
+2023_2626-1094_b3371x5530,pas_animal,A_a2,haute,"[2017, 2020, 2023]",banquettes de terrain et ombres,pas_animal,B_b1,haute,[],bande d'éboulis,,pas_animal,ia_consensus
+2023_2623-1094_c3576x7130,pas_animal,A_a2,haute,[],ombres d'arbres,pas_animal,B_b1,haute,[],ombres d'arbres sur herbe,,pas_animal,ia_consensus
+2020_2625-1093_c8638x4085,incertain,A_a2,moyenne,[2020],"ovale clair à bout sombre, 2020 seul, mouton possible",incertain,B_b2,basse,[2020],"petite tache blanche avec ombre, 2020 seule",,incertain,ia_consensus
+2020_2624-1093_c5006x4472,personne,A_a2,basse,[2020],"forme blanche avec ombre longue et fine, 2020",personne,B_b1,moyenne,[2020],"silhouette blanche avec ombre fine et sombre, 2020 seule",,personne,ia_consensus
+2020_2626-1094_c8705x0527,incertain,A_a2,basse,[2020],"petite tache brune dans le lac, 2020",incertain,B_b1,basse,[2020],"forme claire 0,8 m sur le lac 2020 : oiseau, nageur, objet",,incertain,ia_consensus
+2020_2627-1091_b8915x0880,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierre ronde fixe,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre ronde claire identique les 3 années,,pas_animal,ia_consensus
+2017_2626-1094_o9237x0572,personne,A_a2,basse,[2017],"point rouge, ombre longue et fine, rive du lac 2017",personne,B_b4,moyenne,[2017],"point rouge avec ombre longue et fine, seulement 2017",,personne,ia_consensus
+2023_2626-1092_o7698x3607,pas_animal,A_a2,moyenne,[],éboulis et ombres de blocs,pas_animal,B_b4,haute,[],éboulis avec ombres bleutées,,pas_animal,ia_consensus
+2023_2625-1091_b2885x0432,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",pierres fixes dans l'herbe,pas_animal,B_b2,haute,"[2017, 2020, 2023]",cailloux fixes,,pas_animal,ia_consensus
+2020_2625-1092_c5332x3067,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b1,haute,"[2017, 2020, 2023]",dalle rocheuse claire avec ombre fixe,,pas_animal,ia_consensus
+2023_2626-1091_b1669x0710,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierres fixes,pas_animal,B_b3,moyenne,"[2017, 2020, 2023]",herbe et cailloux,,pas_animal,ia_consensus
+2017_2624-1094_c3070x0036,pas_animal,A_a2,haute,[],forêt en bord de levé,pas_animal,B_b1,haute,[],forêt au bord du levé,,pas_animal,ia_consensus
+2017_2623-1094_c1278x7874,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b4,moyenne,[],herbe avec petits cailloux,,pas_animal,ia_consensus
+2023_2624-1094_c8954x0816,pas_animal,A_a2,haute,[],"forêt, ombres d'arbres",pas_animal,B_b3,haute,[],"forêt, rien au centre",,pas_animal,ia_consensus
+2023_2626-1092_o9099x4788,pas_animal,A_a2,haute,[2023],plaques de neige et ombres,pas_animal,B_b1,haute,[2023],plaque de neige 2023 entre rochers,,pas_animal,ia_consensus
+2017_2625-1093_o4924x8256,objet,A_a2,basse,"[2017, 2020, 2023]","balise probable : point blanc fixe, ombre longue 2017",objet,B_b3,moyenne,"[2017, 2020, 2023]","balise rouge-blanc avec longue ombre, présente les 3 années",,objet,ia_consensus
+2023_2624-1092_o9129x7039,pas_animal,A_a2,haute,[],"ombre profonde, neige bleutée 2023",pas_animal,B_b1,haute,[],ombre avec plaque de neige,,pas_animal,ia_consensus
+2023_2625-1094_o8222x5094,objet,A_a2,moyenne,[2023],"bâche bleue et matériel, personnes autour, 2023",personne,B_b3,moyenne,[2023],"silhouettes bleue et sombres avec ombres, matériel blanc",objet,objet,ia_arbitrage
+2017_2625-1092_o1812x5597,personne,A_a2,basse,[2017],"point rouge foncé 2017 seul, randonneur ou sac",incertain,B_b1,basse,[2017],"tache rouge sombre 0,5 m 2017 seule, objet ou personne",objet,incertain,ia_desaccord
+2020_2625-1093_c8800x4244,pas_animal,A_a2,haute,"[2017, 2020, 2023]",rebord rocheux et ombre,pas_animal,B_b2,haute,[],ombre de falaise,,pas_animal,ia_consensus
+2017_2624-1093_c4741x3722,pas_animal,A_a2,moyenne,[],"bande rocheuse, rien au centre",pas_animal,B_b1,haute,[],"pâturage et bande rocheuse, rien de net",,pas_animal,ia_consensus
+2020_2625-1092_o1884x2836,personne,A_a2,haute,[2020],"ouvriers en orange, ombres longues, sur la voie",personne,B_b2,haute,[2020],"trois personnes orange à ombres longues, voie",,personne,ia_consensus
+2023_2627-1094_c4228x1718,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2020_2625-1093_c8835x4219,pas_animal,A_a2,haute,"[2017, 2020, 2023]",rebord rocheux et ombre,pas_animal,B_b1,basse,[2020],blocs clairs anguleux éclairés au bord d'une falaise ombrée,,pas_animal,ia_consensus
+2017_2626-1092_o4013x5481,personne,A_a2,basse,[2017],"silhouette rouge et blanche, ombre longue, près d'un poteau",objet,B_b2,haute,[2017],objet rouge au pied d'un poteau,personne,personne,ia_arbitrage
+2017_2625-1093_c1023x8167,pas_animal,A_a2,basse,[2017],"petit point blanc, trop petit pour un animal",incertain,B_b2,basse,[2017],"tache pâle ronde 0,7 m, 2017 seule",pas_animal,pas_animal,ia_arbitrage
+2017_2627-1092_b9997x4872,pas_animal,A_a2,haute,[],éboulis en bord de levé,pas_animal,B_b3,haute,"[2017, 2020, 2023]",éboulis au bord du levé,,pas_animal,ia_consensus
+2023_2626-1093_o6633x1692,pas_animal,A_a2,haute,"[2017, 2020, 2023]",blocs et ombres fixes,pas_animal,B_b2,haute,"[2017, 2020, 2023]",creux sombre entre blocs,,pas_animal,ia_consensus
+2023_2625-1091_o4297x3575,pas_animal,A_a2,basse,[2023],petite tache brune sur gravier,pas_animal,B_b2,basse,[2023],minuscule point clair,,pas_animal,ia_consensus
+2020_2624-1093_c2530x5824,objet,A_a2,haute,"[2017, 2020, 2023]",toit de bâtiment,objet,B_b2,haute,"[2017, 2020, 2023]",toit de cabane,,objet,ia_consensus
+2017_2623-1093_c0008x3781,pas_animal,A_a2,haute,[],forêt en bord de levé,pas_animal,B_b4,haute,[],"bord du levé, forêt",,pas_animal,ia_consensus
+2023_2626-1091_o9558x3715,pas_animal,A_a2,basse,"[2017, 2023]","pierre brune avec ombre, aussi en 2017",pas_animal,B_b2,moyenne,"[2017, 2023]",pierre brune avec ombre,,pas_animal,ia_consensus
+2023_2624-1092_c4000x7933,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",rochers éclairés dans l'ombre,incertain,B_b1,basse,[2023],"tache claire bilobée près de rochers à l'ombre, 2023",pas_animal,pas_animal,ia_arbitrage
+2017_2624-1094_c4501x0011,pas_animal,A_a2,haute,[],forêt en bord de levé,pas_animal,B_b3,haute,[],forêt au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_b5436x8618,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc identique,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2624-1093_b7631x5617,pas_animal,A_a2,haute,"[2017, 2020, 2023]",deux petites pierres fixes,pas_animal,B_b3,haute,"[2017, 2020, 2023]",deux petits cailloux identiques les 3 années,,pas_animal,ia_consensus
+2020_2624-1093_c6870x1871,personne,A_a2,moyenne,[2020],corps rougeâtre et ombre longue et fine sur la piste,personne,B_b1,moyenne,[2020],"silhouette sombre avec ombre fine sur chemin, 2020 seule",,personne,ia_consensus
+2023_2623-1091_o7370x7435,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b2,moyenne,"[2017, 2020, 2023]","ombre de bloc, neige 2023",,pas_animal,ia_consensus
+2023_2623-1092_o5044x8301,pas_animal,A_a2,moyenne,[2023],ombre de bloc dans l'éboulis,pas_animal,B_b1,moyenne,[2023],ombre de bloc dans moraine,,pas_animal,ia_consensus
+2020_2624-1093_c5013x4483,personne,A_a2,basse,[2020],"forme blanche et ombre longue fine, 2020",personne,B_b3,moyenne,[2020],silhouette claire avec ombre fine vers le haut,,personne,ia_consensus
+2017_2626-1092_o6005x5246,objet,A_a2,haute,"[2017, 2020, 2023]",objet rectangulaire brun-rouge contre bâtiment,objet,B_b1,haute,"[2017, 2020, 2023]",structure rectangulaire brune fixe près d'un bâtiment,,objet,ia_consensus
+2017_2626-1094_c8375x2892,pas_animal,A_a2,moyenne,[],ombre et rochers,pas_animal,B_b1,haute,[],rochers et ombres,,pas_animal,ia_consensus
+2023_2624-1093_o5950x2664,objet,A_a2,haute,"[2020, 2023]",cabane et objets rouges,objet,B_b3,haute,"[2020, 2023]",cabanon avec matériel rouge,,objet,ia_consensus
+2017_2623-1093_c8191x0720,pas_animal,A_a2,haute,[],ombre de forêt,pas_animal,B_b3,haute,[],"ombre de forêt, rien au centre",,pas_animal,ia_consensus
+2017_2624-1093_c2869x4825,pas_animal,A_a2,haute,"[2017, 2020, 2023]",petite pierre fixe,pas_animal,B_b1,haute,"[2017, 2020, 2023]",petit caillou clair fixe dans pâturage,,pas_animal,ia_consensus
+2023_2623-1094_b8541x6359,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc identique,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierre avec ombre fixe,,pas_animal,ia_consensus
+2020_2627-1093_o9526x5666,objet,A_a2,haute,"[2017, 2020, 2023]","objet orange fixe sur pylône, câble",objet,B_b1,haute,"[2017, 2020, 2023]","poteau avec protection orange, présent les 3 années",,objet,ia_consensus
+2017_2626-1091_o6822x7998,pas_animal,A_a2,haute,[2017],neige et eau bleue,pas_animal,B_b2,haute,[2017],"glacier, mares bleues et crevasses",,pas_animal,ia_consensus
+2020_2624-1093_c2931x7770,pas_animal,A_a2,haute,[],prairie près du sentier,pas_animal,B_b3,haute,[],"herbe, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_c0375x0011,pas_animal,A_a2,haute,[],forêt en bord de levé,pas_animal,B_b3,haute,[],ombre au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_c7396x6489,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b4,moyenne,[2023],"petits points clairs sans forme, cailloux probables",,pas_animal,ia_consensus
+2023_2626-1091_c9843x0296,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b1,haute,[],"pâturage, rien au centre",,pas_animal,ia_consensus
+2020_2623-1094_o7147x4613,objet,A_a2,haute,[2020],camion à cabine bleue,objet,B_b3,haute,[2020],camion à cabine bleue,,objet,ia_consensus
+2023_2626-1091_o5116x9997,pas_animal,A_a2,haute,[],centre hors levé,pas_animal,B_b1,haute,[],moraine au bord du levé,,pas_animal,ia_consensus
+2020_2626-1092_c3618x2132,pas_animal,A_a2,haute,"[2017, 2020, 2023]","rive de lac, blocs fixes",pas_animal,B_b4,haute,"[2017, 2020, 2023]",enrochement de rive de lac,,pas_animal,ia_consensus
+2017_2625-1093_c2026x8672,pas_animal,A_a2,basse,[2017],"minuscule point clair, trop petit",pas_animal,B_b2,basse,[2017],point minuscule,,pas_animal,ia_consensus
+2023_2625-1093_c8390x2802,incertain,A_a2,basse,[2023],petit point sombre 2023 seul,incertain,B_b3,basse,[2023],"tache sombre ~0,7 m à bord brun, 2023 seul",,incertain,ia_consensus
+2023_2626-1092_o3202x4923,pas_animal,A_a2,moyenne,[2023],"neige sur talus, ombre de poteau",pas_animal,B_b2,moyenne,"[2017, 2023]","bord de mur enneigé, ombre de poteau fixe",,pas_animal,ia_consensus
+2023_2627-1094_c4209x1783,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2023_2626-1093_c4169x5900,pas_animal,A_a2,moyenne,[2023],neige bleutée dans l'ombre,pas_animal,B_b2,basse,[2023],"tache bleutée dans l'ombre, neige probable",,pas_animal,ia_consensus
+2023_2624-1091_o1084x3051,pas_animal,A_a2,moyenne,[],"éboulis, ombres de blocs",pas_animal,B_b3,moyenne,[2023],ombre portée d'un bloc rocheux,,pas_animal,ia_consensus
+2020_2624-1093_c6345x2986,pas_animal,A_a2,haute,"[2017, 2020, 2023]",petite pierre fixe,pas_animal,B_b1,haute,"[2017, 2020, 2023]",petit caillou clair fixe,,pas_animal,ia_consensus
+2017_2625-1094_c3139x1425,pas_animal,A_a2,moyenne,[],ombre sur éboulis,pas_animal,B_b3,moyenne,[],"bord d'ombre et cailloux, rien de distinct",,pas_animal,ia_consensus
+2017_2627-1094_o3919x1002,pas_animal,A_a2,haute,[2017],mélèze jauni 2017,pas_animal,B_b4,haute,[2017],mélèzes jaunis,,pas_animal,ia_consensus
+2017_2624-1094_c3864x0008,pas_animal,A_a2,haute,[],forêt en bord de levé,pas_animal,B_b2,haute,[],"bord du levé, forêt",,pas_animal,ia_consensus
+2023_2624-1093_c2266x6114,pas_animal,A_a2,moyenne,[],"prairie, point minuscule",pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2023_2625-1094_c4188x1185,pas_animal,A_a2,moyenne,[],prairie avec pierres fixes,pas_animal,B_b4,moyenne,[],herbe avec pierres grises,,pas_animal,ia_consensus
+2023_2627-1092_o9998x3578,pas_animal,A_a2,haute,[],éboulis en bord de levé,pas_animal,B_b1,haute,"[2017, 2020, 2023]",éboulis au bord du levé,,pas_animal,ia_consensus
+2023_2627-1092_o9170x1742,pas_animal,A_a2,basse,[2023],"petite plaque blanc-bleu, neige probable",pas_animal,B_b2,basse,[2023],petite tache de neige bleutée près ombre,,pas_animal,ia_consensus
+2020_2624-1094_c4895x3476,pas_animal,A_a2,moyenne,[],"prairie, point minuscule",pas_animal,B_b1,basse,[2020],"tache blanche ronde 0,4 m, trop petite pour animal",,pas_animal,ia_consensus
+2017_2624-1093_c4509x3437,incertain,A_a2,basse,[2017],"petite tache crème 2017, zone remaniée par la route",animal,B_b1,moyenne,[2017],"ovale crème 0,9 m avec tête ou ombre sombre, 2017 seule",incertain,incertain,ia_arbitrage
+2017_2626-1091_o1004x7937,pas_animal,A_a2,haute,[2017],neige et eau bleue,pas_animal,B_b3,haute,[2017],neige et eau bleue sur glacier,,pas_animal,ia_consensus
+2023_2623-1093_o4272x8504,objet,A_a2,moyenne,"[2017, 2020, 2023]","point orange fixe, balise probable",objet,B_b1,moyenne,"[2017, 2020, 2023]","point orange fixe les 3 années, balise",,objet,ia_consensus
+2017_2627-1094_o2041x0795,pas_animal,A_a2,haute,[2017],mélèzes jaunis 2017,pas_animal,B_b4,haute,[2017],mélèzes jaunis,,pas_animal,ia_consensus
+2017_2624-1093_b9693x9375,pas_animal,A_a2,haute,"[2017, 2020, 2023]",affleurement rocheux fixe,pas_animal,B_b4,haute,[],herbe avec contours de rochers,,pas_animal,ia_consensus
+2023_2627-1091_b8631x1924,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierre et ombre identiques,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou clair avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2627-1092_c4664x2684,pas_animal,A_a2,haute,"[2017, 2020, 2023]",dalle rocheuse et ombres,pas_animal,B_b3,haute,"[2017, 2020, 2023]",rochers et ombres,,pas_animal,ia_consensus
+2023_2625-1091_o1986x2050,pas_animal,A_a2,moyenne,[2023],bloc d'éboulis avec ombre,pas_animal,B_b1,moyenne,[2023],bloc rocheux fendu avec ombre dans éboulis,,pas_animal,ia_consensus
+2023_2625-1091_o3601x4141,pas_animal,A_a2,moyenne,[],"gravier, rien de net",pas_animal,B_b4,haute,[],gravier uniforme,,pas_animal,ia_consensus
+2023_2624-1094_c5986x5921,pas_animal,A_a2,moyenne,[],"prairie, point minuscule",pas_animal,B_b2,basse,[2023],point clair minuscule,,pas_animal,ia_consensus
+2020_2624-1092_c9261x5748,pas_animal,A_a2,moyenne,[],prairie avec pierres,pas_animal,B_b1,haute,[],"pâturage avec cailloux, rien de net",,pas_animal,ia_consensus
+2020_2627-1092_b1096x3689,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierre claire fixe,pas_animal,B_b2,moyenne,[],"éboulis, pierre claire",,pas_animal,ia_consensus
+2017_2626-1094_b3385x8934,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc identique,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rocher blanc avec ombre fixe,,pas_animal,ia_consensus
+2017_2625-1092_c0934x5748,pas_animal,A_a2,basse,[2017],"petit point blanc, pierre probable",pas_animal,B_b1,basse,[2017],"petit point blanc 0,3 m, trop petit pour animal",,pas_animal,ia_consensus
+2023_2623-1094_c7051x0924,pas_animal,A_a2,haute,[],arbres et ombre,pas_animal,B_b3,haute,"[2017, 2020, 2023]",conifère dans l'ombre,,pas_animal,ia_consensus
+2023_2626-1092_o0658x2132,objet,A_a2,haute,"[2017, 2020, 2023]",bord de toit bleu et blanc fixe,objet,B_b4,haute,"[2017, 2023]",bord de bâtiment avec bande bleue,,objet,ia_consensus
+2023_2623-1091_o6194x3837,pas_animal,A_a2,moyenne,[],éboulis et ombres,pas_animal,B_b3,moyenne,[2023],éboulis et ombres,,pas_animal,ia_consensus
+2017_2627-1093_c9375x8103,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bord de route et ombre de rochers,pas_animal,B_b1,haute,[],neige et ombre de rochers,,pas_animal,ia_consensus
+2017_2627-1092_c4806x3274,pas_animal,A_a2,haute,[],"ombre et rochers, neige 2023",pas_animal,B_b4,haute,[],ombre de rocher,,pas_animal,ia_consensus
+2017_2626-1092_o2338x4152,objet,A_a2,basse,"[2017, 2020, 2023]","balise probable : point blanc fixe, ombre longue 2017",personne,B_b3,haute,[2017],petite silhouette rouge-blanche avec longue ombre fine,personne,personne,ia_arbitrage
+2017_2625-1092_b5864x7101,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierre en croissant fixe,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierre claire arquée fixe,,pas_animal,ia_consensus
+2017_2625-1094_o9794x2333,pas_animal,A_a2,haute,[2017],mélèze orange 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèze jauni 2017,,pas_animal,ia_consensus
+2023_2625-1091_o4402x3908,pas_animal,A_a2,moyenne,[],rebord rocheux et ombre,pas_animal,B_b2,moyenne,[],"éboulis, bord rocheux",,pas_animal,ia_consensus
+2023_2624-1094_c6179x9237,incertain,A_a2,basse,[2023],petite tache blanc-bleu 2023 seule,pas_animal,B_b4,basse,[2023],"petite pierre gris-blanc ~0,5 m",incertain,incertain,ia_arbitrage
+2023_2624-1092_b4395x0682,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou blanc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2625-1094_o8114x1689,pas_animal,A_a2,haute,[2017],mélèze orange 2017,pas_animal,B_b4,haute,[2017],mélèze jauni en forêt,,pas_animal,ia_consensus
+2020_2627-1091_o9271x3818,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc brunâtre et ombre identiques,pas_animal,B_b1,moyenne,"[2017, 2020, 2023]","pierre brune avec ombre, présente les 3 années",,pas_animal,ia_consensus
+2017_2625-1094_b2750x7187,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc identique,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2627-1092_c3245x9961,pas_animal,A_a2,haute,"[2017, 2020, 2023]",pierre fixe,pas_animal,B_b3,moyenne,"[2017, 2020, 2023]",petits cailloux blancs,,pas_animal,ia_consensus
+2023_2627-1093_b9994x1728,pas_animal,A_a2,haute,[],éboulis en bord de levé,pas_animal,B_b2,moyenne,[],"bord du levé, éboulis",,pas_animal,ia_consensus
+2023_2626-1094_b3437x9046,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc et ombre identiques,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2624-1093_b2653x5649,personne,A_a2,moyenne,[2017],"corps bleu et ombre fine vers le haut, 2017",personne,B_b3,moyenne,[2017],petite tache bleue avec ombre fine allongée,,personne,ia_consensus
+2020_2623-1092_c0004x2163,pas_animal,A_a2,haute,[],glacier en bord de levé,pas_animal,B_b3,moyenne,[],neige ou glace au bord du levé,,pas_animal,ia_consensus
+2017_2626-1093_b9694x5625,pas_animal,A_a2,moyenne,[],"prairie, rien de net",pas_animal,B_b2,moyenne,[],herbe et cailloux,,pas_animal,ia_consensus
+2017_2624-1092_c0147x6662,pas_animal,A_a2,haute,[],glace et crevasse,pas_animal,B_b1,haute,[],glace avec fissure sombre,,pas_animal,ia_consensus
+2023_2623-1094_c8727x7759,incertain,A_a2,moyenne,[2023],"ovale blanc 1,2 m, 2023 seul, mouton possible",incertain,B_b2,basse,[2023],"tache blanche rectangulaire, 2023 seule",,incertain,ia_consensus
+2017_2627-1093_c9993x5194,pas_animal,A_a2,haute,[],éboulis en bord de levé,pas_animal,B_b4,moyenne,[],"éboulis en bord de levé, rien de net",,pas_animal,ia_consensus
+2023_2623-1092_c0320x0759,pas_animal,A_a2,moyenne,[],buissons et pierres,pas_animal,B_b2,moyenne,[],"rochers, buissons, cailloux",,pas_animal,ia_consensus
+2023_2625-1091_o5030x3835,pas_animal,A_a2,moyenne,[2023],pierre avec ombre,pas_animal,B_b4,moyenne,"[2020, 2023]",caillou avec ombre,,pas_animal,ia_consensus
+2017_2626-1094_c2735x2139,pas_animal,A_a2,haute,[],ombre de forêt,pas_animal,B_b1,haute,[],ombre de forêt,,pas_animal,ia_consensus
+2023_2627-1091_o9269x3821,pas_animal,A_a2,haute,"[2017, 2020, 2023]",bloc brunâtre et ombre identiques,pas_animal,B_b4,haute,"[2017, 2020, 2023]",rocher avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2623-1092_b8854x7061,pas_animal,A_a2,moyenne,[],fissures sur sol clair,pas_animal,B_b4,haute,[],gravier clair avec fissure,,pas_animal,ia_consensus
+2023_2627-1094_c8118x6214,pas_animal,A_a2,haute,[],bord d'ombre de crête,pas_animal,B_b1,haute,[],bord d'ombre de rocher,,pas_animal,ia_consensus
+2020_2627-1091_o4902x6387,incertain,A_a2,basse,[2020],petite tache brune 2020 sur éboulis,incertain,B_b3,basse,[2020],"tache brun-orangé ~1 m avec ombre sur éboulis, 2020 seul",,incertain,ia_consensus
+2023_2626-1092_o6003x5239,objet,A_a2,haute,"[2017, 2020, 2023]",objet brun-rouge contre bâtiment,objet,B_b1,haute,"[2017, 2020, 2023]",structure rectangulaire brune fixe près d'un bâtiment,,objet,ia_consensus
+2023_2623-1091_o6497x5692,pas_animal,A_a2,haute,"[2017, 2020, 2023]",dalles rocheuses et fissures,pas_animal,B_b2,haute,"[2017, 2020, 2023]",dalle rocheuse et fissure,,pas_animal,ia_consensus
+2017_2626-1091_c7202x2623,pas_animal,A_a2,haute,"[2017, 2020, 2023]",roche claire et lichen,pas_animal,B_b4,haute,[],éboulis clair avec rigole,,pas_animal,ia_consensus
+2023_2624-1093_b3548x7475,pas_animal,A_a2,haute,"[2017, 2020, 2023]",rebord de terrain fixe,pas_animal,B_b4,haute,"[2017, 2020, 2023]","ressaut de terrain avec ombre, fixe",,pas_animal,ia_consensus
+2020_2625-1093_b8484x3910,animal,A_a3,moyenne,[2020],"tache blanche ovale avec ombre nette, seulement en 2020",incertain,B_b2,basse,[2020],"tache blanche allongée 1 m avec ombre, 2020",animal,animal,ia_arbitrage
+2020_2627-1091_b5195x4429,pas_animal,A_a3,haute,"[2020, 2023]","blocs de moraine et leurs ombres, fixes",pas_animal,B_b4,haute,[],éboulis avec ombres,,pas_animal,ia_consensus
+2017_2627-1094_o3822x0004,pas_animal,A_a3,haute,"[2017, 2020, 2023]","mélèze jauni en 2017, vert ensuite",pas_animal,B_b2,haute,[],"bord du levé, mélèze, ombre",,pas_animal,ia_consensus
+2017_2627-1091_c5797x9988,pas_animal,A_a3,haute,[],glace crevassée en bord de levé,pas_animal,B_b3,haute,[],glacier au bord du levé,,pas_animal,ia_consensus
+2023_2627-1091_o8991x5305,incertain,A_a3,basse,[2023],"petite tache brune sur éboulis, sans ombre nette",pas_animal,B_b1,haute,[],"gravier clair, rien de net",pas_animal,pas_animal,ia_arbitrage
+2023_2624-1094_c8388x6728,incertain,A_a3,basse,[2023],"petite tache claire allongée sans ombre, 2023 seulement",pas_animal,B_b3,moyenne,[],"herbe, petite trace pâle",incertain,incertain,ia_arbitrage
+2020_2625-1091_b1991x9284,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",cailloux clairs dans l'éboulis,pas_animal,B_b1,haute,[],"gravier, rien de net",,pas_animal,ia_consensus
+2020_2624-1093_c6684x1373,incertain,A_a3,basse,[2020],"tache pâle floue dans l'herbe, 2020 seulement",pas_animal,B_b1,haute,[],"pâturage, rien de net",incertain,incertain,ia_arbitrage
+2023_2626-1092_o0451x2468,objet,A_a3,haute,"[2017, 2020, 2023]",objet orange fixe à l'angle d'un bâtiment,objet,B_b4,haute,"[2017, 2020, 2023]",lumière orange fixe au coin du bâtiment,,objet,ia_consensus
+2017_2625-1093_c1740x9618,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","tache pâle diffuse dans l'herbe, toutes années",pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2624-1094_c4863x5498,incertain,A_a3,basse,[2023],"petit point clair sans ombre, 2023 seulement",incertain,B_b1,basse,[2023],"petite tache rosée 0,6 m sans ombre, 2023",,incertain,ia_consensus
+2023_2625-1091_o8401x9938,incertain,A_a3,basse,[2023],"tache brune arrondie sur éboulis, absente 2020",pas_animal,B_b2,moyenne,[2023],pierre brune dans gravier,pas_animal,pas_animal,ia_arbitrage
+2017_2623-1091_c0328x0926,pas_animal,A_a3,moyenne,"[2017, 2020]",rocher éclairé dans une zone d'ombre,pas_animal,B_b4,haute,[],rocher éclairé dans l'ombre,,pas_animal,ia_consensus
+2020_2625-1093_c0816x2965,incertain,A_a3,basse,[2020],"tache crème floue sans ombre, 2020 seulement",pas_animal,B_b4,moyenne,[2020],tache pâle floue dans l'herbe,pas_animal,pas_animal,ia_arbitrage
+2020_2625-1092_b9819x2081,pas_animal,A_a3,haute,"[2017, 2020, 2023]",rochers et ombres identiques les 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",ombres de rochers fixes,,pas_animal,ia_consensus
+2020_2624-1093_c9360x4697,pas_animal,A_a3,basse,"[2017, 2020]","petites taches pâles diffuses, cailloux ou fleurs",pas_animal,B_b4,moyenne,[],herbe avec taches pâles,,pas_animal,ia_consensus
+2020_2627-1091_b2224x0710,pas_animal,A_a3,haute,"[2017, 2020, 2023]",bloc rocheux identique les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2626-1094_o5484x1065,pas_animal,A_a3,haute,"[2017, 2020, 2023]","mélèze jauni en 2017, vert ensuite",pas_animal,B_b4,haute,[2017],mélèze jauni en forêt,,pas_animal,ia_consensus
+2017_2627-1091_c9993x8720,pas_animal,A_a3,haute,[],"surface rocheuse puis glace, bord de levé",pas_animal,B_b3,moyenne,[],"éboulis au bord du levé, rien de distinct",,pas_animal,ia_consensus
+2017_2627-1092_b9558x7007,pas_animal,A_a3,haute,"[2017, 2020, 2023]",caillou clair identique les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair fixe dans pâturage,,pas_animal,ia_consensus
+2020_2626-1092_o6844x5046,objet,A_a3,moyenne,[2020],"matériel rouge et blanc sur chantier, 2020 seulement",objet,B_b2,haute,[2020],engins de chantier colorés,,objet,ia_consensus
+2017_2625-1094_o7024x1557,pas_animal,A_a3,haute,"[2017, 2020, 2023]","mélèze jauni en 2017, vert ensuite",pas_animal,B_b2,haute,[2017],mélèze orange 2017,,pas_animal,ia_consensus
+2020_2625-1093_o1774x9293,objet,A_a3,moyenne,[2020],"objet rouge carré près du chalet, 2020 seulement",incertain,B_b4,basse,[2020],"tache rose à ombre courte près d'une cabane, personne ou objet",objet,objet,ia_arbitrage
+2017_2625-1094_o7756x1260,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni dans l'ombre en 2017,pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2023_2626-1092_o5593x4452,pas_animal,A_a3,moyenne,[],"zone d'ombre profonde, rien de net au centre",pas_animal,B_b4,haute,[],ombre avec neige bleutée,,pas_animal,ia_consensus
+2023_2624-1094_o7955x5093,objet,A_a3,haute,[2023],caisses et matériel colorés le long du bâtiment,objet,B_b2,haute,[2023],conteneurs blancs et rouge près bâtiment,,objet,ia_consensus
+2020_2626-1091_b0140x5504,pas_animal,A_a3,haute,"[2017, 2020, 2023]",neige et glace sans objet,pas_animal,B_b2,haute,[],glacier,,pas_animal,ia_consensus
+2023_2623-1091_o6790x3246,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",ombres de cailloux sur éboulis,pas_animal,B_b1,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2023_2626-1092_c3634x6407,personne,A_a3,moyenne,[2023],"deux petites silhouettes avec ombres sur sentier, 2023 seulement",personne,B_b1,haute,[2023],deux silhouettes avec ombres le long d'un sentier,,personne,ia_consensus
+2020_2624-1094_c5076x8706,objet,A_a3,basse,[2020],"disque orangé régulier sans ombre, 2020 seulement",objet,B_b2,basse,[2020],"point orange saturé, 2020 seule",,objet,ia_consensus
+2020_2627-1091_b8970x1947,pas_animal,A_a3,haute,"[2017, 2020, 2023]",bloc identique les 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2624-1092_b3745x2861,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierre claire identique les 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",rocher identique les 3 années,,pas_animal,ia_consensus
+2020_2624-1094_c6935x5605,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","petites taches pâles dans l'herbe, toutes années",pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2626-1092_o6760x2832,objet,A_a3,haute,"[2017, 2020, 2023]",balise à sommet orange fixe les 3 années,objet,B_b4,moyenne,"[2017, 2020, 2023]","point orange fixe les 3 années, repère ou balise",,objet,ia_consensus
+2017_2625-1094_b7027x7182,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierres claires identiques les 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierres identiques les 3 années,,pas_animal,ia_consensus
+2023_2626-1094_c5138x0287,pas_animal,A_a3,haute,"[2017, 2020, 2023]",bloc rocheux identique les 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rocher et ombre fixes,,pas_animal,ia_consensus
+2020_2624-1092_c1839x4049,personne,A_a3,moyenne,[2020],"petite silhouette claire avec ombre longue et fine, 2020 seulement",personne,B_b2,moyenne,[2020],"deux silhouettes à ombre fine, 2020",,personne,ia_consensus
+2020_2624-1093_b9791x7878,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","herbe avec petits cailloux, rien de net",pas_animal,B_b1,haute,[],"pâturage, rien au centre",,pas_animal,ia_consensus
+2017_2625-1093_c2551x8637,pas_animal,A_a3,moyenne,[],"herbe uniforme, rien de net au centre",pas_animal,B_b4,haute,[],herbe avec petits points,,pas_animal,ia_consensus
+2020_2626-1094_c7928x1129,objet,A_a3,basse,"[2017, 2020, 2023]",forme rectangulaire fixe près d'un arbre,objet,B_b1,basse,"[2017, 2020, 2023]","forme carrée fixe, aspect change : abreuvoir ou bloc",,objet,ia_consensus
+2017_2623-1092_c5056x1390,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","bord d'ombre sur pente herbeuse, rien de net",pas_animal,B_b1,haute,[],bord d'ombre et herbe,,pas_animal,ia_consensus
+2023_2623-1094_c9699x8477,pas_animal,A_a3,basse,"[2020, 2023]","petite forme claire identique en 2020 et 2023, fixe",pas_animal,B_b4,moyenne,"[2020, 2023]",petite pierre grise,,pas_animal,ia_consensus
+2017_2625-1094_o4548x3423,pas_animal,A_a3,haute,"[2017, 2020, 2023]","mélèze jauni en 2017, vert ensuite",pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèze jauni 2017,,pas_animal,ia_consensus
+2017_2626-1091_b0865x9997,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",cailloux d'éboulis en bord de levé,pas_animal,B_b2,moyenne,[],"bord du levé, gravier",,pas_animal,ia_consensus
+2020_2623-1092_c8914x3858,pas_animal,A_a3,moyenne,"[2017, 2020]","ombre dans un creux rocheux, aussi en 2017",pas_animal,B_b2,haute,"[2017, 2020, 2023]",rocher et ombre fixes,,pas_animal,ia_consensus
+2017_2626-1094_o0835x0082,pas_animal,A_a3,haute,"[2017, 2020, 2023]","mélèze jauni en 2017, vert ensuite",pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2023_2623-1091_c6456x5810,pas_animal,A_a3,haute,"[2017, 2020, 2023]",bord d'ombre sur paroi rocheuse,pas_animal,B_b4,haute,[],ombre de falaise,,pas_animal,ia_consensus
+2023_2625-1093_o7413x0660,pas_animal,A_a3,haute,"[2017, 2020, 2023]",fissure rocheuse identique les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",affleurement rocheux fixe,,pas_animal,ia_consensus
+2023_2624-1094_c0432x0010,pas_animal,A_a3,moyenne,[],"ombre de forêt en bord de levé, rien de net",pas_animal,B_b3,haute,[],forêt au bord du levé,,pas_animal,ia_consensus
+2023_2625-1094_c5884x0742,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","ombre de forêt et arbres, rien de net",pas_animal,B_b1,haute,[],forêt,,pas_animal,ia_consensus
+2017_2625-1091_b6796x9997,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis en bord de levé,pas_animal,B_b1,haute,[],gravier au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_c6133x9260,incertain,A_a3,basse,[2023],"petite tache crème sans ombre dans l'herbe, 2023 seulement",pas_animal,B_b3,moyenne,[],"herbe, rien de net",pas_animal,pas_animal,ia_arbitrage
+2020_2624-1094_o8160x4466,pas_animal,A_a3,haute,"[2017, 2020, 2023]",blocs rocheux identiques les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",groupe de blocs avec ombres identiques,,pas_animal,ia_consensus
+2017_2624-1093_c2807x5852,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","petits points pâles dans l'herbe, toutes années",pas_animal,B_b3,haute,[],"herbe, rien au centre",,pas_animal,ia_consensus
+2017_2627-1092_c9986x2829,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis clair en bord de levé,pas_animal,B_b4,haute,[],sol clair en bord de levé,,pas_animal,ia_consensus
+2023_2624-1094_c6472x5891,incertain,A_a3,basse,[2023],"tache crème ovale sans ombre, 2023 seulement",pas_animal,B_b1,haute,[],"pâturage, rien de net",incertain,incertain,ia_arbitrage
+2023_2624-1093_c4338x5141,pas_animal,A_a3,moyenne,"[2020, 2023]","petit caillou pâle, aussi visible en 2020",pas_animal,B_b3,moyenne,[],"herbe près d'un chemin, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_c8589x5630,incertain,A_a3,basse,[2023],petite tache crème sans ombre près de regards fixes,pas_animal,B_b3,basse,[2023],petite tache pâle floue dans l'herbe,pas_animal,pas_animal,ia_arbitrage
+2017_2626-1091_o2868x6701,pas_animal,A_a3,haute,"[2017, 2020, 2023]",neige et flaques de fonte,pas_animal,B_b1,haute,[2017],trous de fonte bleus en bordure de névé,,pas_animal,ia_consensus
+2017_2626-1094_o9506x2530,pas_animal,A_a3,haute,"[2017, 2020, 2023]","mélèze jauni en 2017, vert ensuite",pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2020_2627-1091_c3493x9991,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glace crevassée en bord de levé,pas_animal,B_b2,haute,[],"glace, bord du levé",,pas_animal,ia_consensus
+2023_2623-1092_c2606x4712,pas_animal,A_a3,moyenne,"[2017, 2023]","taches claires dans l'ombre, déjà faiblement visibles en 2017",incertain,B_b1,basse,[2023],"formes claires à l'ombre 2023 seule, moutons ou rochers",pas_animal,pas_animal,ia_arbitrage
+2023_2623-1093_c7007x2193,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","ombres de forêt, rien de net",pas_animal,B_b4,haute,[],forêt dans l'ombre,,pas_animal,ia_consensus
+2020_2624-1094_c1922x5538,animal,A_a3,moyenne,[2020],"file de bêtes sombres d'environ 1,4 m le long d'un sentier",animal,B_b2,haute,[2020],"file de bêtes sombres le long du sentier, 2020",,animal,ia_consensus
+2023_2624-1093_o5919x3033,objet,A_a3,haute,[2023],"camion-grue garé, 2023 seulement",objet,B_b3,haute,[2023],véhicule sur route près d'un bâtiment,,objet,ia_consensus
+2017_2624-1094_c7291x8922,animal,A_a3,basse,[2017],"ovale crème d'environ 1,2 m avec ombre, 2017 seulement",animal,B_b3,moyenne,[2017],"ovale blanc-gris ~1,5 m avec ombre, 2017 seul, mouton probable",,animal,ia_consensus
+2017_2624-1094_c6096x1937,pas_animal,A_a3,moyenne,"[2017, 2020]","tache blanche identique en 2017 et 2020, fixe",pas_animal,B_b3,moyenne,"[2017, 2020]",caillou blanc présent 2017 et 2020,,pas_animal,ia_consensus
+2023_2626-1094_b3092x6001,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierres claires identiques les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",cailloux clairs fixes dans pâturage,,pas_animal,ia_consensus
+2023_2623-1091_o9550x1638,pas_animal,A_a3,haute,"[2017, 2020, 2023]",blocs de moraine identiques,pas_animal,B_b1,haute,[],champ de blocs,,pas_animal,ia_consensus
+2023_2623-1093_o4811x9426,objet,A_a3,moyenne,"[2017, 2023]","petit disque orange fixe, balise probable",objet,B_b2,basse,"[2017, 2023]","point orange fixe, balise ou lichen",,objet,ia_consensus
+2017_2625-1094_o0502x2302,pas_animal,A_a3,haute,"[2017, 2020, 2023]","mélèze jauni en 2017, vert ensuite",pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèze jauni 2017,,pas_animal,ia_consensus
+2023_2625-1093_b1126x1873,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierre claire identique les 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",petit caillou blanc identique les 3 années,,pas_animal,ia_consensus
+2020_2625-1092_o3240x4210,personne,A_a3,haute,[2020],"groupe de personnes avec ombres près d'une route, 2020",personne,B_b3,haute,[2020],"groupe de personnes avec ombres, seulement 2020",,personne,ia_consensus
+2017_2627-1093_o4299x3160,objet,A_a3,haute,[2017],"véhicule rouge sur chantier, 2017 seulement",objet,B_b2,haute,[2017],"véhicule rouge et objet jaune, chantier",,objet,ia_consensus
+2023_2624-1094_c8573x6820,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",herbe sans forme nette au centre,pas_animal,B_b1,haute,[],"pâturage, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_o0737x6875,objet,A_a3,haute,[2023],"camion chargé de grumes sur la route, 2023",objet,B_b1,haute,[2023],camion chargé sur la route 2023,,objet,ia_consensus
+2017_2624-1094_c7296x1899,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",herbe sans forme nette au centre,pas_animal,B_b4,haute,[],"herbe, rien de net",,pas_animal,ia_consensus
+2020_2626-1094_c2348x8540,pas_animal,A_a3,haute,"[2017, 2020, 2023]",bande rocheuse identique les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]","cailloux du lit de ruisseau, fixes",,pas_animal,ia_consensus
+2017_2624-1093_o8759x6563,objet,A_a3,moyenne,"[2017, 2020, 2023]","poteau balisé blanc-rouge avec ombre, même endroit plusieurs années",objet,B_b4,moyenne,"[2017, 2020, 2023]","poteau rouge-blanc à ombre longue, même place 2017-2020",,objet,ia_consensus
+2023_2624-1094_c8655x5762,pas_animal,A_a3,basse,"[2017, 2020, 2023]",petits points pâles dans l'herbe,pas_animal,B_b2,moyenne,[],"herbe, petits points",,pas_animal,ia_consensus
+2017_2627-1091_c2992x9981,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glace crevassée en bord de levé,pas_animal,B_b3,haute,[2017],"flaque bleue sur glacier, bord du levé",,pas_animal,ia_consensus
+2023_2626-1093_b4420x6441,pas_animal,A_a3,haute,"[2017, 2020, 2023]",blocs identiques les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",blocs clairs fixes les 3 années,,pas_animal,ia_consensus
+2020_2626-1092_o6856x4955,objet,A_a3,haute,[2020],"matériel coloré posé sur un toit, 2020",objet,B_b4,haute,[2020],matériel coloré sur un toit,,objet,ia_consensus
+2017_2626-1091_c2662x1482,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",neige ou glace avec petite marque sombre,pas_animal,B_b1,moyenne,[],petite marque sombre dans neige,,pas_animal,ia_consensus
+2017_2624-1094_c7476x8877,pas_animal,A_a3,basse,"[2017, 2020]","pierre avec longue ombre en 2017, présente en 2020",pas_animal,B_b3,moyenne,"[2017, 2020, 2023]","pierre avec ombre longue 2017, encore visible ensuite",,pas_animal,ia_consensus
+2023_2625-1091_o5767x3018,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis et ombres de cailloux,pas_animal,B_b4,haute,[],"éboulis clair, rien de net",,pas_animal,ia_consensus
+2017_2625-1092_o2272x5038,personne,A_a3,haute,[2017],"randonneurs colorés avec ombres sur un sentier, 2017",personne,B_b4,haute,[2017],silhouettes rouge et bleue avec ombres longues,,personne,ia_consensus
+2017_2625-1094_o9860x0052,pas_animal,A_a3,haute,"[2017, 2020, 2023]","mélèze jauni en 2017, vert ensuite",pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2023_2626-1092_o4692x3862,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","rochers dans l'ombre, rien de net au centre",pas_animal,B_b3,haute,[],ombre et neige entre rochers,,pas_animal,ia_consensus
+2023_2625-1091_o5615x3013,pas_animal,A_a3,haute,"[2017, 2020, 2023]",éboulis et ombre de fissure,pas_animal,B_b2,moyenne,[],éboulis et ombre,,pas_animal,ia_consensus
+2023_2627-1091_b6112x1680,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierre claire identique les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair fixe les 3 années,,pas_animal,ia_consensus
+2017_2625-1093_o1639x9442,objet,A_a3,moyenne,[2017],objet rouge bas à ombre courte près de tentes,objet,B_b4,basse,[2017],objet rouge vif avec ombre trapue près d'une cabane,,objet,ia_consensus
+2023_2627-1091_o9035x1150,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierre brune arrondie identique les 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",bloc brun identique les 3 années,,pas_animal,ia_consensus
+2020_2624-1094_c7425x6015,pas_animal,A_a3,moyenne,[],"herbe uniforme, rien de net au centre",pas_animal,B_b4,haute,[],"herbe, rien de net",,pas_animal,ia_consensus
+2017_2625-1092_b0837x4067,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",petits points pâles dans l'herbe,pas_animal,B_b4,moyenne,"[2017, 2020, 2023]",petits cailloux pâles dans l'herbe,,pas_animal,ia_consensus
+2023_2623-1094_c6541x9077,pas_animal,A_a3,haute,"[2017, 2020, 2023]",cimes d'arbres en forêt,pas_animal,B_b1,haute,"[2017, 2020, 2023]",conifère en forêt,,pas_animal,ia_consensus
+2017_2625-1094_c7123x2984,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","herbe et ombres d'arbres isolés, rien au centre",pas_animal,B_b2,haute,[],herbe entre arbres,,pas_animal,ia_consensus
+2023_2623-1092_o8057x5784,pas_animal,A_a3,moyenne,"[2020, 2023]","pierre brunâtre dans l'éboulis, 2020 et 2023",pas_animal,B_b2,moyenne,[],éboulis clair,,pas_animal,ia_consensus
+2023_2624-1094_b6884x5289,objet,A_a3,haute,[2023],machines circulaires avec ombres près de la voie ferrée,objet,B_b4,haute,[2023],machines rondes sur trépied près de la voie,,objet,ia_consensus
+2023_2626-1092_o5958x4181,pas_animal,A_a3,haute,"[2017, 2020, 2023]",rocher et grande ombre portée,pas_animal,B_b4,haute,[],ombre de rocher,,pas_animal,ia_consensus
+2023_2626-1092_o7691x5159,personne,A_a3,haute,[2023],"plusieurs marcheurs avec ombres sur un chemin, 2023",personne,B_b1,haute,[2023],groupe de randonneurs sur chemin 2023,,personne,ia_consensus
+2017_2625-1092_o1574x5080,incertain,A_a3,basse,[2017],"tache rouge avec ombre contre un rocher fixe, 2017 seulement",personne,B_b3,basse,[2017],"tache rouge avec ombre près d'un caillou, personne ou sac",objet,incertain,ia_desaccord
+2020_2624-1093_c2793x1520,incertain,A_a3,basse,[2020],"petit point blanc vif sans ombre, 2020 seulement",pas_animal,B_b4,moyenne,[2020],"point blanc minuscule, trop petit pour un animal",pas_animal,pas_animal,ia_arbitrage
+2020_2625-1094_c6950x9067,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",herbe et fissure sombre identique,pas_animal,B_b2,haute,"[2017, 2020, 2023]",ligne sombre de relief identique,,pas_animal,ia_consensus
+2017_2626-1094_b3553x7814,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","pierres claires dans l'herbe, rien de net au centre",pas_animal,B_b2,moyenne,[],herbe et pierres,,pas_animal,ia_consensus
+2020_2627-1091_b2660x4576,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis avec ombres de cailloux,pas_animal,B_b2,moyenne,[],éboulis et ombres,,pas_animal,ia_consensus
+2017_2626-1094_o1951x2442,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèzes jaunis dans l'ombre en 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèzes jaunis 2017,,pas_animal,ia_consensus
+2020_2625-1092_o1887x2813,personne,A_a3,haute,[2020],trois ouvriers en gilet orange avec ombres sur la voie,personne,B_b2,haute,[2020],trois personnes orange à ombres longues,,personne,ia_consensus
+2023_2625-1094_c0585x1276,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","ombres de forêt, rien de net",pas_animal,B_b4,haute,[],forêt dans l'ombre,,pas_animal,ia_consensus
+2020_2625-1093_b6272x0667,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","taches pâles dans l'herbe, toutes années",pas_animal,B_b3,moyenne,"[2017, 2020, 2023]",pierres brunes identiques,,pas_animal,ia_consensus
+2017_2623-1094_c9083x7272,incertain,A_a3,basse,[2017],"petite tache crème sans ombre nette, 2017 seulement",objet,B_b2,moyenne,"[2017, 2020]","lignes droites sombres, clôture ou barrière",pas_animal,incertain,ia_desaccord
+2023_2627-1091_b8164x6864,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",ombre de caillou sur éboulis,pas_animal,B_b3,moyenne,"[2020, 2023]",ombres de pierres sur éboulis,,pas_animal,ia_consensus
+2017_2626-1094_o0778x0175,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèzes jaunis dans l'ombre en 2017,pas_animal,B_b2,haute,[2017],mélèzes orange 2017,,pas_animal,ia_consensus
+2020_2626-1092_c9710x0330,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","rochers et petites ombres, rien de net",pas_animal,B_b4,moyenne,[],"éboulis, petit point clair",,pas_animal,ia_consensus
+2023_2625-1092_c2376x5319,personne,A_a3,haute,[2023],"deux silhouettes côte à côte avec ombres, 2023",personne,B_b3,haute,[2023],"deux silhouettes sombres côte à côte, autres groupes autour",,personne,ia_consensus
+2023_2623-1091_o6727x3695,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",ombre entre des rochers d'éboulis,pas_animal,B_b4,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2017_2624-1094_c1460x6319,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","bord d'ombre d'un bâtiment, rien au centre",pas_animal,B_b4,haute,[],bord d'ombre de bâtiment sur herbe,,pas_animal,ia_consensus
+2017_2625-1093_b4659x1719,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","petits points pâles dans l'herbe, toutes années",pas_animal,B_b4,haute,[],"gravier, rien de net",,pas_animal,ia_consensus
+2023_2624-1094_c8678x6828,pas_animal,A_a3,moyenne,[],"herbe uniforme, rien de net au centre",pas_animal,B_b2,haute,[],herbe uniforme,,pas_animal,ia_consensus
+2017_2624-1094_c7408x1799,pas_animal,A_a3,moyenne,"[2017, 2023]",taches de végétation jaune-vert,pas_animal,B_b2,moyenne,[],"végétation, rocher fixe",,pas_animal,ia_consensus
+2020_2626-1094_o9412x0586,incertain,A_a3,basse,[2020],forme bleu vif et forme sombre sur plage de lac fréquentée,personne,B_b2,moyenne,[2020],"silhouettes bleues sur rive, 2020 seule",objet,incertain,ia_desaccord
+2023_2623-1094_c4770x7334,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","herbe en bord de chemin, rien au centre",pas_animal,B_b4,haute,[],herbe près d'une route,,pas_animal,ia_consensus
+2023_2626-1093_o4993x3353,pas_animal,A_a3,haute,"[2017, 2020, 2023]",blocs et ombres identiques les 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",bloc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2626-1091_o9974x9539,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glacier avec eau de fonte bleue,pas_animal,B_b4,haute,[2017],glacier avec débris et eau de fonte,,pas_animal,ia_consensus
+2023_2624-1094_c8585x6965,pas_animal,A_a3,basse,[2023],"trait pâle fin type bâton, sans ombre",pas_animal,B_b2,basse,[2023],petite trace claire allongée,,pas_animal,ia_consensus
+2017_2626-1091_o7768x8539,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glacier avec mares de fonte en 2017,pas_animal,B_b3,haute,[2017],eau bleue sur glacier,,pas_animal,ia_consensus
+2020_2624-1093_o9221x4409,objet,A_a3,basse,[2020],"objet orange vif allongé avec fine ligne, 2020 seulement",objet,B_b4,moyenne,[2020],"objet orange vif avec ligne orange, seulement 2020",,objet,ia_consensus
+2017_2626-1094_c2183x3229,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","pierres pâles dans l'ombre, rien de net",pas_animal,B_b4,moyenne,[],"forêt ombragée, rien de net",,pas_animal,ia_consensus
+2017_2626-1094_o1013x2954,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni dans l'ombre en 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]","mélèze jauni 2017, arbre vert ensuite",,pas_animal,ia_consensus
+2023_2626-1092_o7569x4806,pas_animal,A_a3,haute,"[2017, 2020, 2023]","rochers et ombre, neige en 2023",pas_animal,B_b1,haute,"[2017, 2020, 2023]",rocher et son ombre dans neige,,pas_animal,ia_consensus
+2017_2624-1094_c2731x9238,incertain,A_a3,basse,[2017],"tache sombre floue, 2017 seulement, possible ombre de relief",incertain,B_b3,basse,[2017],"taches sombres diffuses sur herbe, buissons ou bêtes sombres",,incertain,ia_consensus
+2017_2625-1091_o8449x7788,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glacier avec mare de fonte bleue,pas_animal,B_b3,haute,[2017],trou d'eau sur glacier,,pas_animal,ia_consensus
+2023_2624-1092_c1973x4683,pas_animal,A_a3,haute,"[2017, 2020, 2023]",bord d'ombre de falaise identique,pas_animal,B_b3,haute,"[2017, 2020, 2023]",bord d'ombre de rocher identique,,pas_animal,ia_consensus
+2017_2627-1094_c1959x2912,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",rochers clairs dans l'ombre,pas_animal,B_b1,haute,[],blocs et ombres,,pas_animal,ia_consensus
+2020_2625-1094_b8835x6428,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","pierres et herbe, rien de net",pas_animal,B_b3,moyenne,"[2017, 2020, 2023]",alignement de pierres identique,,pas_animal,ia_consensus
+2020_2623-1094_c4202x0011,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",lisière de forêt en bord de levé,pas_animal,B_b1,haute,[],forêt au bord du levé,,pas_animal,ia_consensus
+2023_2625-1093_b5560x8046,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",pierres claires dans l'herbe identiques,pas_animal,B_b4,moyenne,"[2017, 2020, 2023]",petits cailloux pâles,,pas_animal,ia_consensus
+2023_2623-1091_c3947x5599,pas_animal,A_a3,haute,"[2017, 2020, 2023]",rochers dans une zone d'ombre,pas_animal,B_b3,haute,[],ombre et rochers,,pas_animal,ia_consensus
+2023_2625-1091_o3157x3937,pas_animal,A_a3,moyenne,[2023],ombre en zigzag d'un rebord d'éboulis,pas_animal,B_b3,moyenne,[2023],"ligne sombre en zigzag, ombre de rebord",,pas_animal,ia_consensus
+2020_2626-1092_c3634x2142,pas_animal,A_a3,haute,"[2017, 2020, 2023]",galets de rive de lac identiques,pas_animal,B_b2,haute,"[2017, 2020, 2023]","rive de lac, galets",,pas_animal,ia_consensus
+2017_2623-1092_c0014x7528,pas_animal,A_a3,haute,"[2017, 2020, 2023]",ombre de forêt en bord de levé,pas_animal,B_b4,haute,[],"bord du levé, eau ou forêt sombre",,pas_animal,ia_consensus
+2020_2625-1091_o1108x9634,pas_animal,A_a3,basse,[2020],"pierre brune comme d'autres autour, recalage douteux",incertain,B_b2,basse,[2020],"tache brun-orange avec ombre dans éboulis, 2020 seule",pas_animal,pas_animal,ia_arbitrage
+2023_2625-1091_o4304x3816,pas_animal,A_a3,basse,[2023],"ombre sombre de caillou, comme d'autres alentour",incertain,B_b2,basse,[2023],"tache sombre allongée 1,3 m, 2023 seule",pas_animal,pas_animal,ia_arbitrage
+2017_2625-1094_o7399x1456,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèzes jaunis dans l'ombre en 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèzes jaunis 2017,,pas_animal,ia_consensus
+2020_2627-1091_c9992x3922,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",ombre de caillou fixe en bord de levé,pas_animal,B_b3,moyenne,"[2017, 2020]",ombre de pierre au bord du levé,,pas_animal,ia_consensus
+2023_2624-1093_c1832x1716,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",pente herbeuse en partie dans l'ombre,pas_animal,B_b2,haute,[],ombre et lisière forestière,,pas_animal,ia_consensus
+2023_2626-1093_c0753x7793,pas_animal,A_a3,haute,"[2017, 2020, 2023]",blocs clairs identiques les 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",blocs rocheux identiques,,pas_animal,ia_consensus
+2017_2625-1094_o9064x0460,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni dans l'ombre en 2017,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèze jauni 2017,,pas_animal,ia_consensus
+2017_2625-1094_o8123x1761,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni dans l'ombre en 2017,pas_animal,B_b2,haute,[2017],mélèze orange dans l'ombre,,pas_animal,ia_consensus
+2023_2623-1091_c7047x6442,pas_animal,A_a3,haute,"[2017, 2020, 2023]",paroi rocheuse dans l'ombre,pas_animal,B_b4,haute,[],ombre de falaise,,pas_animal,ia_consensus
+2020_2624-1093_c6660x7062,pas_animal,A_a3,moyenne,[],"herbe uniforme, rien de net au centre",pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2023_2624-1093_o4421x4865,objet,A_a3,haute,"[2017, 2020, 2023]","bord de toit de bâtiment, fixe",objet,B_b3,haute,"[2017, 2020, 2023]",toits de bâtiments,,objet,ia_consensus
+2023_2624-1091_o5714x3213,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",blocs d'éboulis et leurs ombres,pas_animal,B_b2,moyenne,[],blocs et ombres,,pas_animal,ia_consensus
+2017_2625-1092_c3763x1407,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",petit caillou clair fixe dans l'herbe,pas_animal,B_b2,moyenne,"[2017, 2020]",petite pierre fixe,,pas_animal,ia_consensus
+2017_2626-1094_o0804x0828,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni dans l'ombre en 2017,pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2023_2624-1094_b4337x6472,pas_animal,A_a3,basse,[2023],"tache blanche dans un creux, neige probable comme en amont",pas_animal,B_b2,moyenne,"[2017, 2020, 2023]","creux ombré fixe, tache claire 2023",,pas_animal,ia_consensus
+2017_2624-1093_o5032x3673,objet,A_a3,moyenne,"[2017, 2020, 2023]",équipement rouge-blanc haut sur socle blanc fixe,objet,B_b1,haute,"[2017, 2020, 2023]",balise rouge et blanche fixe avec ombre,,objet,ia_consensus
+2017_2624-1094_o8092x5117,objet,A_a3,moyenne,[2017],structure rose avec ombre en crochet près des rails,personne,B_b4,moyenne,[2017],silhouettes à ombres longues et objet rose près de la voie,personne,personne,ia_arbitrage
+2020_2625-1092_o3045x4392,personne,A_a3,moyenne,[2020],"silhouette sombre à vêtement orange, lieu fréquenté",personne,B_b1,moyenne,[2020],silhouette sombre et orange avec ombre près d'un banc,,personne,ia_consensus
+2020_2626-1092_c4417x2179,pas_animal,A_a3,haute,"[2017, 2020, 2023]",galets de rive de lac identiques,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierres de rive du lac,,pas_animal,ia_consensus
+2017_2625-1093_b3386x4039,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierre claire identique les 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",bloc blanc identique les 3 années,,pas_animal,ia_consensus
+2023_2623-1092_c3142x5274,pas_animal,A_a3,haute,"[2017, 2020, 2023]",rocher et bord d'ombre identiques,pas_animal,B_b1,haute,[],rocher et ombre,,pas_animal,ia_consensus
+2023_2625-1091_o1982x2461,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis avec petite ombre de caillou,pas_animal,B_b3,moyenne,[2023],ombre sombre entre blocs d'éboulis,,pas_animal,ia_consensus
+2020_2624-1094_c2014x6001,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",herbe avec petit point pâle,pas_animal,B_b4,basse,[2020],petite tache pâle floue sans forme,,pas_animal,ia_consensus
+2017_2624-1094_c9571x0018,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",forêt dans l'ombre en bord de levé,pas_animal,B_b2,haute,[],"bord du levé, ombre, mélèze",,pas_animal,ia_consensus
+2020_2625-1091_o0556x9637,pas_animal,A_a3,moyenne,[2020],pierre beige parmi d'autres sur moraine changeante,pas_animal,B_b2,moyenne,[2020],pierre brune dans moraine,,pas_animal,ia_consensus
+2023_2624-1093_c4607x5666,incertain,A_a3,basse,[2023],"tache pâle arrondie floue sans ombre, 2023",incertain,B_b2,basse,[2023],"tache pâle ronde ~1 m, 2023 seule",,incertain,ia_consensus
+2017_2623-1091_c1600x7134,pas_animal,A_a3,haute,"[2017, 2020, 2023]",rocher dans l'ombre identique,pas_animal,B_b1,haute,"[2017, 2020, 2023]",rocher éclairé entouré d'ombre,,pas_animal,ia_consensus
+2023_2624-1094_c3531x1114,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","forêt dans l'ombre, rien de net",pas_animal,B_b3,haute,[],"forêt, rien au centre",,pas_animal,ia_consensus
+2023_2627-1092_o9998x4310,pas_animal,A_a3,haute,"[2017, 2020, 2023]",ombre de rocher identique en bord de levé,pas_animal,B_b2,haute,"[2017, 2020, 2023]",ombre de rocher au bord du levé,,pas_animal,ia_consensus
+2023_2623-1092_c2541x5035,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","pierres claires dans l'ombre, aussi en 2017",pas_animal,B_b1,moyenne,"[2017, 2023]",rochers clairs éclairés dans l'ombre,,pas_animal,ia_consensus
+2023_2624-1094_b4538x5938,incertain,A_a3,basse,[2023],"tache blanche anguleuse sur un buisson, 2023 seulement",pas_animal,B_b2,basse,[2023],petite tache grise sur herbe,incertain,incertain,ia_arbitrage
+2023_2626-1094_o4134x0167,objet,A_a3,haute,[2023],parasols rouges et blancs sur une terrasse,objet,B_b4,haute,[2023],tentes à motif rouge et blanc près d'un bâtiment,,objet,ia_consensus
+2023_2626-1092_o2500x5414,pas_animal,A_a3,moyenne,[2023],"neige blanche et bleutée au pied d'un rocher, 2023",pas_animal,B_b2,moyenne,[2023],plaque de neige dans ombre de rocher,,pas_animal,ia_consensus
+2017_2625-1094_o8977x1628,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni dans l'ombre en 2017,pas_animal,B_b4,haute,[2017],mélèze jauni,,pas_animal,ia_consensus
+2017_2626-1094_c1901x1968,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis et pierres claires dans l'ombre,pas_animal,B_b4,haute,[2017],blocs éclairés dans l'ombre,,pas_animal,ia_consensus
+2023_2626-1094_o8964x0136,objet,A_a3,haute,"[2017, 2020, 2023]",objet rectangulaire coloré au même endroit chaque année,objet,B_b3,moyenne,"[2017, 2020, 2023]","emplacement fixe, banc ou matériel, couleurs variables",,objet,ia_consensus
+2017_2626-1094_c4453x2967,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","forêt dans l'ombre, rien de net",pas_animal,B_b4,haute,[],forêt dans l'ombre,,pas_animal,ia_consensus
+2023_2626-1092_o6397x5553,personne,A_a3,moyenne,"[2017, 2023]",personnes alignées au bord d'une plateforme avec ombres,personne,B_b2,haute,[2023],foule sur terrasse au bord du mur,,personne,ia_consensus
+2017_2625-1091_c0566x9995,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis en bord de levé,pas_animal,B_b3,moyenne,[],moraine au bord du levé,,pas_animal,ia_consensus
+2017_2626-1094_b6074x4147,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",pierre claire fixe dans l'herbe,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair fixe,,pas_animal,ia_consensus
+2023_2627-1093_o7972x4091,pas_animal,A_a3,haute,"[2017, 2020, 2023]",blocs et ombres identiques les 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",blocs et ombres fixes,,pas_animal,ia_consensus
+2023_2626-1092_o7260x4044,incertain,A_a3,basse,[2023],"minuscule point rouge sur éboulis, sans forme nette",objet,B_b3,basse,[2023],"petit point rouge vif 0,3 m dans éboulis",objet,objet,ia_arbitrage
+2023_2626-1092_c8797x4951,personne,A_a3,basse,[2023],"forme sombre avec touches roses près d'un sentier, 2023",personne,B_b3,moyenne,[2023],"tache sombre avec rose et bleu-vert, randonneur probable",,personne,ia_consensus
+2020_2624-1093_c6809x7113,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",herbe avec points pâles fixes,pas_animal,B_b3,haute,[],"herbe, rien au centre",,pas_animal,ia_consensus
+2017_2624-1091_o0495x4637,pas_animal,A_a3,basse,[2017],bloc brun avec ombre sur moraine changeante,incertain,B_b1,basse,[2017],"tache ocre 1 m avec ombre, buisson jauni ou chamois",pas_animal,pas_animal,ia_arbitrage
+2023_2624-1093_b6131x2848,objet,A_a3,haute,[2023],machine grise et objet orange près d'une structure,objet,B_b1,haute,[2023],"caisse grise et matériel orange, chantier 2023",,objet,ia_consensus
+2017_2625-1091_b5046x9990,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis en bord de levé,pas_animal,B_b4,haute,[],gravier en bord de levé,,pas_animal,ia_consensus
+2023_2626-1092_o6550x4829,objet,A_a3,haute,[2023],"tuyau jaune et matériel rouge-blanc, neige en 2023",objet,B_b3,haute,[2023],"câble orange et matériel rouge-blanc, chantier",,objet,ia_consensus
+2023_2623-1091_o7620x4228,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis gris et ombres de cailloux,pas_animal,B_b1,moyenne,[],"éboulis gris, rien de net au centre",,pas_animal,ia_consensus
+2023_2626-1092_c1311x8886,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierre claire identique les 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre claire identique les 3 années,,pas_animal,ia_consensus
+2020_2626-1093_b4428x2204,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis avec ombres de cailloux,pas_animal,B_b1,haute,[],"pente caillouteuse, rien de net",,pas_animal,ia_consensus
+2017_2623-1091_c6083x6298,incertain,A_a3,basse,[2017],"forme pâle allongée dans l'ombre profonde, 2017 seulement",incertain,B_b3,basse,[2017],"forme claire allongée dans l'ombre, autres années trop sombres",,incertain,ia_consensus
+2023_2627-1091_o1111x3286,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",pierre brunâtre fixe dans l'éboulis,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou orangé identique les 3 années,,pas_animal,ia_consensus
+2020_2626-1094_o4138x0274,objet,A_a3,moyenne,[2020],série d'objets rouge-blanc identiques par paires près d'un bâtiment,objet,B_b4,moyenne,[2020],objets rouges et blancs en paires près d'un refuge,,objet,ia_consensus
+2023_2624-1092_o9209x7236,pas_animal,A_a3,haute,"[2017, 2020, 2023]","zone d'ombre, filet de neige bleutée en 2023",pas_animal,B_b1,haute,[],ombre avec traînée de neige,,pas_animal,ia_consensus
+2017_2623-1093_b7242x2173,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","arbres et ombres, rien de net",pas_animal,B_b2,haute,"[2017, 2020, 2023]",houppier vert dans l'ombre,,pas_animal,ia_consensus
+2023_2624-1093_b5130x7690,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",pierre claire fixe avec petite ombre,pas_animal,B_b4,moyenne,[2023],petit caillou clair,,pas_animal,ia_consensus
+2017_2627-1091_c8350x9989,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glacier en bord de levé,pas_animal,B_b3,haute,[],glacier au bord du levé,,pas_animal,ia_consensus
+2020_2625-1092_o1236x5390,personne,A_a3,basse,[2020],"taches bleue et sombres sur un rocher, randonneurs au repos",objet,B_b2,basse,[2020],"tache bleu vif, sac ou personne assise",objet,objet,ia_arbitrage
+2023_2626-1093_c1022x4515,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","pierres claires et petites ombres, fixes",pas_animal,B_b4,moyenne,[],cailloux dans l'herbe,,pas_animal,ia_consensus
+2020_2624-1092_c0850x2124,personne,A_a3,moyenne,[2020],"petite silhouette sombre avec ombre près d'un sentier, 2020",personne,B_b4,moyenne,[2020],silhouette sombre et ombre allongée près d'un sentier,,personne,ia_consensus
+2020_2624-1093_c6317x3024,pas_animal,A_a3,moyenne,[],"herbe uniforme, rien de net au centre",pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2627-1091_c6454x0993,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",herbe avec petits points pâles,pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2017_2624-1093_c4480x4704,personne,A_a3,moyenne,[2017],piétons sombres avec ombres sur une route fréquentée,personne,B_b2,moyenne,[2017],silhouettes avec ombres sur route,,personne,ia_consensus
+2017_2623-1094_c8754x6199,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",herbe avec petits cailloux pâles,pas_animal,B_b3,moyenne,[2017],petit caillou clair sans forme de corps,,pas_animal,ia_consensus
+2023_2625-1094_b7128x4766,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierre claire et ombre identiques les 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou blanc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2020_2624-1094_c3328x5366,objet,A_a3,haute,[2020],caisse blanche et planches jaunes au bord d'une route,objet,B_b4,haute,[2020],matériaux blancs et jaunes au bord de la route,,objet,ia_consensus
+2017_2626-1092_c8967x4895,personne,A_a3,moyenne,[2017],"petite tache rose avec ombre longue et fine, 2017",personne,B_b2,moyenne,[2017],"silhouette violette à ombre longue, 2017",,personne,ia_consensus
+2020_2624-1093_o8877x4986,personne,A_a3,moyenne,[2020],"silhouette allongée tête sombre, haut rouge, jambes blanches",objet,B_b3,basse,[2020],"forme allongée rouge et blanche ~2 m, objet ou personne allongée",objet,objet,ia_arbitrage
+2017_2627-1091_b7783x4067,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","éboulis clair, rien de net au centre",pas_animal,B_b2,moyenne,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2017_2625-1092_o6921x0682,objet,A_a3,moyenne,"[2017, 2020, 2023]",équipement rouge-blanc à longue ombre sur socle fixe,objet,B_b1,haute,"[2017, 2020, 2023]",balise ou panneau fixe avec longue ombre,,objet,ia_consensus
+2017_2627-1091_c4014x9988,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glacier en bord de levé,pas_animal,B_b1,haute,[],glacier au bord du levé,,pas_animal,ia_consensus
+2020_2623-1094_o0411x7487,objet,A_a3,moyenne,[2020],objet rectangulaire orange avec ombre sur pelouse,objet,B_b2,moyenne,[2020],objet rouge-orange saturé sur prairie,,objet,ia_consensus
+2023_2626-1093_o7591x5970,pas_animal,A_a3,haute,"[2017, 2020, 2023]",blocs et ombres identiques les 3 années,pas_animal,B_b2,haute,[],blocs rocheux,,pas_animal,ia_consensus
+2023_2624-1092_b1975x1284,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierres claires identiques les 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",deux pierres pâles fixes,,pas_animal,ia_consensus
+2023_2624-1094_c7251x6004,incertain,A_a3,basse,[2023],"tache crème anguleuse sans ombre dans l'herbe, 2023",pas_animal,B_b2,basse,[2023],petite tache pâle sur herbe,incertain,incertain,ia_arbitrage
+2017_2626-1094_c9568x3552,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","pierres éclairées dans l'ombre, éboulis",pas_animal,B_b4,haute,[],éboulis dans l'ombre,,pas_animal,ia_consensus
+2017_2625-1094_c2093x3779,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","zone d'ombre sur rochers, rien de net",pas_animal,B_b2,haute,[],"ombre, rochers",,pas_animal,ia_consensus
+2020_2626-1094_c4717x0789,pas_animal,A_a3,moyenne,"[2020, 2023]",pierre allongée au même endroit en 2020 et 2023,pas_animal,B_b4,moyenne,"[2020, 2023]",petite pierre pâle dans l'herbe,,pas_animal,ia_consensus
+2017_2625-1094_c1310x8521,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",pierre claire fixe avec petite ombre,pas_animal,B_b3,haute,"[2017, 2020, 2023]",caillou clair identique les 3 années,,pas_animal,ia_consensus
+2023_2627-1093_o0077x8084,pas_animal,A_a3,haute,"[2017, 2020, 2023]",champ de blocs identique les 3 années,pas_animal,B_b4,haute,[],blocs d'éboulis,,pas_animal,ia_consensus
+2017_2624-1093_o5206x0474,pas_animal,A_a3,moyenne,[2017],tache de soleil ronde dans l'ombre de forêt,pas_animal,B_b1,basse,[2017],"tache de soleil ronde dans l'ombre, position change",,pas_animal,ia_consensus
+2017_2625-1094_c3689x0002,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni en 2017 en bord de levé,pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèze jauni 2017 au bord du levé,,pas_animal,ia_consensus
+2017_2626-1091_c1629x1386,pas_animal,A_a3,basse,[2017],taches grises diffuses sans forme sur sol clair,incertain,B_b1,basse,[2017],"deux taches sombres sur neige 2017, sans ombre nette",pas_animal,pas_animal,ia_arbitrage
+2023_2624-1094_b6434x7821,pas_animal,A_a3,haute,"[2017, 2020, 2023]",pierre claire identique les 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierre blanche identique,,pas_animal,ia_consensus
+2023_2624-1093_o4388x4868,objet,A_a3,haute,"[2017, 2020, 2023]",toit octogonal de bâtiment et son ombre,objet,B_b1,haute,"[2017, 2020, 2023]",toit de bâtiment octogonal,,objet,ia_consensus
+2017_2627-1094_b9992x7932,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis en bord de levé,pas_animal,B_b1,haute,[],éboulis au bord du levé,,pas_animal,ia_consensus
+2017_2626-1094_c9666x3433,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","pierres éclairées dans l'ombre, rien de net",pas_animal,B_b3,moyenne,[],"ombre et taches claires, rien au centre",,pas_animal,ia_consensus
+2017_2627-1091_c3146x9993,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glacier crevassé en bord de levé,pas_animal,B_b3,haute,[],glacier au bord du levé,,pas_animal,ia_consensus
+2017_2624-1094_o2320x7008,objet,A_a3,haute,"[2017, 2020, 2023]","objet rectangulaire fixe au bord du chemin, rouge en 2017",objet,B_b4,haute,[2017],"rectangle rouge vif sur chemin, véhicule ou matériel",,objet,ia_consensus
+2017_2627-1094_b4525x1091,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",petites pierres claires fixes,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierres blanches fixes,,pas_animal,ia_consensus
+2020_2627-1094_o5773x7494,objet,A_a3,basse,[2020],"point orange sur structure métallique en treillis, balise ou ouvrier",incertain,B_b1,basse,[2020],"point orange lumineux sur structure métallique, ouvrier ou reflet",objet,objet,ia_arbitrage
+2023_2624-1094_c8734x6865,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",herbe avec petits points pâles,pas_animal,B_b2,haute,[],herbe uniforme,,pas_animal,ia_consensus
+2017_2625-1091_c5192x1413,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",rochers sombres fixes sur neige ou glace,pas_animal,B_b1,moyenne,[2017],"tache sombre dans névé, rocher ou trou",,pas_animal,ia_consensus
+2017_2626-1094_o6400x0786,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni dans l'ombre en 2017,pas_animal,B_b4,haute,[2017],mélèze jauni,,pas_animal,ia_consensus
+2017_2626-1094_c6152x5052,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",pierre claire fixe dans l'herbe,pas_animal,B_b3,basse,"[2017, 2020, 2023]","pierre claire et ombre, décalage de recalage probable",,pas_animal,ia_consensus
+2020_2627-1091_c8775x9995,pas_animal,A_a3,haute,"[2017, 2020, 2023]",glacier en bord de levé,pas_animal,B_b3,moyenne,[2020],trou sombre sur glacier au bord du levé,,pas_animal,ia_consensus
+2023_2623-1092_o5458x9337,pas_animal,A_a3,haute,"[2017, 2020, 2023]",paroi rocheuse et ombre,pas_animal,B_b2,haute,"[2017, 2020, 2023]",dalle rocheuse et ombre,,pas_animal,ia_consensus
+2017_2625-1094_o3442x7301,objet,A_a3,moyenne,"[2017, 2020, 2023]",petit point rouge fixe au même endroit les 3 années,objet,B_b3,haute,"[2017, 2020, 2023]","point rouge fixe les 3 années, balise",,objet,ia_consensus
+2020_2626-1094_o4126x0258,objet,A_a3,moyenne,[2020],série d'objets rouge-blanc identiques près d'un bâtiment,objet,B_b2,moyenne,[2020],taches rouge-rose saturées près cabane,,objet,ia_consensus
+2023_2624-1093_c9196x4357,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]","herbe avec petits points pâles, rien au centre",pas_animal,B_b3,moyenne,[],herbe et petits cailloux,,pas_animal,ia_consensus
+2023_2627-1093_o7758x3776,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis et ombres de blocs,pas_animal,B_b1,haute,[],éboulis et ombres,,pas_animal,ia_consensus
+2017_2627-1092_b9992x0868,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis en bord de levé,pas_animal,B_b1,haute,[],éboulis au bord du levé,,pas_animal,ia_consensus
+2023_2623-1091_o6842x3845,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",éboulis avec ombres de fissures,pas_animal,B_b2,moyenne,[],éboulis et fissure,,pas_animal,ia_consensus
+2020_2626-1093_c7816x7309,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",terrain rocheux et ombres,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rochers et ombres,,pas_animal,ia_consensus
+2023_2623-1092_c3168x5330,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",rochers éclairés en bord d'ombre,pas_animal,B_b1,haute,"[2017, 2020, 2023]",affleurement rocheux et ombre,,pas_animal,ia_consensus
+2023_2626-1094_c9216x0382,personne,A_a3,haute,[2023],"personnes avec ombres longues sur plage de lac, 2023",personne,B_b2,haute,[2023],personnes à ombres longues sur rive,,personne,ia_consensus
+2017_2625-1094_o2391x0988,pas_animal,A_a3,haute,"[2017, 2020, 2023]",mélèze jauni dans l'ombre en 2017,pas_animal,B_b4,haute,[2017],mélèze jauni dans l'ombre,,pas_animal,ia_consensus
+2023_2624-1094_b6524x9302,pas_animal,A_a3,haute,"[2017, 2020, 2023]","bloc clair au bord d'un ruisseau, identique",pas_animal,B_b4,haute,"[2017, 2020, 2023]","caillou blanc dans un ruisseau, fixe",,pas_animal,ia_consensus
+2020_2626-1092_o7239x4138,objet,A_a3,moyenne,"[2017, 2020]","petit point rouge fixe en 2017 et 2020, balise",objet,B_b1,moyenne,"[2017, 2020]",petite marque rouge fixe sur rocher,,objet,ia_consensus
+2017_2624-1093_c2443x7504,personne,A_a3,moyenne,[2017],petite silhouette pâle avec ombre longue près d'un sentier,personne,B_b2,moyenne,[2017],point clair et ombre fine près sentier,,personne,ia_consensus
+2017_2625-1094_c6043x0015,pas_animal,A_a3,moyenne,"[2017, 2020, 2023]",arbres et ombres en bord de levé,pas_animal,B_b2,haute,[],"bord du levé, ombre, mélèze",,pas_animal,ia_consensus
+2023_2626-1091_c8435x0280,incertain,A_a3,basse,[2023],"petit point blanc vif sans ombre, 2023 seulement",incertain,B_b2,basse,[2023],"point blanc net, 2023 seule, sans ombre",,incertain,ia_consensus
+2023_2624-1094_c2517x6548,incertain,A_a3,basse,[2023],"petit point blanc près d'un sentier, sans ombre",incertain,B_b2,basse,[2023],"point blanc net, 2023 seule, sans ombre",,incertain,ia_consensus
+2023_2623-1092_c0219x0839,animal,A_a3,moyenne,[2023],"deux corps blancs à tête noire, moutons nez noir probables",animal,B_b3,moyenne,[2023],"taches blanches à tête ou ombre noire, moutons probables",,animal,ia_consensus
+2023_2625-1093_b9706x2448,pas_animal,A_a4,haute,"[2017, 2020, 2023]","bloc clair avec ombre, identique 3 années",pas_animal,B_b3,haute,"[2017, 2020, 2023]",bloc avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2623-1092_o5506x8478,pas_animal,A_a4,haute,[],"éboulis gris, rien de distinct",pas_animal,B_b4,haute,[],"gravier, rien de net",,pas_animal,ia_consensus
+2023_2626-1093_o7920x6938,pas_animal,A_a4,moyenne,"[2020, 2023]",petit caillou clair dans éboulis,pas_animal,B_b1,haute,"[2020, 2023]",petit caillou clair fixe dans éboulis,,pas_animal,ia_consensus
+2023_2623-1094_c8251x6558,objet,A_a4,basse,[2023],tache sombre sur ligne de clôture près bâtiment,objet,B_b4,moyenne,"[2020, 2023]",ligne de clôture près d'un bâtiment,,objet,ia_consensus
+2020_2625-1092_c0657x4980,incertain,A_a4,basse,[2020],"tache blanche-bleutée sur sentier, 2020 seule; personne ou mouton",incertain,B_b3,basse,[2020],"tache blanc-bleuté ronde ~0,8 m sur sentier, personne ou mouton",,incertain,ia_consensus
+2023_2625-1091_o2411x5498,pas_animal,A_a4,haute,[2023],bloc rocheux et ombre sur glacier,pas_animal,B_b1,haute,[2023],gros bloc rocheux et son ombre sur glacier,,pas_animal,ia_consensus
+2017_2627-1091_c5746x9996,pas_animal,A_a4,haute,[],"glace de glacier, bord du levé",pas_animal,B_b4,haute,[2017],"flaque bleue sur glacier, bord du levé",,pas_animal,ia_consensus
+2017_2626-1094_b4848x8119,pas_animal,A_a4,haute,"[2017, 2020, 2023]",bloc rocheux identique les 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rocher et ombres identiques,,pas_animal,ia_consensus
+2023_2624-1094_b3718x5790,incertain,A_a4,basse,[2023],"tache blanche ovale 2023 seule, sans ombre nette",incertain,B_b4,basse,[2023],"tache blanche ovale ~1,3 m seulement 2023, mouton ou neige",,incertain,ia_consensus
+2023_2625-1093_b4527x2980,pas_animal,A_a4,haute,[],pâturage sans objet,pas_animal,B_b3,haute,[],"herbe, rien au centre",,pas_animal,ia_consensus
+2017_2627-1091_c7479x9984,pas_animal,A_a4,haute,[],"glacier, bord du levé",pas_animal,B_b4,haute,[2017],flaque bleue sur glacier,,pas_animal,ia_consensus
+2023_2625-1092_o2750x4797,personne,A_a4,moyenne,[2023],"silhouettes sombres dont une rouge sur sentier, 2023",personne,B_b1,haute,[2023],"randonneurs sur sentier 2023, silhouette rouge avec ombre",,personne,ia_consensus
+2023_2623-1091_o8550x5448,pas_animal,A_a4,moyenne,[2023],ombre de bloc dans moraine,pas_animal,B_b1,haute,[],blocs et ombres,,pas_animal,ia_consensus
+2017_2626-1092_o1655x3438,objet,A_a4,moyenne,"[2017, 2020, 2023]","balise rouge-blanc à ombre fine, présente chaque année",objet,B_b1,haute,"[2017, 2020, 2023]",balise rouge et blanche fixe avec ombre,,objet,ia_consensus
+2023_2626-1093_o6814x3845,pas_animal,A_a4,haute,[],blocs rocheux,pas_animal,B_b3,haute,"[2017, 2020, 2023]",éboulis avec ombres identiques,,pas_animal,ia_consensus
+2020_2625-1093_c8010x3831,pas_animal,A_a4,moyenne,"[2017, 2020, 2023]",rochers et ombres identiques,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rochers et ombres,,pas_animal,ia_consensus
+2017_2625-1091_o9066x9998,pas_animal,A_a4,haute,[],"gravier, bord du levé",pas_animal,B_b2,moyenne,[],"bord du levé, gravier",,pas_animal,ia_consensus
+2023_2627-1091_b8969x1947,pas_animal,A_a4,haute,"[2017, 2020, 2023]",bloc avec ombre identique 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair avec ombre fixe,,pas_animal,ia_consensus
+2020_2624-1094_o1860x6776,objet,A_a4,haute,"[2017, 2020]",élément orange sur bord de bâtiment,objet,B_b3,haute,"[2017, 2020]",élément orange fixe au bord d'un bâtiment,,objet,ia_consensus
+2023_2623-1091_c5232x7411,pas_animal,A_a4,haute,[],paroi rocheuse à l'ombre,pas_animal,B_b1,haute,[],vires rocheuses à l'ombre,,pas_animal,ia_consensus
+2023_2624-1092_b9718x1023,pas_animal,A_a4,haute,"[2017, 2020, 2023]",bloc avec ombre identique 3 années,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2625-1092_c2492x8510,incertain,A_a4,basse,[2023],"tache noire anguleuse 2023 seule, forme indéterminée",pas_animal,B_b3,basse,"[2017, 2020, 2023]","creux sombre anguleux, tache faible aussi 2017 et 2020",incertain,incertain,ia_arbitrage
+2023_2624-1094_c2637x6278,pas_animal,A_a4,moyenne,[],"pâturage, rien de net",pas_animal,B_b3,moyenne,[],"herbe, petites taches pâles",,pas_animal,ia_consensus
+2023_2623-1092_o5312x0267,objet,A_a4,moyenne,"[2017, 2023]","petit point orange vif fixe, 2017 et 2023",objet,B_b1,moyenne,"[2017, 2023]","point orange fixe 2017 et 2023, balise",,objet,ia_consensus
+2017_2626-1094_o7208x0762,pas_animal,A_a4,haute,[2017],"mélèze jauni en forêt, saisonnier",pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèzes jaunis dans l'ombre de forêt,,pas_animal,ia_consensus
+2020_2625-1094_b1182x8026,pas_animal,A_a4,haute,"[2017, 2020, 2023]","lisière herbe-gravier, caillou fixe",pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierres en bord de pelouse identiques,,pas_animal,ia_consensus
+2020_2625-1091_b2145x9318,pas_animal,A_a4,haute,[],gravier et cailloux,pas_animal,B_b4,haute,[],"gravier, rien de net",,pas_animal,ia_consensus
+2017_2626-1094_c0023x7649,pas_animal,A_a4,haute,[],pâturage caillouteux,pas_animal,B_b3,moyenne,[],"herbe et cailloux, rien de net",,pas_animal,ia_consensus
+2020_2623-1093_c9888x6616,incertain,A_a4,basse,"[2017, 2020]","petite tache blanche ovale, position différente 2017/2020",incertain,B_b2,basse,[2020],"objet blanc allongé ~0,9 m, sans ombre",,incertain,ia_consensus
+2023_2626-1092_o5477x4334,pas_animal,A_a4,haute,[],"ombre portée, plaques de neige",pas_animal,B_b3,haute,[],ombre profonde et plaques de neige,,pas_animal,ia_consensus
+2023_2627-1094_o9998x9159,pas_animal,A_a4,haute,[],"gravier, bord du levé",pas_animal,B_b4,haute,[],gravier en bord de levé,,pas_animal,ia_consensus
+2023_2626-1092_o5461x4322,pas_animal,A_a4,haute,[],"ombre portée, plaques de neige",pas_animal,B_b2,haute,[2023],ombre et neige,,pas_animal,ia_consensus
+2017_2627-1091_b5983x1731,pas_animal,A_a4,haute,"[2017, 2020, 2023]",rocher avec ombre identique,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou avec ombre identique les 3 années,,pas_animal,ia_consensus
+2017_2626-1091_o4427x7025,pas_animal,A_a4,haute,[],"glacier, mare de fonte en 2017",pas_animal,B_b1,haute,[2017],chenal de fonte bleu sur neige,,pas_animal,ia_consensus
+2017_2626-1094_c5209x2104,pas_animal,A_a4,haute,[],ombre de forêt,pas_animal,B_b1,haute,[],ombre de forêt,,pas_animal,ia_consensus
+2017_2624-1093_o5304x1881,objet,A_a4,moyenne,"[2017, 2023]","disque orange lumineux dans l'ombre, artificiel",objet,B_b3,moyenne,"[2017, 2023]","disque orange en ombre, présent 2017 et 2023",,objet,ia_consensus
+2020_2625-1094_c7092x9263,pas_animal,A_a4,moyenne,"[2017, 2020, 2023]",pierres et ombres similaires,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre avec ombre identique,,pas_animal,ia_consensus
+2017_2624-1094_c8251x6333,pas_animal,A_a4,basse,[2017],"taches pâles diffuses sans ombre, végétation probable",pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2020_2626-1092_o0686x2086,objet,A_a4,haute,"[2017, 2020, 2023]",toit de bâtiment avec cheminées,objet,B_b4,haute,"[2017, 2020, 2023]",angle de bâtiment identique les 3 années,,objet,ia_consensus
+2017_2626-1091_o3801x8280,pas_animal,A_a4,haute,[2017],"glacier, mare de fonte bleue",pas_animal,B_b4,haute,[2017],flaque bleue sur glacier,,pas_animal,ia_consensus
+2020_2623-1092_c0011x7663,pas_animal,A_a4,moyenne,[],"ombre de forêt, bord du levé",pas_animal,B_b3,moyenne,[2020],petite tache faible dans l'ombre au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_b6105x6753,pas_animal,A_a4,moyenne,"[2017, 2020, 2023]",rocher et végétation changeant avec la saison,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rocher fixe,,pas_animal,ia_consensus
+2020_2625-1091_b2252x3941,pas_animal,A_a4,haute,[],éboulis,pas_animal,B_b2,moyenne,[],gravier,,pas_animal,ia_consensus
+2023_2624-1093_o7638x1852,objet,A_a4,moyenne,"[2017, 2020, 2023]",bord de toiture et structures de bâtiment,pas_animal,B_b2,moyenne,[2023],"bord de mur, neige 2023",objet,objet,ia_arbitrage
+2020_2626-1091_b7150x0349,pas_animal,A_a4,moyenne,"[2020, 2023]",caillou blanc fixe,pas_animal,B_b3,haute,"[2017, 2020, 2023]",petit caillou blanc présent les 3 années,,pas_animal,ia_consensus
+2023_2624-1093_c5930x8952,pas_animal,A_a4,moyenne,[],"pâturage, point pâle minuscule",pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2623-1094_c8765x6284,pas_animal,A_a4,basse,[2023],petit point blanc 2023 sans forme ni ombre,pas_animal,B_b3,basse,[2023],"petit point blanc 0,3 m, trop petit",,pas_animal,ia_consensus
+2017_2626-1094_c5339x1639,pas_animal,A_a4,haute,[],"forêt, ombre et sentier",pas_animal,B_b1,haute,[],ombre de forêt,,pas_animal,ia_consensus
+2020_2627-1091_o5884x4184,pas_animal,A_a4,moyenne,"[2020, 2023]",petite tache brune fixe dans gravier,pas_animal,B_b4,moyenne,"[2020, 2023]",petit caillou orangé fixe,,pas_animal,ia_consensus
+2017_2624-1092_c0970x4468,pas_animal,A_a4,haute,[],lisière d'ombre sur herbe,pas_animal,B_b2,haute,[],lisière d'ombre sur herbe,,pas_animal,ia_consensus
+2023_2623-1092_b7457x1324,pas_animal,A_a4,haute,[],pâturage avec cailloux,pas_animal,B_b4,moyenne,[],herbe avec petites taches pâles,,pas_animal,ia_consensus
+2023_2626-1092_o1780x3485,pas_animal,A_a4,haute,[],neige et rochers,pas_animal,B_b4,haute,[],bord de neige et éboulis sombres,,pas_animal,ia_consensus
+2023_2626-1093_o4170x5900,pas_animal,A_a4,haute,[],"ombre, plaque de neige 2023",pas_animal,B_b2,basse,[2023],"tache bleutée dans l'ombre, neige probable",,pas_animal,ia_consensus
+2020_2625-1092_b0425x1153,pas_animal,A_a4,haute,"[2017, 2020, 2023]",bloc avec ombre identique 3 années,pas_animal,B_b1,haute,"[2017, 2020, 2023]",bloc clair avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2624-1091_o1068x3111,pas_animal,A_a4,haute,[],moraine graveleuse,pas_animal,B_b2,moyenne,[2023],"éboulis, caillou et ombre",,pas_animal,ia_consensus
+2017_2626-1091_c8885x0413,pas_animal,A_a4,moyenne,[],"pâturage, cailloux pâles",pas_animal,B_b4,moyenne,"[2017, 2020]",caillou pâle dans l'herbe,,pas_animal,ia_consensus
+2023_2623-1094_c9289x0002,pas_animal,A_a4,haute,[],"ombre de forêt, bord du levé",pas_animal,B_b1,haute,[],forêt au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_b0426x7936,pas_animal,A_a4,haute,"[2017, 2020, 2023]",bloc blanc identique 3 années,pas_animal,B_b2,haute,"[2017, 2020, 2023]",bloc rocheux blanc identique les 3 années,,pas_animal,ia_consensus
+2017_2626-1092_o0452x2469,objet,A_a4,haute,"[2017, 2020, 2023]",objet orange au coin d'un bâtiment,objet,B_b2,haute,"[2017, 2020, 2023]",objet orange fixe à l'angle du bâtiment,,objet,ia_consensus
+2023_2625-1092_o3148x4339,objet,A_a4,moyenne,"[2017, 2020, 2023]",équipement sombre/orange au même endroit 3 années,objet,B_b3,moyenne,"[2017, 2020, 2023]","structure sombre fixe les 3 années, orange en 2023",,objet,ia_consensus
+2020_2626-1094_c5906x0072,pas_animal,A_a4,haute,[],pâturage avec cailloux,pas_animal,B_b3,haute,[],herbe et petits cailloux,,pas_animal,ia_consensus
+2023_2627-1093_c9832x9006,pas_animal,A_a4,haute,[],ombre de rocher,pas_animal,B_b2,moyenne,[2023],neige dans l'ombre,,pas_animal,ia_consensus
+2017_2627-1091_c7735x9981,pas_animal,A_a4,haute,[],"glacier, bord du levé",pas_animal,B_b1,haute,[],glacier au bord du levé,,pas_animal,ia_consensus
+2023_2623-1091_o6266x3840,pas_animal,A_a4,moyenne,[2023],bloc et son ombre dans moraine,pas_animal,B_b2,moyenne,[2023],bloc et son ombre,,pas_animal,ia_consensus
+2023_2624-1094_c2365x6667,pas_animal,A_a4,moyenne,[],"pâturage, taches pâles",pas_animal,B_b3,moyenne,[],"herbe, petites taches pâles floues",,pas_animal,ia_consensus
+2023_2624-1092_b5241x0131,animal,A_a4,moyenne,[2023],"groupe de 4, avant noir arrière blanc, 2023 seul",animal,B_b1,moyenne,[2023],"groupe de formes blanches 1 m avec ombres, 2023 : moutons",,animal,ia_consensus
+2023_2626-1092_o9987x3381,pas_animal,A_a4,moyenne,"[2017, 2020, 2023]",dalle claire fixe dans éboulis,pas_animal,B_b3,haute,"[2017, 2020, 2023]","dalle claire avec ombre, présente plusieurs années",,pas_animal,ia_consensus
+2023_2627-1094_o9996x8866,pas_animal,A_a4,haute,[],"éboulis, bord du levé",pas_animal,B_b3,haute,"[2017, 2020, 2023]",éboulis au bord du levé,,pas_animal,ia_consensus
+2023_2623-1093_c0886x8862,pas_animal,A_a4,haute,[],ombre et rochers,pas_animal,B_b4,haute,[],ombre profonde de rochers,,pas_animal,ia_consensus
+2020_2624-1094_c6908x7305,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b3,moyenne,[],"herbe, rien de net",,pas_animal,ia_consensus
+2023_2625-1092_o1366x5226,personne,A_a4,moyenne,[2023],"silhouette sombre et orange, autres randonneurs autour, 2023",personne,B_b4,haute,[2023],"silhouette sombre et orange, autres personnes autour",,personne,ia_consensus
+2023_2623-1092_o4160x8327,pas_animal,A_a4,haute,[],dalles rocheuses et ombres,pas_animal,B_b3,haute,"[2017, 2020, 2023]",arête rocheuse et ombres identiques,,pas_animal,ia_consensus
+2023_2624-1094_b7527x4793,pas_animal,A_a4,moyenne,"[2017, 2020, 2023]",caillou pâle fixe,pas_animal,B_b1,haute,"[2017, 2020, 2023]",petit caillou clair fixe,,pas_animal,ia_consensus
+2023_2624-1094_o8156x4839,objet,A_a4,haute,[2023],engin ferroviaire rouge et noir sur chantier,objet,B_b2,haute,[2023],train rouge en gare,,objet,ia_consensus
+2023_2624-1092_b2256x4320,pas_animal,A_a4,haute,[],pâturage et cailloux,pas_animal,B_b2,haute,"[2017, 2020, 2023]",petites pierres fixes,,pas_animal,ia_consensus
+2020_2623-1092_c0029x9369,pas_animal,A_a4,haute,[],"ombre, rochers, bord du levé",pas_animal,B_b2,haute,[],"bord du levé, ombre, rochers",,pas_animal,ia_consensus
+2017_2625-1094_c3166x1492,pas_animal,A_a4,haute,[],rochers et végétation à l'ombre,pas_animal,B_b3,haute,[],"ombre et végétation, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_c3705x5247,incertain,A_a4,basse,[2023],"tache blanche ovale isolée 2023, sans ombre",incertain,B_b4,basse,[2023],"tache blanche ronde ~1 m sans ombre, seulement 2023",,incertain,ia_consensus
+2023_2624-1093_c6309x2086,incertain,A_a4,basse,[2023],"excroissance d'ombre au bord de route, 2023",incertain,B_b1,basse,[2023],"bosse sombre au bord d'une ombre 2023, poteau ou personne",,incertain,ia_consensus
+2023_2624-1093_c3366x6016,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b4,haute,[],"pente herbeuse, rien de net",,pas_animal,ia_consensus
+2020_2624-1093_c9687x9284,pas_animal,A_a4,basse,[2020],minuscule point pâle sans forme,pas_animal,B_b3,moyenne,[2020],petit point pâle dans l'herbe,,pas_animal,ia_consensus
+2017_2624-1092_c1704x4740,pas_animal,A_a4,haute,[],ombre de rocher,pas_animal,B_b4,haute,[],ombre de rocher,,pas_animal,ia_consensus
+2017_2626-1093_c1024x4532,pas_animal,A_a4,haute,"[2017, 2020, 2023]",cailloux identiques,pas_animal,B_b4,moyenne,[],cailloux dans l'herbe,,pas_animal,ia_consensus
+2017_2626-1094_o0387x1540,pas_animal,A_a4,haute,[2017],"mélèze jauni 2017, saisonnier",pas_animal,B_b1,haute,[2017],"mélèze jauni en 2017, vert ensuite",,pas_animal,ia_consensus
+2023_2624-1092_c7167x5441,pas_animal,A_a4,haute,[],rochers et herbe,pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",rochers et sentier,,pas_animal,ia_consensus
+2023_2626-1091_c4299x0142,pas_animal,A_a4,basse,[2023],petit point blanc sans forme ni ombre,pas_animal,B_b2,basse,[2023],point clair minuscule sans forme,,pas_animal,ia_consensus
+2023_2623-1092_b3816x1777,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou pâle identique 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou pâle identique les 3 années,,pas_animal,ia_consensus
+2017_2627-1091_c4123x9978,pas_animal,A_a4,haute,[],"glacier, bord du levé",pas_animal,B_b1,haute,[],glacier crevassé au bord du levé,,pas_animal,ia_consensus
+2023_2623-1091_o5301x2379,pas_animal,A_a4,haute,[],paroi rocheuse,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rochers,,pas_animal,ia_consensus
+2023_2625-1092_b0258x1031,pas_animal,A_a4,haute,"[2017, 2020, 2023]",petit bloc avec ombre identique,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2627-1094_o9998x7023,pas_animal,A_a4,haute,[],"éboulis, bord du levé",pas_animal,B_b1,haute,[],éboulis au bord du levé,,pas_animal,ia_consensus
+2017_2625-1094_o8651x1156,pas_animal,A_a4,haute,[2017],"mélèze jauni 2017, saisonnier",pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2017_2623-1093_c4095x2592,pas_animal,A_a4,haute,[],ombre de forêt,pas_animal,B_b2,haute,[],ombre de forêt,,pas_animal,ia_consensus
+2017_2626-1092_c3635x2143,pas_animal,A_a4,haute,[],"rive de lac, galets",pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierres de rive du lac,,pas_animal,ia_consensus
+2023_2627-1092_o0707x4570,pas_animal,A_a4,haute,[],rochers et neige,pas_animal,B_b3,haute,"[2017, 2020, 2023]","rochers, ombres et neige",,pas_animal,ia_consensus
+2020_2625-1094_c9709x3067,pas_animal,A_a4,haute,[],pâturage caillouteux,pas_animal,B_b2,moyenne,[],herbe et cailloux,,pas_animal,ia_consensus
+2023_2623-1092_o8854x9482,pas_animal,A_a4,haute,[],"sol rocheux, fissure ombrée",pas_animal,B_b1,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2020_2623-1091_c0115x3501,pas_animal,A_a4,haute,[],dalle rocheuse,pas_animal,B_b3,moyenne,[],"dalles claires, rien de distinct",,pas_animal,ia_consensus
+2023_2624-1094_c8696x5755,pas_animal,A_a4,haute,[],"pâturage, petits cailloux",pas_animal,B_b2,haute,[],"herbe, petits points",,pas_animal,ia_consensus
+2017_2626-1094_c8546x0339,pas_animal,A_a4,haute,[],rive de lac,pas_animal,B_b2,haute,[],rive de lac,,pas_animal,ia_consensus
+2017_2625-1094_b6308x4836,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou blanc identique 3 années,pas_animal,B_b3,moyenne,"[2017, 2023]",caillou et ombre présents plusieurs années,,pas_animal,ia_consensus
+2023_2625-1094_b0812x0514,pas_animal,A_a4,haute,[],forêt et ombres,pas_animal,B_b3,haute,[],"forêt, rien au centre",,pas_animal,ia_consensus
+2023_2627-1093_o8366x6963,pas_animal,A_a4,haute,"[2017, 2020, 2023]","caillou avec ombre dans gravier, fixe",pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierre et ombre fixes,,pas_animal,ia_consensus
+2017_2627-1091_c8956x9989,pas_animal,A_a4,haute,[],"glacier, bord du levé",pas_animal,B_b2,haute,[],"glacier, bord du levé",,pas_animal,ia_consensus
+2017_2623-1091_c1445x4200,pas_animal,A_a4,haute,[],ombre et rochers,pas_animal,B_b4,haute,[],rocher dans l'ombre,,pas_animal,ia_consensus
+2023_2623-1092_o3988x6154,objet,A_a4,haute,[2023],"matériel bleu, jaune et blanc sur rocher, 2023",objet,B_b1,haute,[2023],"matériel bleu, jaune et caisses sur rocher 2023",,objet,ia_consensus
+2023_2625-1091_b3365x6611,pas_animal,A_a4,haute,[],neige et rochers sur glacier,pas_animal,B_b1,moyenne,[2023],creux et cailloux sombres sur glacier enneigé,,pas_animal,ia_consensus
+2020_2625-1093_b5623x2089,pas_animal,A_a4,haute,[],pâturage caillouteux,pas_animal,B_b1,haute,[],"pâturage caillouteux, rien de net",,pas_animal,ia_consensus
+2023_2624-1093_o4830x2925,objet,A_a4,haute,"[2017, 2020, 2023]","poteau à ombre fine, base rose-blanc, fixe",objet,B_b1,haute,"[2017, 2020, 2023]","poteau à base rouge et blanche, fixe",,objet,ia_consensus
+2023_2624-1094_c9033x0004,pas_animal,A_a4,haute,[],"forêt, bord du levé",pas_animal,B_b4,haute,[],"bord du levé, forêt",,pas_animal,ia_consensus
+2023_2623-1094_c8718x7838,objet,A_a4,moyenne,[2023],"rectangle blanc à bords nets, 2023 seul",incertain,B_b2,basse,[2023],"tache blanche anguleuse ~1 m, 2023 seule",objet,objet,ia_arbitrage
+2023_2623-1092_o5276x7748,objet,A_a4,haute,[2023],objets bleu et blanc rectangulaires sur éboulis,objet,B_b3,haute,[2023],"objet bleu et cadre blanc, matériel",,objet,ia_consensus
+2023_2627-1094_b7395x2069,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou avec ombre identique,pas_animal,B_b4,haute,"[2017, 2020, 2023]",bloc gris identique les 3 années,,pas_animal,ia_consensus
+2023_2627-1091_c5112x3929,pas_animal,A_a4,haute,[],gravier,pas_animal,B_b1,haute,[],"gravier, rien de net",,pas_animal,ia_consensus
+2017_2625-1091_b9512x9291,pas_animal,A_a4,moyenne,[2017],"petit caillou et ombre, recalage décalé",pas_animal,B_b3,basse,[2017],"tache sombre ronde entre cailloux, autres années non comparables",,pas_animal,ia_consensus
+2017_2626-1094_o9819x2624,pas_animal,A_a4,haute,"[2017, 2020, 2023]","arbuste jauni 2017, vert ensuite",pas_animal,B_b4,haute,[2017],mélèze jauni dans l'ombre,,pas_animal,ia_consensus
+2017_2626-1093_c6963x7326,pas_animal,A_a4,haute,[],ombre sur rocher,pas_animal,B_b1,haute,[],ombre portée sur blocs,,pas_animal,ia_consensus
+2020_2625-1094_c0316x3034,pas_animal,A_a4,moyenne,"[2017, 2020]","pierre pâle fixe, couleurs saisonnières autour",pas_animal,B_b1,haute,[],"buissons et ombres, rien de net",,pas_animal,ia_consensus
+2017_2626-1092_c3603x6403,personne,A_a4,moyenne,[2017],"point clair et ombre longue fine sur sentier, 2017",personne,B_b4,moyenne,[2017],petite silhouette claire avec ombre fine sous un rocher,,personne,ia_consensus
+2017_2624-1094_b6514x2998,pas_animal,A_a4,haute,"[2017, 2020, 2023]",rocher avec ombre identique,pas_animal,B_b4,haute,"[2017, 2020, 2023]",rocher avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2627-1091_o7167x5796,pas_animal,A_a4,moyenne,[2023],bloc avec ombre dans moraine,pas_animal,B_b1,moyenne,[2023],bloc avec ombre dans moraine,,pas_animal,ia_consensus
+2017_2625-1094_o7700x1800,pas_animal,A_a4,haute,"[2017, 2020, 2023]","arbuste orangé 2017, vert ensuite",pas_animal,B_b1,haute,[2017],mélèze jauni en 2017,,pas_animal,ia_consensus
+2023_2624-1094_b6223x8899,pas_animal,A_a4,haute,"[2017, 2020, 2023]",rocher blanc avec ombre identique,pas_animal,B_b3,haute,"[2017, 2020, 2023]",bloc blanc avec ombre identique,,pas_animal,ia_consensus
+2017_2626-1091_b0658x9996,pas_animal,A_a4,haute,[],"rochers, bord du levé",pas_animal,B_b3,moyenne,[],moraine au bord du levé,,pas_animal,ia_consensus
+2023_2624-1094_o8120x4870,objet,A_a4,haute,[2023],engin ferroviaire rouge et noir,objet,B_b1,haute,"[2017, 2023]",wagons sur voie ferrée,,objet,ia_consensus
+2017_2627-1093_b9992x7717,pas_animal,A_a4,haute,[],"éboulis, bord du levé",pas_animal,B_b2,moyenne,[],"bord du levé, rochers",,pas_animal,ia_consensus
+2023_2624-1092_o9350x6108,pas_animal,A_a4,haute,[],"ombre, neige en 2023",pas_animal,B_b1,haute,[2023],plaque de neige à l'ombre,,pas_animal,ia_consensus
+2020_2625-1093_c0823x2843,pas_animal,A_a4,moyenne,"[2017, 2020, 2023]",ligne de pierres blanches fixe,pas_animal,B_b4,haute,"[2017, 2020, 2023]",traînée de cailloux fixe,,pas_animal,ia_consensus
+2020_2623-1092_o5842x1116,objet,A_a4,moyenne,"[2017, 2020, 2023]","point orange lumineux dans l'ombre, chaque année",objet,B_b1,basse,"[2017, 2020, 2023]","point orange vif fixe les 3 années, balise ?",,objet,ia_consensus
+2023_2624-1091_o0698x4699,incertain,A_a4,basse,[2023],forme brun-orangé allongée et point sombre; personne ou chamois,incertain,B_b4,basse,[2023],"forme brune allongée ~1,5 m sur moraine, comme cailloux voisins",,incertain,ia_consensus
+2020_2625-1094_c9675x2886,pas_animal,A_a4,haute,"[2017, 2020, 2023]",amas de blocs blancs identique,pas_animal,B_b1,haute,"[2017, 2020, 2023]",blocs blancs fixes les 3 années,,pas_animal,ia_consensus
+2023_2626-1092_o8347x5145,personne,A_a4,haute,[2023],"silhouette sombre et rouge allongée, nombreux promeneurs autour",personne,B_b4,haute,[2023],"silhouette sombre et rouge sur sentier, autres personnes",,personne,ia_consensus
+2023_2626-1094_c1173x4181,pas_animal,A_a4,haute,[],blocs et ombres,pas_animal,B_b1,haute,[],blocs et ombres,,pas_animal,ia_consensus
+2023_2624-1094_c3850x5785,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b1,haute,[],"pâturage, rien au centre",,pas_animal,ia_consensus
+2023_2625-1093_b4104x9983,pas_animal,A_a4,haute,"[2017, 2020, 2023]",fissure rocheuse ombrée identique,pas_animal,B_b2,haute,"[2017, 2020, 2023]",fissure sombre fixe,,pas_animal,ia_consensus
+2020_2624-1094_c4716x6705,pas_animal,A_a4,moyenne,[],"pâturage, caillou voisin fixe",pas_animal,B_b4,moyenne,"[2020, 2023]",petit caillou pâle dans l'herbe,,pas_animal,ia_consensus
+2017_2624-1094_c6595x7817,pas_animal,A_a4,basse,[2017],"petit point pâle semblable aux cailloux voisins, 2017",pas_animal,B_b2,basse,[2017],petit point pâle sans ombre,,pas_animal,ia_consensus
+2017_2624-1094_b1127x3552,pas_animal,A_a4,haute,[],"forêt, ombre et sentier",pas_animal,B_b3,moyenne,[],"ombre de forêt, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_o3561x4514,personne,A_a4,haute,[2023],"personne habit blanc près de matériel, autres personnes",personne,B_b2,moyenne,[2023],"personnes et matériel, sac blanc",,personne,ia_consensus
+2023_2627-1093_b1377x9750,pas_animal,A_a4,moyenne,"[2020, 2023]",ombres de pierres dans éboulis,pas_animal,B_b1,moyenne,"[2020, 2023]",cailloux et ombres dans éboulis,,pas_animal,ia_consensus
+2020_2626-1092_o2401x8736,personne,A_a4,haute,[2020],"trois randonneurs en file sur sentier, 2020",personne,B_b2,haute,[2020],"trois randonneurs en rouge sur sentier, 2020",,personne,ia_consensus
+2023_2623-1092_b1540x5289,pas_animal,A_a4,haute,[],ombre,pas_animal,B_b2,haute,[],ombre profonde,,pas_animal,ia_consensus
+2017_2627-1094_c9983x1775,pas_animal,A_a4,haute,[],"rocher ombré, bord du levé",pas_animal,B_b2,haute,[],"bord du levé, ombre",,pas_animal,ia_consensus
+2023_2625-1093_b5368x1046,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou allongé pâle identique,pas_animal,B_b3,haute,"[2017, 2020, 2023]",pierre allongée claire identique les 3 années,,pas_animal,ia_consensus
+2023_2624-1094_c7294x6379,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2023_2623-1093_c3000x9016,pas_animal,A_a4,haute,[],"pâturage, ombres d'arbres",pas_animal,B_b2,haute,[],herbe et ombres d'arbres,,pas_animal,ia_consensus
+2023_2626-1093_c2068x4105,objet,A_a4,moyenne,[2023],engin jaune sur route de chantier,objet,B_b4,haute,[2023],engin jaune sur une piste avec barrière rouge,,objet,ia_consensus
+2023_2624-1092_b4677x1183,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou pâle identique,pas_animal,B_b3,haute,"[2017, 2020, 2023]",petit caillou blanc identique les 3 années,,pas_animal,ia_consensus
+2020_2623-1093_o9566x2814,incertain,A_a4,basse,[2020],"point rouge vif contre rocher fixe, 2020; sac ou personne",objet,B_b1,basse,[2020],"rocher fixe avec tache rouge vif 2020, balisage ?",objet,objet,ia_arbitrage
+2017_2624-1094_c8377x6457,pas_animal,A_a4,moyenne,[],pâturage et sentier,pas_animal,B_b2,basse,[2017],petit point pâle près sentier,,pas_animal,ia_consensus
+2017_2624-1094_c8538x6382,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b3,haute,[],"prairie, rien au centre",,pas_animal,ia_consensus
+2023_2623-1092_o5577x7642,personne,A_a4,basse,[2023],"tête sombre, haut rouge, blanc, entre blocs, matériel bleu",objet,B_b2,basse,[2023],"petits objets rouge, blanc, bleu épars",personne,personne,ia_arbitrage
+2023_2624-1094_b6171x9360,pas_animal,A_a4,haute,"[2017, 2020, 2023]",rocher pâle identique 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",rocher clair identique les 3 années,,pas_animal,ia_consensus
+2020_2623-1092_o7672x9661,objet,A_a4,basse,"[2017, 2020, 2023]","objet brun-orangé fixe 3 années, borne ou bidon",pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",petite tache brune fixe les 3 années,pas_animal,pas_animal,ia_arbitrage
+2017_2626-1092_o7237x4147,objet,A_a4,moyenne,"[2017, 2020]",point rouge vif fixe près d'un trou,objet,B_b3,moyenne,"[2017, 2020]","petit point rouge 2017 et 2020, marque peinte",,objet,ia_consensus
+2017_2624-1094_o4309x1962,pas_animal,A_a4,haute,[2017],"mélèze jauni 2017, saisonnier",pas_animal,B_b2,haute,[2017],mélèze jauni 2017,,pas_animal,ia_consensus
+2023_2626-1092_b7773x9314,pas_animal,A_a4,haute,"[2017, 2020, 2023]",cailloux pâles identiques,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierres claires fixes,,pas_animal,ia_consensus
+2020_2626-1092_c3927x2306,pas_animal,A_a4,moyenne,"[2017, 2020]",bloc pâle sur rive de lac,pas_animal,B_b1,basse,"[2017, 2020, 2023]",forme claire fixe dans l'enrochement du lac,,pas_animal,ia_consensus
+2023_2624-1091_c7750x8857,pas_animal,A_a4,moyenne,[],"éboulis, recalage décalé",pas_animal,B_b2,moyenne,[],éboulis,,pas_animal,ia_consensus
+2023_2624-1093_b4277x1114,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou pâle avec ombre identique,pas_animal,B_b2,haute,"[2017, 2020, 2023]","creux sombre près rocher, identique",,pas_animal,ia_consensus
+2017_2626-1093_b0430x3982,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou pâle avec ombre identique,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2623-1093_c0010x0546,pas_animal,A_a4,haute,[],"forêt, bord du levé",pas_animal,B_b1,haute,"[2017, 2020, 2023]",conifère en forêt au bord du levé,,pas_animal,ia_consensus
+2023_2625-1092_b3389x9655,pas_animal,A_a4,haute,[],bord de moraine rocheuse,pas_animal,B_b2,haute,"[2017, 2020, 2023]",bord rocheux et ombre,,pas_animal,ia_consensus
+2020_2624-1093_o5328x2255,objet,A_a4,moyenne,"[2017, 2020]","point orange lumineux dans paroi ombragée, artificiel",objet,B_b2,basse,"[2017, 2020]","point lumineux dans l'ombre, reflet probable",,objet,ia_consensus
+2017_2626-1091_o0211x6280,pas_animal,A_a4,haute,[2017],"glacier, eau de fonte bleue 2017",pas_animal,B_b4,haute,[2017],eau de fonte bleue sur glacier,,pas_animal,ia_consensus
+2023_2627-1092_o9996x3828,pas_animal,A_a4,haute,[],"gravier, bord du levé",pas_animal,B_b1,haute,"[2017, 2020, 2023]","éboulis au bord du levé, tache fixe",,pas_animal,ia_consensus
+2020_2623-1092_c0007x7613,pas_animal,A_a4,haute,[],"arbre à l'ombre, bord du levé",pas_animal,B_b4,haute,[2020],arbre en bord de levé,,pas_animal,ia_consensus
+2017_2624-1094_b6519x3094,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou pâle et ombres d'arbres,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierre pâle fixe,,pas_animal,ia_consensus
+2023_2625-1094_b8331x4128,pas_animal,A_a4,basse,[2023],petit point blanc parmi rochers,pas_animal,B_b3,moyenne,"[2017, 2020, 2023]","buisson jauni 2017, vert ensuite",,pas_animal,ia_consensus
+2020_2624-1091_o3061x8304,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou brun avec ombre identique,pas_animal,B_b1,haute,"[2017, 2020, 2023]",pierre brune fixe les 3 années,,pas_animal,ia_consensus
+2023_2626-1092_o6622x5564,personne,A_a4,haute,"[2017, 2023]",promeneurs avec ombres à la balustrade d'une plateforme,personne,B_b1,haute,[2023],personnes le long d'une balustrade,,personne,ia_consensus
+2017_2627-1091_b6164x3651,pas_animal,A_a4,haute,[],sol graveleux,pas_animal,B_b3,moyenne,[],"éboulis, rien de distinct",,pas_animal,ia_consensus
+2017_2626-1091_o5251x8508,pas_animal,A_a4,haute,[2017],"glacier, eau de fonte bleue",pas_animal,B_b3,haute,[2017],eau bleue sur glacier,,pas_animal,ia_consensus
+2017_2626-1094_b9369x3232,pas_animal,A_a4,haute,[],blocs et ombres,pas_animal,B_b4,haute,[],éboulis dans l'ombre,,pas_animal,ia_consensus
+2017_2624-1094_c8384x6383,pas_animal,A_a4,moyenne,[],"pâturage, point pâle diffus",pas_animal,B_b4,moyenne,[],herbe avec petites taches pâles,,pas_animal,ia_consensus
+2020_2623-1094_c0964x5740,personne,A_a4,moyenne,[2020],"personne rouge-blanc près d'un parasol, terrasse animée",personne,B_b1,basse,[2020],"terrasse à parasols 2020, silhouette blanche et rouge",,personne,ia_consensus
+2023_2626-1093_o9864x8958,pas_animal,A_a4,haute,[],éboulis,pas_animal,B_b2,haute,[],éboulis,,pas_animal,ia_consensus
+2023_2626-1094_b1843x9116,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou blanc allongé fixe,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou blanc allongé identique les 3 années,,pas_animal,ia_consensus
+2017_2623-1092_c4285x6588,incertain,A_a4,basse,[2017],"forme beige allongée à bout sombre, 2017; chamois possible",incertain,B_b3,basse,[2017],"forme brun clair allongée à bout sombre, chamois ou traînée",,incertain,ia_consensus
+2023_2627-1093_o8467x2804,pas_animal,A_a4,basse,"[2020, 2023]","creux bleuté fixe, eau ou neige",objet,B_b1,moyenne,"[2020, 2023]",petit objet bleu et blanc brillant dans éboulis,pas_animal,pas_animal,ia_arbitrage
+2017_2624-1093_c4738x5860,personne,A_a4,haute,[2017],"deux silhouettes à ombres longues sur chemin, 2017",personne,B_b4,haute,[2017],deux silhouettes avec ombres longues sur un chemin,,personne,ia_consensus
+2017_2626-1094_c2054x4079,pas_animal,A_a4,haute,[],blocs et ombres,pas_animal,B_b1,haute,[],rochers à l'ombre,,pas_animal,ia_consensus
+2017_2624-1094_b6734x4117,pas_animal,A_a4,haute,"[2017, 2020, 2023]",cailloux pâles identiques,pas_animal,B_b4,haute,"[2017, 2020, 2023]",rocher pâle identique les 3 années,,pas_animal,ia_consensus
+2017_2625-1093_c2922x7604,incertain,A_a4,basse,[2017],"ovale blanc isolé 2017, sans ombre visible",animal,B_b3,moyenne,[2017],"tache blanche ovale ~1 m, seulement 2017, mouton probable",incertain,incertain,ia_arbitrage
+2020_2626-1092_o7917x5191,personne,A_a4,haute,[2020],"personne en rouge sur sentier du sommet, autres autour",personne,B_b3,moyenne,[2020],"point rouge et blanc avec ombres fines, 2020 seul",,personne,ia_consensus
+2017_2624-1093_c7121x3692,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2020_2623-1091_c0498x1005,pas_animal,A_a4,moyenne,[],ombre de paroi,incertain,B_b1,basse,[2020],"tache claire floue dans ombre de falaise, 2020 seule",pas_animal,pas_animal,ia_arbitrage
+2020_2624-1093_o4994x4797,objet,A_a4,moyenne,[2020],"carré rouge, parasol ou bâche, au milieu d'une foule",personne,B_b1,basse,[2020],"foule 2020, silhouette rouge de taille humaine",objet,objet,ia_arbitrage
+2017_2627-1094_c6786x0003,pas_animal,A_a4,haute,[],"rochers et arbres, bord du levé",pas_animal,B_b4,haute,[],"bord du levé, zone grise",,pas_animal,ia_consensus
+2017_2627-1091_c9987x9167,pas_animal,A_a4,haute,[],"glacier, bord du levé",pas_animal,B_b4,haute,[],glacier en bord de levé,,pas_animal,ia_consensus
+2023_2627-1092_o9997x5548,pas_animal,A_a4,haute,[],"éboulis, bord du levé",pas_animal,B_b3,haute,"[2017, 2020, 2023]",éboulis au bord du levé,,pas_animal,ia_consensus
+2023_2623-1091_o6751x3753,pas_animal,A_a4,moyenne,[],moraine graveleuse,pas_animal,B_b4,haute,[],"éboulis, rien de net",,pas_animal,ia_consensus
+2017_2624-1092_c7738x3653,pas_animal,A_a4,haute,[],pâturage caillouteux,pas_animal,B_b1,haute,[],"pâturage, rien de net",,pas_animal,ia_consensus
+2023_2625-1092_o2521x3851,personne,A_a4,moyenne,[2023],"rouge et ombres autour d'un poteau fixe, 2023",personne,B_b4,moyenne,[2023],personnes colorées au pied d'un repère fixe,,personne,ia_consensus
+2020_2627-1091_b6112x1681,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou pâle identique,pas_animal,B_b2,haute,"[2017, 2020, 2023]",pierre blanche fixe,,pas_animal,ia_consensus
+2017_2627-1093_b9997x9067,pas_animal,A_a4,haute,[],"éboulis, bord du levé",pas_animal,B_b4,haute,[],"bord du levé, blocs",,pas_animal,ia_consensus
+2023_2625-1094_o8735x4390,objet,A_a4,haute,[2023],véhicule rouge près d'un pylône,objet,B_b2,haute,[2023],engin rouge près pylône,,objet,ia_consensus
+2017_2625-1094_o9380x0727,pas_animal,A_a4,haute,[2017],"mélèze jauni 2017, vert ensuite",pas_animal,B_b3,haute,"[2017, 2020, 2023]",mélèze jauni 2017,,pas_animal,ia_consensus
+2017_2624-1093_c2901x9096,personne,A_a4,moyenne,[2017],"petite tache claire à ombre longue fine, 2017 seule",personne,B_b4,haute,[2017],silhouette claire avec ombre longue et fine,,personne,ia_consensus
+2017_2625-1093_o1168x6593,objet,A_a4,moyenne,"[2017, 2020, 2023]","balise blanc-rouge à ombre longue, fixe",personne,B_b2,moyenne,[2017],"silhouette rouge-blanc à ombre longue, 2017",personne,personne,ia_arbitrage
+2023_2624-1094_c7297x6414,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b4,moyenne,[],herbe avec petites taches pâles,,pas_animal,ia_consensus
+2017_2624-1094_c2585x0006,pas_animal,A_a4,haute,[],"forêt, bord du levé",pas_animal,B_b3,haute,[],forêt au bord du levé,,pas_animal,ia_consensus
+2023_2624-1093_c7482x1630,incertain,A_a4,basse,[2023],"petites taches gris-brun sur route, 2023, forme floue",incertain,B_b1,basse,[2023],petites taches grises floues sur bord de route,,incertain,ia_consensus
+2023_2627-1091_c9989x9310,pas_animal,A_a4,haute,[],"glacier, bord du levé",pas_animal,B_b2,haute,[],"glacier, bord du levé",,pas_animal,ia_consensus
+2017_2626-1092_o5337x5336,objet,A_a4,moyenne,[2017],"balise blanc-rouge à ombre de poteau, 2017",objet,B_b1,moyenne,[2017],"borne rouge et blanche avec ombre, 2017 seule",,objet,ia_consensus
+2023_2627-1091_c2362x9991,pas_animal,A_a4,haute,[],"glacier, bord du levé",pas_animal,B_b2,haute,[],"glacier, bord du levé",,pas_animal,ia_consensus
+2023_2624-1094_c3999x5906,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b1,haute,[],"pâturage, rien au centre",,pas_animal,ia_consensus
+2020_2624-1093_o5088x4882,personne,A_a4,moyenne,[2020],"personne habit orange dans une foule, 2020",personne,B_b2,moyenne,[2020],"foule près gare, silhouettes orange au centre",,personne,ia_consensus
+2017_2625-1092_c2254x5833,pas_animal,A_a4,haute,[],pâturage caillouteux,pas_animal,B_b3,moyenne,[],herbe et petits cailloux,,pas_animal,ia_consensus
+2017_2624-1093_c6264x6286,pas_animal,A_a4,haute,[],pâturage,pas_animal,B_b1,haute,[],"pâturage, petits points clairs sans forme",,pas_animal,ia_consensus
+2017_2623-1091_c3417x5691,pas_animal,A_a4,haute,[],ombre et rochers,pas_animal,B_b3,haute,[],"ombre et rocher éclairé, rien au centre",,pas_animal,ia_consensus
+2017_2627-1092_o5591x2212,objet,A_a4,haute,[2017],"camion blanc-rouge chargé sur route, 2017",objet,B_b1,haute,[2017],"camion sur piste, 2017 seule",,objet,ia_consensus
+2020_2624-1091_c4738x9463,pas_animal,A_a4,haute,[],éboulis,pas_animal,B_b2,haute,[],éboulis,,pas_animal,ia_consensus
+2020_2625-1093_c0891x2930,pas_animal,A_a4,haute,"[2017, 2020, 2023]",ligne de pierres fixe,pas_animal,B_b4,moyenne,[],traînée de cailloux dans l'herbe,,pas_animal,ia_consensus
+2023_2624-1094_c2626x6292,pas_animal,A_a4,moyenne,[],"pâturage, point pâle diffus",pas_animal,B_b2,moyenne,[2023],"minuscules points clairs, trop petits",,pas_animal,ia_consensus
+2023_2623-1092_c1973x8705,pas_animal,A_a4,haute,[],rochers et ombres,pas_animal,B_b2,haute,"[2017, 2020, 2023]",rochers et ombres,,pas_animal,ia_consensus
+2017_2627-1094_b9995x3687,pas_animal,A_a4,haute,[],"éboulis, bord du levé",pas_animal,B_b1,haute,[],éboulis au bord du levé,,pas_animal,ia_consensus
+2017_2625-1093_b6915x0715,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou rond identique 3 années,pas_animal,B_b4,haute,"[2017, 2020, 2023]",petit caillou rond identique les 3 années,,pas_animal,ia_consensus
+2017_2626-1094_c1931x3994,pas_animal,A_a4,haute,[],blocs et végétation à l'ombre,pas_animal,B_b4,haute,[2017],blocs éclairés dans l'ombre de forêt,,pas_animal,ia_consensus
+2020_2623-1092_c2854x4850,pas_animal,A_a4,haute,[],rocher et ombre,pas_animal,B_b3,haute,[],"bord d'ombre de rocher, rien au centre",,pas_animal,ia_consensus
+2023_2624-1094_c9004x0006,pas_animal,A_a4,haute,[],"forêt, bord du levé",pas_animal,B_b3,haute,[],ombre de forêt au bord du levé,,pas_animal,ia_consensus
+2017_2623-1092_c5032x1996,pas_animal,A_a4,moyenne,[],rochers et ombres,pas_animal,B_b1,moyenne,[],vires herbeuses et rochers à l'ombre,,pas_animal,ia_consensus
+2023_2625-1094_c5018x1975,pas_animal,A_a4,haute,[],forêt,pas_animal,B_b3,haute,[],"ombre de forêt, rien au centre",,pas_animal,ia_consensus
+2023_2626-1092_o6914x5237,personne,A_a4,haute,[2023],"silhouette sombre et rouge avec ombre, foule au sommet",personne,B_b2,haute,[2023],personnes à ombres longues sur esplanade,,personne,ia_consensus
+2023_2627-1091_b3159x0823,pas_animal,A_a4,haute,"[2017, 2020, 2023]",cailloux identiques,pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",cailloux blancs présents chaque année,,pas_animal,ia_consensus
+2017_2626-1092_b2707x2430,pas_animal,A_a4,haute,"[2017, 2020, 2023]",bloc blanc avec ombre identique,pas_animal,B_b4,haute,"[2017, 2020, 2023]",bloc blanc identique les 3 années,,pas_animal,ia_consensus
+2017_2626-1094_c3505x3529,pas_animal,A_a4,haute,[],"ombre, mélèzes jaunis 2017",pas_animal,B_b4,moyenne,[],"forêt dans l'ombre, rien de net",,pas_animal,ia_consensus
+2023_2625-1094_c6246x8105,pas_animal,A_a4,basse,[2023],petit point blanc 2023 sans forme ni ombre,pas_animal,B_b4,moyenne,[2023],"petit point blanc sans ombre, caillou ou neige",,pas_animal,ia_consensus
+2023_2623-1091_o7905x1577,pas_animal,A_a4,haute,[],éboulis et ombres,pas_animal,B_b4,haute,[],éboulis avec ombres,,pas_animal,ia_consensus
+2017_2626-1092_b4694x5737,personne,A_a4,moyenne,[2017],"point clair à ombre longue, second promeneur bleu, 2017",personne,B_b2,haute,[2017],"deux personnes à ombres longues, 2017",,personne,ia_consensus
+2017_2623-1092_c0668x9258,pas_animal,A_a4,haute,[],rochers et ombres,pas_animal,B_b3,haute,[],ombres de rochers,,pas_animal,ia_consensus
+2023_2624-1094_b6647x7778,pas_animal,A_a4,haute,"[2017, 2020, 2023]",caillou pâle avec ombre identique,pas_animal,B_b4,haute,"[2017, 2020, 2023]",caillou avec ombre identique les 3 années,,pas_animal,ia_consensus
+2023_2624-1092_b4770x5198,pas_animal,A_a4,moyenne,"[2017, 2023]",petit caillou pâle dans gravier,pas_animal,B_b2,moyenne,"[2017, 2023]",petite pierre avec ombre,,pas_animal,ia_consensus
+2023_2623-1091_o6872x3716,pas_animal,A_a4,haute,[],éboulis,pas_animal,B_b3,moyenne,[],"éboulis, rien de distinct",,pas_animal,ia_consensus
+2023_2626-1091_o2636x9992,pas_animal,A_a4,haute,[],"gravier, bord du levé",pas_animal,B_b4,haute,[],gravier en bord de levé,,pas_animal,ia_consensus
+2023_2624-1094_c3136x5528,pas_animal,A_a4,basse,[2023],petit point pâle 2023 sans forme ni ombre,animal,B_b3,moyenne,[2023],"ovale crème ~1,2 m bords doux, 2023 seul, mouton probable",incertain,incertain,ia_desaccord

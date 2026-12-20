@@ -1,0 +1,44 @@
+{
+ "n_A": 1004,
+ "n_B": 1004,
+ "n_both": 1004,
+ "agreement": 0.923,
+ "kappa": 0.826,
+ "confusion": {
+  "animal": {
+   "animal": 5,
+   "incertain": 3,
+   "objet": 0,
+   "pas_animal": 1,
+   "personne": 0
+  },
+  "incertain": {
+   "animal": 1,
+   "incertain": 34,
+   "objet": 8,
+   "pas_animal": 10,
+   "personne": 2
+  },
+  "objet": {
+   "animal": 0,
+   "incertain": 4,
+   "objet": 107,
+   "pas_animal": 3,
+   "personne": 5
+  },
+  "pas_animal": {
+   "animal": 0,
+   "incertain": 24,
+   "objet": 5,
+   "pas_animal": 712,
+   "personne": 0
+  },
+  "personne": {
+   "animal": 0,
+   "incertain": 4,
+   "objet": 7,
+   "pas_animal": 0,
+   "personne": 69
+  }
+ }
+}

@@ -1,0 +1,78 @@
+id,label_a,agent_a,confidence_a,years_visible_a,note_a,label_b,agent_b,confidence_b,years_visible_b,note_b
+2020_2624-1094_c7542x0015,incertain,A_a1,basse,[2020],"deux points verdâtres sur eau sombre, 2020 seule",pas_animal,B_b3,haute,[],ombre au bord du levé
+2020_2625-1092_c2379x5694,incertain,A_a1,basse,[2020],"tache bleutée ~0,5 m, 2020 seule, sans ombre",pas_animal,B_b2,basse,[2020],tache pâle floue sans ombre
+2020_2623-1093_o4811x9364,objet,A_a1,moyenne,[2020],"point orange vif 2020 seule, couleur artificielle",incertain,B_b1,basse,[2020],"point orange vif 0,4 m sur pente, 2020 seule"
+2020_2625-1092_o9086x3217,objet,A_a1,moyenne,"[2017, 2020, 2023]","bord de voie ferrée, identique 3 années",pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",bord de voie ferrée et ombre
+2023_2626-1093_o1195x9638,personne,A_a1,basse,[2023],"silhouette blanche et rouge sur éboulis, 2023 seule",incertain,B_b1,basse,[2023],"forme blanche et rose 2023 : personne, mouton marqué ou sac"
+2023_2626-1092_o6901x4804,pas_animal,A_a1,moyenne,[],neige dans l'ombre au bord d'un toit,objet,B_b3,moyenne,"[2017, 2020, 2023]",bord de toit de bâtiment
+2023_2624-1094_c1718x5818,incertain,A_a1,basse,[2023],"tache blanche carrée ~0,8 m, position change chaque année",objet,B_b1,moyenne,"[2017, 2020, 2023]","objet blanc carré fixe en lisière, les 3 années"
+2020_2626-1094_o4176x0292,objet,A_a1,moyenne,[2020],"objets rouges et blancs près d'une terrasse, 2020",incertain,B_b1,basse,[2020],"formes rondes rouges par paires 2020, personnes ou objets"
+2020_2626-1092_o6680x5546,personne,A_a1,basse,[2020],tache rouge et sombre sur terrasse fréquentée,objet,B_b2,basse,[2020],"objets rouge, noir, blanc sur terrasse"
+2023_2627-1093_c3218x4798,incertain,A_a1,basse,[2023],"petite tache sombre et blanche, 2023 seule",animal,B_b1,moyenne,[2023],"corps blanc allongé 1,2 m, tête ou ombre noire, 2023 seule"
+2023_2627-1092_c2406x8158,incertain,A_a1,basse,[2023],"petit point brun-rouge ~0,4 m sans ombre nette, 2023",personne,B_b3,moyenne,[2023],"petite silhouette sombre-violette, autre personne sur sentier"
+2023_2626-1092_o6454x5052,incertain,A_a1,basse,[2023],taches rougeâtres au bord d'une terrasse,personne,B_b3,basse,[2023],"taches roses près d'un bâtiment, personnes probables"
+2023_2623-1094_b8813x7721,pas_animal,A_a1,basse,[2023],"petites taches claires, cailloux probables",incertain,B_b2,basse,[2023],"petites taches blanches, 2023 seule"
+2023_2623-1092_c0153x0729,incertain,A_a1,basse,[2023],"bloc blanc anguleux ~1,5 m avec ombre, 2023 seule",pas_animal,B_b4,basse,[2023],"bloc blanc anguleux ~2 m, trop large pour un mouton"
+2023_2624-1093_c7646x1546,objet,A_a1,moyenne,"[2017, 2020, 2023]","ouvrage en béton, petite tache en 2023",incertain,B_b3,basse,[2023],"tache grise floue ~1 m sur ouvrage clair, 2023 seul"
+2017_2625-1093_o5908x9487,objet,A_a1,basse,"[2017, 2020, 2023]","point blanc fixe 3 années, rouge et ombre 2017",personne,B_b4,haute,[2017],"silhouette rouge et blanche, ombre longue et fine"
+2023_2625-1091_c2019x0411,incertain,A_a1,basse,[2023],"petite tache sombre allongée, 2023 seule",pas_animal,B_b4,moyenne,[2023],petit point sombre dans éboulis
+2023_2626-1094_b0388x2860,objet,A_a1,basse,"[2017, 2020, 2023]","disque blanc vif fixe 3 années, ombre fine",pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",tache blanche ronde fixe les 3 années
+2020_2626-1091_o0036x3107,incertain,A_a1,basse,[2020],"tache brune ~1 m sans ombre, moraine remaniée",pas_animal,B_b2,moyenne,[2020],pierre brune plate dans éboulis
+2023_2626-1091_o0557x3397,incertain,A_a1,basse,[2023],"tache brune ~1,5 m avec ombre, 2023 seule",pas_animal,B_b4,basse,[2023],"bloc brun ~2,5 m sur moraine, trop gros pour un ongulé"
+2023_2625-1091_o2470x9649,incertain,A_a1,basse,[2023],"tache brune sur éboulis, 2023 seule",pas_animal,B_b2,basse,[2023],tache brune irrégulière sur gravier
+2020_2626-1094_b0389x2858,objet,A_a2,basse,"[2017, 2020, 2023]",disque blanc très brillant fixe 3 années,pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",tache blanche ronde fixe les 3 années
+2023_2627-1091_o1795x5519,incertain,A_a2,basse,[2023],"petite tache brune sur gravier, 2023, sans forme",pas_animal,B_b2,basse,[2023],petite pierre brune avec ombre
+2017_2625-1093_c1688x8786,objet,A_a2,basse,[2017],"ovale blanc net 2017 près d'un engin, sac probable",incertain,B_b1,basse,[2017],"tache blanche ovale 1 m, 2017 seule, sans ombre"
+2017_2624-1094_c7314x8883,incertain,A_a2,basse,[2017],petite tache claire floue 2017,pas_animal,B_b4,moyenne,"[2017, 2020, 2023]",petits cailloux pâles dans l'herbe
+2023_2623-1091_o9706x4409,pas_animal,A_a2,moyenne,[2023],ombres de pierres sur moraine,incertain,B_b2,basse,[2023],"deux taches sombres compactes, 2023 seule"
+2023_2623-1094_b8330x6611,objet,A_a2,basse,[2023],"disque blanc rond près d'une maison, parasol probable",incertain,B_b2,basse,[2023],rond blanc à sommet noir près cabane
+2023_2625-1092_o3236x4380,objet,A_a2,moyenne,"[2017, 2020, 2023]","objet rectangulaire fixe 3 années, orange en 2023",personne,B_b1,moyenne,[2023],"objet fixe, deux ombres fines de personnes en 2023"
+2020_2623-1094_c0593x5208,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",rebord de terrain fixe dans la pelouse,objet,B_b4,moyenne,"[2017, 2020, 2023]","poutre ou barrière avec ombre, fixe"
+2023_2625-1094_c0878x9487,incertain,A_a2,basse,[2023],"petite tache blanche 2023, pierre ou neige",pas_animal,B_b2,moyenne,[2023],"arête rocheuse, neige 2023"
+2020_2626-1091_o3038x3232,incertain,A_a2,basse,[2020],"bloc brun sur glace 2020, rocher mobile ou animal",pas_animal,B_b3,basse,[2020],tache brune lisse sans ombre sur glacier
+2023_2625-1094_o8222x5094,objet,A_a2,moyenne,[2023],"bâche bleue et matériel, personnes autour, 2023",personne,B_b3,moyenne,[2023],"silhouettes bleue et sombres avec ombres, matériel blanc"
+2017_2625-1092_o1812x5597,personne,A_a2,basse,[2017],"point rouge foncé 2017 seul, randonneur ou sac",incertain,B_b1,basse,[2017],"tache rouge sombre 0,5 m 2017 seule, objet ou personne"
+2017_2626-1092_o4013x5481,personne,A_a2,basse,[2017],"silhouette rouge et blanche, ombre longue, près d'un poteau",objet,B_b2,haute,[2017],objet rouge au pied d'un poteau
+2017_2625-1093_c1023x8167,pas_animal,A_a2,basse,[2017],"petit point blanc, trop petit pour un animal",incertain,B_b2,basse,[2017],"tache pâle ronde 0,7 m, 2017 seule"
+2023_2624-1092_c4000x7933,pas_animal,A_a2,moyenne,"[2017, 2020, 2023]",rochers éclairés dans l'ombre,incertain,B_b1,basse,[2023],"tache claire bilobée près de rochers à l'ombre, 2023"
+2017_2624-1093_c4509x3437,incertain,A_a2,basse,[2017],"petite tache crème 2017, zone remaniée par la route",animal,B_b1,moyenne,[2017],"ovale crème 0,9 m avec tête ou ombre sombre, 2017 seule"
+2017_2626-1092_o2338x4152,objet,A_a2,basse,"[2017, 2020, 2023]","balise probable : point blanc fixe, ombre longue 2017",personne,B_b3,haute,[2017],petite silhouette rouge-blanche avec longue ombre fine
+2023_2624-1094_c6179x9237,incertain,A_a2,basse,[2023],petite tache blanc-bleu 2023 seule,pas_animal,B_b4,basse,[2023],"petite pierre gris-blanc ~0,5 m"
+2020_2625-1093_b8484x3910,animal,A_a3,moyenne,[2020],"tache blanche ovale avec ombre nette, seulement en 2020",incertain,B_b2,basse,[2020],"tache blanche allongée 1 m avec ombre, 2020"
+2023_2627-1091_o8991x5305,incertain,A_a3,basse,[2023],"petite tache brune sur éboulis, sans ombre nette",pas_animal,B_b1,haute,[],"gravier clair, rien de net"
+2023_2624-1094_c8388x6728,incertain,A_a3,basse,[2023],"petite tache claire allongée sans ombre, 2023 seulement",pas_animal,B_b3,moyenne,[],"herbe, petite trace pâle"
+2020_2624-1093_c6684x1373,incertain,A_a3,basse,[2020],"tache pâle floue dans l'herbe, 2020 seulement",pas_animal,B_b1,haute,[],"pâturage, rien de net"
+2023_2625-1091_o8401x9938,incertain,A_a3,basse,[2023],"tache brune arrondie sur éboulis, absente 2020",pas_animal,B_b2,moyenne,[2023],pierre brune dans gravier
+2020_2625-1093_c0816x2965,incertain,A_a3,basse,[2020],"tache crème floue sans ombre, 2020 seulement",pas_animal,B_b4,moyenne,[2020],tache pâle floue dans l'herbe
+2020_2625-1093_o1774x9293,objet,A_a3,moyenne,[2020],"objet rouge carré près du chalet, 2020 seulement",incertain,B_b4,basse,[2020],"tache rose à ombre courte près d'une cabane, personne ou objet"
+2023_2624-1094_c6133x9260,incertain,A_a3,basse,[2023],"petite tache crème sans ombre dans l'herbe, 2023 seulement",pas_animal,B_b3,moyenne,[],"herbe, rien de net"
+2023_2624-1094_c6472x5891,incertain,A_a3,basse,[2023],"tache crème ovale sans ombre, 2023 seulement",pas_animal,B_b1,haute,[],"pâturage, rien de net"
+2023_2624-1094_c8589x5630,incertain,A_a3,basse,[2023],petite tache crème sans ombre près de regards fixes,pas_animal,B_b3,basse,[2023],petite tache pâle floue dans l'herbe
+2023_2623-1092_c2606x4712,pas_animal,A_a3,moyenne,"[2017, 2023]","taches claires dans l'ombre, déjà faiblement visibles en 2017",incertain,B_b1,basse,[2023],"formes claires à l'ombre 2023 seule, moutons ou rochers"
+2017_2625-1092_o1574x5080,incertain,A_a3,basse,[2017],"tache rouge avec ombre contre un rocher fixe, 2017 seulement",personne,B_b3,basse,[2017],"tache rouge avec ombre près d'un caillou, personne ou sac"
+2020_2624-1093_c2793x1520,incertain,A_a3,basse,[2020],"petit point blanc vif sans ombre, 2020 seulement",pas_animal,B_b4,moyenne,[2020],"point blanc minuscule, trop petit pour un animal"
+2017_2623-1094_c9083x7272,incertain,A_a3,basse,[2017],"petite tache crème sans ombre nette, 2017 seulement",objet,B_b2,moyenne,"[2017, 2020]","lignes droites sombres, clôture ou barrière"
+2020_2626-1094_o9412x0586,incertain,A_a3,basse,[2020],forme bleu vif et forme sombre sur plage de lac fréquentée,personne,B_b2,moyenne,[2020],"silhouettes bleues sur rive, 2020 seule"
+2020_2625-1091_o1108x9634,pas_animal,A_a3,basse,[2020],"pierre brune comme d'autres autour, recalage douteux",incertain,B_b2,basse,[2020],"tache brun-orange avec ombre dans éboulis, 2020 seule"
+2023_2625-1091_o4304x3816,pas_animal,A_a3,basse,[2023],"ombre sombre de caillou, comme d'autres alentour",incertain,B_b2,basse,[2023],"tache sombre allongée 1,3 m, 2023 seule"
+2017_2624-1094_o8092x5117,objet,A_a3,moyenne,[2017],structure rose avec ombre en crochet près des rails,personne,B_b4,moyenne,[2017],silhouettes à ombres longues et objet rose près de la voie
+2023_2624-1094_b4538x5938,incertain,A_a3,basse,[2023],"tache blanche anguleuse sur un buisson, 2023 seulement",pas_animal,B_b2,basse,[2023],petite tache grise sur herbe
+2023_2626-1092_o7260x4044,incertain,A_a3,basse,[2023],"minuscule point rouge sur éboulis, sans forme nette",objet,B_b3,basse,[2023],"petit point rouge vif 0,3 m dans éboulis"
+2017_2624-1091_o0495x4637,pas_animal,A_a3,basse,[2017],bloc brun avec ombre sur moraine changeante,incertain,B_b1,basse,[2017],"tache ocre 1 m avec ombre, buisson jauni ou chamois"
+2020_2625-1092_o1236x5390,personne,A_a3,basse,[2020],"taches bleue et sombres sur un rocher, randonneurs au repos",objet,B_b2,basse,[2020],"tache bleu vif, sac ou personne assise"
+2020_2624-1093_o8877x4986,personne,A_a3,moyenne,[2020],"silhouette allongée tête sombre, haut rouge, jambes blanches",objet,B_b3,basse,[2020],"forme allongée rouge et blanche ~2 m, objet ou personne allongée"
+2023_2624-1094_c7251x6004,incertain,A_a3,basse,[2023],"tache crème anguleuse sans ombre dans l'herbe, 2023",pas_animal,B_b2,basse,[2023],petite tache pâle sur herbe
+2017_2626-1091_c1629x1386,pas_animal,A_a3,basse,[2017],taches grises diffuses sans forme sur sol clair,incertain,B_b1,basse,[2017],"deux taches sombres sur neige 2017, sans ombre nette"
+2020_2627-1094_o5773x7494,objet,A_a3,basse,[2020],"point orange sur structure métallique en treillis, balise ou ouvrier",incertain,B_b1,basse,[2020],"point orange lumineux sur structure métallique, ouvrier ou reflet"
+2023_2625-1092_c2492x8510,incertain,A_a4,basse,[2023],"tache noire anguleuse 2023 seule, forme indéterminée",pas_animal,B_b3,basse,"[2017, 2020, 2023]","creux sombre anguleux, tache faible aussi 2017 et 2020"
+2023_2624-1093_o7638x1852,objet,A_a4,moyenne,"[2017, 2020, 2023]",bord de toiture et structures de bâtiment,pas_animal,B_b2,moyenne,[2023],"bord de mur, neige 2023"
+2023_2623-1094_c8718x7838,objet,A_a4,moyenne,[2023],"rectangle blanc à bords nets, 2023 seul",incertain,B_b2,basse,[2023],"tache blanche anguleuse ~1 m, 2023 seule"
+2020_2623-1093_o9566x2814,incertain,A_a4,basse,[2020],"point rouge vif contre rocher fixe, 2020; sac ou personne",objet,B_b1,basse,[2020],"rocher fixe avec tache rouge vif 2020, balisage ?"
+2023_2623-1092_o5577x7642,personne,A_a4,basse,[2023],"tête sombre, haut rouge, blanc, entre blocs, matériel bleu",objet,B_b2,basse,[2023],"petits objets rouge, blanc, bleu épars"
+2020_2623-1092_o7672x9661,objet,A_a4,basse,"[2017, 2020, 2023]","objet brun-orangé fixe 3 années, borne ou bidon",pas_animal,B_b2,moyenne,"[2017, 2020, 2023]",petite tache brune fixe les 3 années
+2023_2627-1093_o8467x2804,pas_animal,A_a4,basse,"[2020, 2023]","creux bleuté fixe, eau ou neige",objet,B_b1,moyenne,"[2020, 2023]",petit objet bleu et blanc brillant dans éboulis
+2017_2625-1093_c2922x7604,incertain,A_a4,basse,[2017],"ovale blanc isolé 2017, sans ombre visible",animal,B_b3,moyenne,[2017],"tache blanche ovale ~1 m, seulement 2017, mouton probable"
+2020_2623-1091_c0498x1005,pas_animal,A_a4,moyenne,[],ombre de paroi,incertain,B_b1,basse,[2020],"tache claire floue dans ombre de falaise, 2020 seule"
+2020_2624-1093_o4994x4797,objet,A_a4,moyenne,[2020],"carré rouge, parasol ou bâche, au milieu d'une foule",personne,B_b1,basse,[2020],"foule 2020, silhouette rouge de taille humaine"
+2017_2625-1093_o1168x6593,objet,A_a4,moyenne,"[2017, 2020, 2023]","balise blanc-rouge à ombre longue, fixe",personne,B_b2,moyenne,[2017],"silhouette rouge-blanc à ombre longue, 2017"
+2023_2624-1094_c3136x5528,pas_animal,A_a4,basse,[2023],petit point pâle 2023 sans forme ni ombre,animal,B_b3,moyenne,[2023],"ovale crème ~1,2 m bords doux, 2023 seul, mouton probable"
