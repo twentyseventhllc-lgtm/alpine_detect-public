@@ -1,0 +1,40 @@
+[
+ {
+  "paire": "2017-2020",
+  "intervalle_ans": 2.943,
+  "rocher": {
+   "n_rocher": 22198,
+   "corrige": true,
+   "decalage_E_m": -0.172,
+   "decalage_N_m": -0.024,
+   "residu_median_m": 0.106,
+   "residu_p90_m": 0.446
+  },
+  "n_glace": 15586,
+  "n_glace_ok": 2579,
+  "n_passe2": 268,
+  "part_ok": 0.165,
+  "v_mediane": 12.98,
+  "v_p10": 2.03,
+  "v_p90": 20.64
+ },
+ {
+  "paire": "2020-2023",
+  "intervalle_ans": 3.061,
+  "rocher": {
+   "n_rocher": 22507,
+   "corrige": true,
+   "decalage_E_m": 0.014,
+   "decalage_N_m": 0.048,
+   "residu_median_m": 0.095,
+   "residu_p90_m": 0.476
+  },
+  "n_glace": 15734,
+  "n_glace_ok": 2984,
+  "n_passe2": 321,
+  "part_ok": 0.19,
+  "v_mediane": 10.77,
+  "v_p10": 0.16,
+  "v_p90": 19.23
+ }
+]

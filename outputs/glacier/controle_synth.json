@@ -1,0 +1,11 @@
+{
+ "impose_m": [
+  -41.3,
+  12.7
+ ],
+ "n": 2024,
+ "gardes": 2024,
+ "erreur_mediane_m": 0.066,
+ "erreur_p95_m": 0.173,
+ "part_fausse_sup_2m": 0.0
+}

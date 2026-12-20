@@ -1,0 +1,59 @@
+[
+ {
+  "paire": "2017-2020",
+  "intervalle_ans": 2.943,
+  "rocher": {
+   "n_rocher": 4476,
+   "corrige": true,
+   "decalage_E_m": -0.138,
+   "decalage_N_m": 0.004,
+   "residu_median_m": 0.125,
+   "residu_p90_m": 0.72
+  },
+  "n_glace": 2629,
+  "n_glace_ok": 1585,
+  "n_passe2": 65,
+  "part_ok": 0.603,
+  "v_mediane": 12.97,
+  "v_p10": 6.37,
+  "v_p90": 17.11
+ },
+ {
+  "paire": "2020-2023",
+  "intervalle_ans": 3.061,
+  "rocher": {
+   "n_rocher": 4713,
+   "corrige": true,
+   "decalage_E_m": 0.024,
+   "decalage_N_m": 0.023,
+   "residu_median_m": 0.132,
+   "residu_p90_m": 0.935
+  },
+  "n_glace": 2785,
+  "n_glace_ok": 1482,
+  "n_passe2": 73,
+  "part_ok": 0.532,
+  "v_mediane": 12.4,
+  "v_p10": 6.56,
+  "v_p90": 15.84
+ },
+ {
+  "paire": "2017-2023",
+  "intervalle_ans": 6.004,
+  "rocher": {
+   "n_rocher": 4090,
+   "corrige": true,
+   "decalage_E_m": -0.104,
+   "decalage_N_m": 0.071,
+   "residu_median_m": 0.146,
+   "residu_p90_m": 0.46
+  },
+  "n_glace": 2629,
+  "n_glace_ok": 577,
+  "n_passe2": 84,
+  "part_ok": 0.219,
+  "v_mediane": 11.5,
+  "v_p10": 5.28,
+  "v_p90": 15.15
+ }
+]
