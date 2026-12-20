@@ -1,0 +1,32 @@
+{
+ "2017": {
+  "ok": true,
+  "dx": -0.5351649945667628,
+  "dy": -0.8447475531721632,
+  "shadow_azimuth_deg": 330.7,
+  "sun_azimuth_deg": 150.7,
+  "n_tiles": 7,
+  "n_pairs": 0,
+  "frac_within_30deg": 1
+ },
+ "2020": {
+  "ok": true,
+  "dx": -0.5721650785818132,
+  "dy": -0.8201384778508246,
+  "shadow_azimuth_deg": 326.0,
+  "sun_azimuth_deg": 146.0,
+  "n_tiles": 17,
+  "n_pairs": 0,
+  "frac_within_30deg": 1
+ },
+ "2023": {
+  "ok": true,
+  "dx": -0.26277451130192436,
+  "dy": -0.9648572724553797,
+  "shadow_azimuth_deg": 343.8,
+  "sun_azimuth_deg": 163.8,
+  "n_tiles": 17,
+  "n_pairs": 0,
+  "frac_within_30deg": 1
+ }
+}
