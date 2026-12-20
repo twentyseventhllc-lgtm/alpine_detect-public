@@ -1,0 +1,6 @@
+ncols         15401
+nrows         9121
+xllcorner     479987.5
+yllcorner     73987.5
+cellsize      25
+NODATA_value  -9999
