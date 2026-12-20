@@ -1,0 +1,18 @@
+The dataset is described in the publication 
+Leinss, S. and Bernhard, P., "TanDEM-X: Deriving InSAR Height Changes and Velocity Dynamics of Great Aletsch Glacier", IEEE JSTARS (2021)
+
+There are two folders with velocity maps: 
+
+1) InSAR-based-orthorectification - Here, the backscatter data is orthorectified using the Interferometric TanDEM-X elevation models acquired together with the backscatter data. Therefore, no velocity bias should be present due to height changes originating from ice melt or changes in penetration depth. Velocity maps, where the InSAR DEM is very noisy, are not very good. 
+1) swissALTI3D-orthorectification - Here, a constant DEM (the swissALTI3D) was used for orthorectification. The backscatter data might show horizontal shifts due to changing surface topography and penetration. These shifts result in seasonal biases in the velocity data. 
+
+Velocity is calculated using incoherent intensity correlation of orthorectified TanDEM-X backscatter images. A patch size of 96 pixel, with a spacing of 32 pixel was used (overlap of 75%). Temporal baselines are 11, 22, 33 and 44 days.
+
+Folders contain 
+ - a *.pro file describing processing parameters,
+ - jpeg preview files of the velocity maps
+ - velocity_grid_abs_m-day*.tif: Magnitude of velocity
+ - velocity_grid_dir_radian*.tif: direction of velocity vector
+ - velocity_grid_quality*.tif: Quality value of velocity (byte: 0...255) corresponding to a quality indicator between 0 (low correlation) and 1 (high correlation)
+ - velocity_grid_x_m-day*.tif: Velocity in meter/day to the east
+ - velocity_grid_y_m-day*.tif: Velocity in meter/day to the north
