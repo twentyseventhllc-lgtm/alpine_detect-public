@@ -1,0 +1,14 @@
+{
+ "status": "non mesuré",
+ "reason": "Pas assez d'étiquettes pour entraîner et évaluer honnêtement : il faut au moins 15 positifs et 15 négatifs dans l'entraînement et 3 positifs dans le test. Actuel : {'target': 'animal', 'positifs': ['animal'], 'n_labels': 589, 'n_pos': 7, 'n_train': 442, 'n_test': 147, 'n_pos_train': 3, 'n_pos_test': 4}.",
+ "target": "animal",
+ "positifs": [
+  "animal"
+ ],
+ "n_labels": 589,
+ "n_pos": 7,
+ "n_train": 442,
+ "n_test": 147,
+ "n_pos_train": 3,
+ "n_pos_test": 4
+}
