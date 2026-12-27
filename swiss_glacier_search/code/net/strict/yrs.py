@@ -1,0 +1,5 @@
+"""yrs.py K OUT.jpg [SIZE=6] [COLS=6]: one thing on every photo there is (glacier flights 2009-2026, countrywide photos), ground matched, in order of time: strong colours; below each the natural picture. Infrared flights: a third row with infrared/red+green (cloth and plants bright)"""
+import sys; from lib import *; k=int(sys.argv[1]); o=sys.argv[2]; z=float(sys.argv[3]) if len(sys.argv)>3 else 6.; n=int(sys.argv[4]) if len(sys.argv)>4 else 6; Z=250; q=real().set_index("k").loc[k]; h=max(10.,z/2+4); O=photos(q.E,q.N,h if h>10 else 10.); own=next(d for _,s,d in O if s==q.flight); T=[]
+for t,s,d in O:
+    dE,dN,v=match(own,d,q.E,q.N); e,m=(q.E+dE,q.N+dN) if v>=.3 else (q.E,q.N); I=infra(d,e,m,z,Z); T.append(np.vstack([frame(ticks(bar(label(strong(d,e,m,z,Z),("> " if s==q.flight else "")+f"{t}  {v:.2f}"),z))),frame(label(natural(d,e,m,z,Z),"natural"))]+([frame(label(I,"infrared/red"))] if I is not None else [np.full((Z+2,Z+2,3),255,np.uint8)] if any(x[2]["img"].shape[2]==4 for x in O) else []))); print(t,s,"pixel",round(d["res"],2),"ground fit",round(v,2),"shift",round(dE,1),round(dN,1))
+save(o,grid(T,n)); print(o)

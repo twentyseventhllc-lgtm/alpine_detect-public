@@ -1,0 +1,3593 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.992965,
+     46.135496
+    ]
+   },
+   "properties": {
+    "nr": 1,
+    "place": "Triftgletscher above Saas-Grund",
+    "canton": "VS",
+    "E": 2642838.7,
+    "N": 1109485.0,
+    "height_m": 3041,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.3,
+    "chance_belongings_or_gear": 0.6,
+    "status": "very likely a known find",
+    "description": "Four to seven small pieces of different colours (sky blue, turquoise-white, orange, pink), 0.3-0.9 m, within 3 x 3 m on debris-covered ice, bright in infrared. Very likely the place where two climbers missing since 1992 were found in July 2026: it matches the camera position of the photo the police released. Not proven, and the probabilities were never checked independently."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.672736,
+     45.976921
+    ]
+   },
+   "properties": {
+    "nr": 2,
+    "place": "Matterhorn, below the east face (M1)",
+    "canton": "VS",
+    "E": 2618143.4,
+    "N": 1091732.6,
+    "height_m": 3174,
+    "photo_date": "2023",
+    "chance_human_remains": 0.12,
+    "chance_belongings_or_gear": 0.61,
+    "status": "open",
+    "description": "Red thing 0.85 x 0.8 m with a light-blue patch and dark ends, at most 0.3 m high. Certainly man-made. Came between the photos of 2020 and 2023."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.072308,
+     45.982845
+    ]
+   },
+   "properties": {
+    "nr": 3,
+    "place": "Glacier de Saleinaz",
+    "canton": "VS",
+    "E": 2571609.1,
+    "N": 1092431.0,
+    "height_m": 2054,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.1,
+    "chance_belongings_or_gear": 0.75,
+    "status": "open",
+    "description": "Vivid blue thing 0.9 x 0.6 m that came out of the glacier tongue in 2020-21. On the 2023 photo at 2571622.5/1092435.6 beside the same stones. Certainly man-made. Moves about 7 m a year to the east-north-east, so about 2571649/1092445 in summer 2027."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.76149,
+     45.960148
+    ]
+   },
+   "properties": {
+    "nr": 4,
+    "place": "Breithorngletscher (red pieces)",
+    "canton": "VS",
+    "E": 2625030.1,
+    "N": 1089892.4,
+    "height_m": 2631,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.1,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Red-orange bit of 0.25 m in a groove of the ice, on the same band of ice as the other red Breithorn pieces."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.760802,
+     45.959547
+    ]
+   },
+   "properties": {
+    "nr": 5,
+    "place": "Breithorngletscher (red pieces)",
+    "canton": "VS",
+    "E": 2624977.0,
+    "N": 1089825.3,
+    "height_m": 2667,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.1,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Largest of at least eight red man-made pieces on one band of ice: 1.2 x 0.7 m, crimson with a dark part, flat. Red pieces are on the photos of 2023, 2024 and 2025, none on the photo of August 2021. Two independent checks gave 10 % and 13 % for remains among or under the pieces (range 5-25 %)."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.914443,
+     46.062223
+    ]
+   },
+   "properties": {
+    "nr": 6,
+    "place": "Hohlaubgletscher, Saas-Fee ski area",
+    "canton": "VS",
+    "E": 2636819.8,
+    "N": 1101299.8,
+    "height_m": 3144,
+    "photo_date": "2018-09-11",
+    "chance_human_remains": 0.1,
+    "chance_belongings_or_gear": 0.35,
+    "status": "open",
+    "description": "Two vivid red pieces, 0.5 x 0.6 m and 0.7 x 0.3 m, 1.6 m apart in crevasses beside the Saas-Fee ski run. A red piece lay there in October 2017 too. Ski-area material or clothing."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.761883,
+     45.960253
+    ]
+   },
+   "properties": {
+    "nr": 7,
+    "place": "Breithorngletscher (red pieces)",
+    "canton": "VS",
+    "E": 2625060.5,
+    "N": 1089904.2,
+    "height_m": 2623,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.1,
+    "chance_belongings_or_gear": 0.32,
+    "status": "open",
+    "description": "Infrared-bright thing 0.3 x 0.2 m in a dark hollow, 8 m from a red and white piece of the Breithorn group."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.052138,
+     46.579422
+    ]
+   },
+   "properties": {
+    "nr": 8,
+    "place": "Ischmeer",
+    "canton": "BE",
+    "E": 2647026.0,
+    "N": 1158866.7,
+    "height_m": 2240,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.1,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Soft reddish-brown patch 0.65 x 0.5 m over a step that was bare in 2023 and 2024. Turf, animal or cloth. On one photo strip only."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.31896,
+     46.438844
+    ]
+   },
+   "properties": {
+    "nr": 9,
+    "place": "Griesgletscher",
+    "canton": "VS",
+    "E": 2667653.1,
+    "N": 1143434.9,
+    "height_m": 2971,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.1,
+    "chance_belongings_or_gear": 0.15,
+    "status": "open",
+    "description": "Two flat pieces of cloth or gear, brown-red 0.9 x 0.5 m and dark navy 0.6 x 0.3 m, 1.1 m apart, on ground that was under ice until at least 29 Aug 2024. One photo only. Two independent checks gave 14 % and 7 % for remains, 21 % and 10 % for belongings of a missing person. A camp stood 627 m away in 2024 and 2025, so things left by living people are more likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.089563,
+     46.583452
+    ]
+   },
+   "properties": {
+    "nr": 10,
+    "place": "Obers Ischmeer",
+    "canton": "BE",
+    "E": 2649891.0,
+    "N": 1159337.8,
+    "height_m": 2257,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.08,
+    "chance_belongings_or_gear": 0.68,
+    "status": "open",
+    "description": "Sky-blue bit of 0.22 m on grey debris, infrared 1.8 times the ground, nothing alike within 100 m. One strip only. A weather balloon came down 0.5 km away in 2024."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.668327,
+     45.977261
+    ]
+   },
+   "properties": {
+    "nr": 11,
+    "place": "Matterhorn, lower east face (M4)",
+    "canton": "VS",
+    "E": 2617801.6,
+    "N": 1091769.4,
+    "height_m": 3494,
+    "photo_date": "2023",
+    "chance_human_remains": 0.08,
+    "chance_belongings_or_gear": 0.6,
+    "status": "open",
+    "description": "Dyed red thing 0.7 x 0.35 m in a crack of the rock, not there in 2020. Lies 344 m up the same fall line as the red thing at 2618143.4/1091732.6."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.448458,
+     46.082093
+    ]
+   },
+   "properties": {
+    "nr": 12,
+    "place": "Glacier de la Vouasson",
+    "canton": "VS",
+    "E": 2600758.9,
+    "N": 1103397.5,
+    "height_m": 2725,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.08,
+    "chance_belongings_or_gear": 0.55,
+    "status": "open",
+    "description": "Red pieces of 0.35-0.5 m and a thin line 2.5 m long, at the same place 2017-2023, not in 2013. Rope or cloth that melted out."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.761374,
+     45.95989
+    ]
+   },
+   "properties": {
+    "nr": 13,
+    "place": "Breithorngletscher (red pieces)",
+    "canton": "VS",
+    "E": 2625021.2,
+    "N": 1089863.7,
+    "height_m": 2641,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.08,
+    "chance_belongings_or_gear": 0.38,
+    "status": "open",
+    "description": "Tiny red-orange bit of 0.2-0.3 m on the same band of ice as the red Breithorn pieces. Could be a stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.992959,
+     46.133689
+    ]
+   },
+   "properties": {
+    "nr": 14,
+    "place": "Triftgletscher above Saas-Grund",
+    "canton": "VS",
+    "E": 2642839.7,
+    "N": 1109284.1,
+    "height_m": 3065,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.08,
+    "chance_belongings_or_gear": 0.35,
+    "status": "open",
+    "description": "Dark round lump of 0.5 m at the end of a crevasse on clean ice. Twice as bright in infrared as in red on three strips; other dark spots are not."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.19123,
+     46.544554
+    ]
+   },
+   "properties": {
+    "nr": 15,
+    "place": "Oberaargletscher",
+    "canton": "BE",
+    "E": 2657724.6,
+    "N": 1155083.5,
+    "height_m": 3383,
+    "photo_date": "2021-08-26",
+    "chance_human_remains": 0.08,
+    "chance_belongings_or_gear": 0.35,
+    "status": "open",
+    "description": "Orange and blue pieces, 0.7 x 0.35 m and 0.5 m, 1.3 m apart on rock, not there in 2019 and 2020. Climbers or their gear."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.830688,
+     46.399112
+    ]
+   },
+   "properties": {
+    "nr": 16,
+    "place": "Nestgletscher",
+    "canton": "VS",
+    "E": 2630151.6,
+    "N": 1138714.0,
+    "height_m": 2666,
+    "photo_date": "2025-09-19",
+    "chance_human_remains": 0.08,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Red-pink strip 0.2 x 0.45 m under a white stone, not seen in 2022. Red plant, cloth or parachute of a weather balloon."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.891653,
+     46.051691
+    ]
+   },
+   "properties": {
+    "nr": 17,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2635063.0,
+    "N": 1100118.6,
+    "height_m": 3525,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.08,
+    "chance_belongings_or_gear": 0.25,
+    "status": "open",
+    "description": "Soft wine-red thing 1.0 x 0.4 m at the end of a fresh track of a piste machine. Similar red-violet ski-area things near by in 2020 and 2023."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.732461,
+     45.957477
+    ]
+   },
+   "properties": {
+    "nr": 18,
+    "place": "Klein Matterhorngletscher",
+    "canton": "VS",
+    "E": 2622780.6,
+    "N": 1089586.6,
+    "height_m": 2870,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.58,
+    "status": "open",
+    "description": "Vivid red drop 0.5 x 0.25 m at the edge of a crack below the ski lift. A second thing of the same red lies 45 m north."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.865385,
+     46.137628
+    ]
+   },
+   "properties": {
+    "nr": 19,
+    "place": "Riedgletscher",
+    "canton": "VS",
+    "E": 2632977.9,
+    "N": 1109660.4,
+    "height_m": 3249,
+    "photo_date": "2026-08-19",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Slate-blue square of 0.35 m at a rock edge, bright in infrared, with a straight dark stick 0.8 m long 1 m to the north."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.907982,
+     46.070705
+    ]
+   },
+   "properties": {
+    "nr": 20,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2636314.2,
+    "N": 1102239.7,
+    "height_m": 2857,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.48,
+    "status": "open",
+    "description": "Blue thing 0.55 x 0.8 m in glacier debris, on the photos of 2019 to 2022, creeps 2 m a year with the debris. Cloth or plastic."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.795733,
+     45.96567
+    ]
+   },
+   "properties": {
+    "nr": 21,
+    "place": "Gornergletscher",
+    "canton": "VS",
+    "E": 2627682.2,
+    "N": 1090517.7,
+    "height_m": 2471,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.38,
+    "status": "open",
+    "description": "Hook-shaped grey and salmon-coloured thing 0.6 x 0.5 m, bright in infrared on both strips, the only one within 60 m on moving debris-covered ice."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.367924,
+     46.594425
+    ]
+   },
+   "properties": {
+    "nr": 22,
+    "place": "Gärstenhorn, above the Rhonegletscher",
+    "canton": "VS",
+    "E": 2671211.0,
+    "N": 1160772.2,
+    "height_m": 2872,
+    "photo_date": "2020-09-13",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.33,
+    "status": "open",
+    "description": "Red pieces of 0.6 and 0.5 m and a lilac strip 1.4 x 0.35 m between boulders, on one Sunday at noon, gone in 2023. Hikers' or climbers' things."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.260025,
+     45.970373
+    ]
+   },
+   "properties": {
+    "nr": 23,
+    "place": "Glacier de Boveire",
+    "canton": "VS",
+    "E": 2586153.7,
+    "N": 1090993.8,
+    "height_m": 3253,
+    "photo_date": "2024-08-23",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Vivid red on a grey round thing, 0.35 x 0.25 m, at the top edge of the rock. Not there in 2013, 2020 and 2023. Helmet, paint mark, gear or stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.66384,
+     45.99002
+    ]
+   },
+   "properties": {
+    "nr": 24,
+    "place": "Matterhorn, Matterhorngletscher (M2)",
+    "canton": "VS",
+    "E": 2617449.7,
+    "N": 1093186.8,
+    "height_m": 2912,
+    "photo_date": "2023",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.28,
+    "status": "open",
+    "description": "Low red thing 0.5 x 0.45 m in the fall line of the Hoernli ridge and north face. A weaker violet thing (0.7 x 0.3 m) lies 4 m away. Stone 44 %."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.864518,
+     46.409668
+    ]
+   },
+   "properties": {
+    "nr": 25,
+    "place": "Oigstchummungletscher",
+    "canton": "VS",
+    "E": 2632747.0,
+    "N": 1139901.0,
+    "height_m": 3156,
+    "photo_date": "2022-07-16",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.18,
+    "status": "open",
+    "description": "Flat bent ochre-brown strip 1.4 x 0.3 m with dark ends, no shadow, alone on bare ice. A weather balloon was last heard 0.43 km north in April 2022. Dirt or stone possible."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.99357,
+     46.153756
+    ]
+   },
+   "properties": {
+    "nr": 26,
+    "place": "Lagginhorn, above the Lagginhorngletscher",
+    "canton": "VS",
+    "E": 2642871.1,
+    "N": 1111515.2,
+    "height_m": 3375,
+    "photo_date": "2024-08-23",
+    "chance_human_remains": 0.07,
+    "chance_belongings_or_gear": 0.03,
+    "status": "open",
+    "description": "Person lying on the ground, 1.76 x 0.74 m, head uphill, in the same posture on a second picture 3 to 6 minutes later. Resting 88 %, injured or dead 7 %. Not there on any other flight."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.726836,
+     46.102668
+    ]
+   },
+   "properties": {
+    "nr": 27,
+    "place": "Bisgletscher",
+    "canton": "VS",
+    "E": 2622285.3,
+    "N": 1105725.4,
+    "height_m": 3658,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.06,
+    "chance_belongings_or_gear": 0.55,
+    "status": "open",
+    "description": "Orange-red bit 0.4 x 0.35 m in rubble, bright in infrared."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.138941,
+     46.511642
+    ]
+   },
+   "properties": {
+    "nr": 28,
+    "place": "Fieschergletscher",
+    "canton": "VS",
+    "E": 2653746.7,
+    "N": 1151387.8,
+    "height_m": 2734,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.06,
+    "chance_belongings_or_gear": 0.54,
+    "status": "open",
+    "description": "Red-pink round dot of 0.3 m at the end of a curved row of white bits, on both strips, nothing alike within 60 m. Parts of a weather balloon possible."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.813369,
+     45.952275
+    ]
+   },
+   "properties": {
+    "nr": 29,
+    "place": "Grenzgletscher",
+    "canton": "VS",
+    "E": 2629056.5,
+    "N": 1089035.0,
+    "height_m": 2881,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.06,
+    "chance_belongings_or_gear": 0.54,
+    "status": "open",
+    "description": "Vivid pure red thing 0.35 x 0.2 m on dark glacier debris. Nothing like it in the light within 45 m."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.897665,
+     46.07529
+    ]
+   },
+   "properties": {
+    "nr": 30,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2635513.0,
+    "N": 1102744.7,
+    "height_m": 2969,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.06,
+    "chance_belongings_or_gear": 0.22,
+    "status": "open",
+    "description": "Dark red mottled patch 0.9 x 0.4 m on dirty ice with a violet dot 1 m away. Similar red-brown dirt in cracks near by in 2018."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.054156,
+     45.94256
+    ]
+   },
+   "properties": {
+    "nr": 31,
+    "place": "Glacier de l'A Neuve",
+    "canton": "VS",
+    "E": 2570180.3,
+    "N": 1087959.4,
+    "height_m": 2634,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.68,
+    "status": "open",
+    "description": "Vivid blue thing 0.8 x 0.6 m on the photos of 2020 to 2023, travels with the debris-covered ice. Barrel, pack or plastic."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.326423,
+     45.988482
+    ]
+   },
+   "properties": {
+    "nr": 32,
+    "place": "Glacier de Bocheresse",
+    "canton": "VS",
+    "E": 2591303.5,
+    "N": 1092997.3,
+    "height_m": 2684,
+    "photo_date": "2022-07-15",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.6,
+    "status": "open",
+    "description": "Bright red, slightly bent strip 1.75 x 0.2 m alone on grey rubble, gone in 2023. Ski or strap most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.731994,
+     45.956513
+    ]
+   },
+   "properties": {
+    "nr": 33,
+    "place": "Klein Matterhorngletscher",
+    "canton": "VS",
+    "E": 2622744.8,
+    "N": 1089479.3,
+    "height_m": 2887,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.55,
+    "status": "open",
+    "description": "Orange-red threads of 0.5-1 m within 4 m on ice below the ski lift. Rope, net or torn cloth. Lift litter lies near."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.100411,
+     46.580128
+    ]
+   },
+   "properties": {
+    "nr": 34,
+    "place": "Obers Ischmeer",
+    "canton": "BE",
+    "E": 2650725.5,
+    "N": 1158975.2,
+    "height_m": 2450,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Very red dot of 0.3 m beside a white stone, no second one within 60 m, one strip only. Parts of a weather balloon possible."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.831023,
+     46.100904
+    ]
+   },
+   "properties": {
+    "nr": 35,
+    "place": "Festigletscher",
+    "canton": "VS",
+    "E": 2630342.9,
+    "N": 1105564.1,
+    "height_m": 3272,
+    "photo_date": "2025-09-19",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Dark stick or strap 0.55 x 0.15 m with a wider end, the strongest infrared dot within 120 m. One look found it again in August 2026, moved 5.6 m with the ice; a later look did not."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.843933,
+     46.076349
+    ]
+   },
+   "properties": {
+    "nr": 36,
+    "place": "Weingartengletscher",
+    "canton": "VS",
+    "E": 2631355.3,
+    "N": 1102839.5,
+    "height_m": 3323,
+    "photo_date": "2024-08-29",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.48,
+    "status": "open",
+    "description": "Orange-brown strip 0.7 x 0.15 m on debris, bright in infrared. The photo of August 2026 suggests a rust-coloured stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.660406,
+     46.43648
+    ]
+   },
+   "properties": {
+    "nr": 37,
+    "place": "Tatelishorn, Gasteretal",
+    "canton": "BE",
+    "E": 2617043.8,
+    "N": 1142816.9,
+    "height_m": 2630,
+    "photo_date": "2019-09-03",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.45,
+    "status": "open",
+    "description": "Bright lime-yellow low thing 0.5 x 0.3 m, only in 2019, on unchanged ground."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.915583,
+     46.070387
+    ]
+   },
+   "properties": {
+    "nr": 38,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2636902.5,
+    "N": 1102207.9,
+    "height_m": 2827,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.42,
+    "status": "open",
+    "description": "Red sheet or plate 1.2 x 0.9 m in rubble, 2018-2023. Its outline changes, it creeps 3-4 m a year. Probably torn ski-area material."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.634967,
+     46.296599
+    ]
+   },
+   "properties": {
+    "nr": 39,
+    "place": "Vadrecc da l'Albigna",
+    "canton": "GR",
+    "E": 2769213.1,
+    "N": 1129611.4,
+    "height_m": 2512,
+    "photo_date": "2019-09-29",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.4,
+    "status": "open",
+    "description": "The only pure red thing (0.4 x 0.2 m) among pale granite within 150 m, faint on the second photo of 2019. Cloth, gear or paint mark."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.839877,
+     46.085097
+    ]
+   },
+   "properties": {
+    "nr": 40,
+    "place": "Kingletscher",
+    "canton": "VS",
+    "E": 2631036.5,
+    "N": 1103810.4,
+    "height_m": 3435,
+    "photo_date": "2025-09-19",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.4,
+    "status": "open",
+    "description": "Dark thing 0.35 x 0.3 m on ice, twice as bright in infrared as in red, the only such dot within 180 m. One look found it again in August 2026, moved with the ice; a later look did not."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.9156,
+     46.070431
+    ]
+   },
+   "properties": {
+    "nr": 41,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2636903.8,
+    "N": 1102212.8,
+    "height_m": 2824,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.38,
+    "status": "open",
+    "description": "Bright pink-red piece of 0.45 m, one of a group of red pieces that creeps downhill 2021-2023. Ski area."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.990776,
+     46.136551
+    ]
+   },
+   "properties": {
+    "nr": 42,
+    "place": "Triftgletscher above Saas-Grund",
+    "canton": "VS",
+    "E": 2642668.7,
+    "N": 1109601.1,
+    "height_m": 2950,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.35,
+    "status": "open",
+    "description": "Red-dark-red thing 0.5 x 0.25 m, strongly infrared-bright on two strips, on ground that was broken ice in August 2024. 206 m west-north-west of the 1992 climbers' likely place. Man-made textile most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.685241,
+     46.026748
+    ]
+   },
+   "properties": {
+    "nr": 43,
+    "place": "Gabelhorngletscher",
+    "canton": "VS",
+    "E": 2619095.3,
+    "N": 1097274.7,
+    "height_m": 3394,
+    "photo_date": "2022-07-15",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Pink sunlit part and dark-red shaded part, 0.4 m each, on a rock face. The rock was empty in 2017, 2020 and 2023. Climber or gear."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.589416,
+     46.379628
+    ]
+   },
+   "properties": {
+    "nr": 44,
+    "place": "Vadrecc da la Duana",
+    "canton": "GR",
+    "E": 2765451.5,
+    "N": 1138740.6,
+    "height_m": 2790,
+    "photo_date": "2025",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Blue oval, grey-violet patch and orange-red patch in one line 1.9 m long on fresh debris."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.525795,
+     46.01487
+    ]
+   },
+   "properties": {
+    "nr": 45,
+    "place": "Glacier de l'Aiguille",
+    "canton": "VS",
+    "E": 2606749.8,
+    "N": 1095928.1,
+    "height_m": 3366,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.25,
+    "status": "open",
+    "description": "Small very black thing 0.3 x 0.55 m at the edge of a trodden track, too low for a standing person. Lost item or stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.09309,
+     46.581865
+    ]
+   },
+   "properties": {
+    "nr": 46,
+    "place": "Obers Ischmeer",
+    "canton": "BE",
+    "E": 2650162.8,
+    "N": 1159163.6,
+    "height_m": 2287,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.22,
+    "status": "open",
+    "description": "Crimson man-made thing, 0.45-0.9 x 0.3-0.45 m, on four photos from 2022 to 2025 while it travels with the ice (now about 40 m a year). Two independent checks: 4 % and 6 % remains, 16 % and 27 % belongings of a missing person, otherwise a lost pack or jacket. Expected in August 2027 near 2650145/1159220."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.089892,
+     46.577536
+    ]
+   },
+   "properties": {
+    "nr": 47,
+    "place": "Obers Ischmeer",
+    "canton": "BE",
+    "E": 2649921.6,
+    "N": 1158680.3,
+    "height_m": 2450,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.22,
+    "status": "open",
+    "description": "Olive-brown band 0.6 x 0.45 m with straight edges across a pale boulder, not there in 2022 and 2024. Same surface as mossy soil 50 m away."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.716222,
+     46.128753
+    ]
+   },
+   "properties": {
+    "nr": 48,
+    "place": "Brunegggletschär",
+    "canton": "VS",
+    "E": 2621454.3,
+    "N": 1108622.2,
+    "height_m": 3214,
+    "photo_date": "2022-07-15",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Flat red cloth or foil beside a pale stone. Two independent checks: 5 % and 6 % remains, 16 % and 27 % belongings of a missing person. Expected in September 2026 near 2621451/1108652."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.15347,
+     46.546494
+    ]
+   },
+   "properties": {
+    "nr": 49,
+    "place": "Finsteraargletscher",
+    "canton": "BE",
+    "E": 2654826.5,
+    "N": 1155272.1,
+    "height_m": 2526,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.17,
+    "status": "open",
+    "description": "Folded red cloth-like lump of 0.75 m, 0.3-0.4 m high, alone on moving ice."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.037618,
+     45.981342
+    ]
+   },
+   "properties": {
+    "nr": 50,
+    "place": "Glacier des Plines",
+    "canton": "VS",
+    "E": 2568919.8,
+    "N": 1092277.1,
+    "height_m": 3108,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.05,
+    "chance_belongings_or_gear": 0.1,
+    "status": "open",
+    "description": "Red-orange piece of 0.4 m with a dark blob of 0.8 m at a crack in the slabs, only in 2021. Climbers on a rope most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.770966,
+     45.961332
+    ]
+   },
+   "properties": {
+    "nr": 51,
+    "place": "Schwärzegletscher",
+    "canton": "VS",
+    "E": 2625764.2,
+    "N": 1090027.0,
+    "height_m": 2503,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.72,
+    "status": "open",
+    "description": "Straight red-orange strip 1.0 x 0.12 m on the moraine, at the same place 2021 to 2025. Pole, ski or strap."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.085196,
+     46.857791
+    ]
+   },
+   "properties": {
+    "nr": 52,
+    "place": "Silvrettagletscher",
+    "canton": "GR",
+    "E": 2801783.8,
+    "N": 1193032.1,
+    "height_m": 2862,
+    "photo_date": "2025-09-19",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.66,
+    "status": "open",
+    "description": "Light-blue and white piece 0.6 x 0.45 m, infrared twice the ground, at the same place in 2023, 2025 and 2026. May be a pale stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.371291,
+     46.67431
+    ]
+   },
+   "properties": {
+    "nr": 53,
+    "place": "Triftgletscher, Gadmental",
+    "canton": "BE",
+    "E": 2671363.5,
+    "N": 1169655.2,
+    "height_m": 2420,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.66,
+    "status": "open",
+    "description": "Bright blue ragged sheet 1.3 x 1.0 m between stones, partly covered, new since August 2024, on both strips."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.923085,
+     46.060456
+    ]
+   },
+   "properties": {
+    "nr": 54,
+    "place": "Hohlaubgletscher",
+    "canton": "VS",
+    "E": 2637489.8,
+    "N": 1101107.5,
+    "height_m": 3046,
+    "photo_date": "2023",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.6,
+    "status": "open",
+    "description": "Bright blue spot of 0.4 m with a paler violet-blue spot beside it on debris-covered ice, not there in 2017 and 2020."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.59828,
+     46.054901
+    ]
+   },
+   "properties": {
+    "nr": 55,
+    "place": "Glacier de Bricola",
+    "canton": "VS",
+    "E": 2612355.0,
+    "N": 1100387.0,
+    "height_m": 3259,
+    "photo_date": "2023",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Bright red spot of 0.45 m with a faint orange lobe on dirty ice beside crevasses, no shadow, the only such red within 50 m."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.905021,
+     46.074645
+    ]
+   },
+   "properties": {
+    "nr": 56,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2636082.5,
+    "N": 1102676.4,
+    "height_m": 2912,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Round thing of 0.65 m, half yellow and half red-orange, seen 2018-2022, travels 20 m a year with the ice."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.545164,
+     46.012533
+    ]
+   },
+   "properties": {
+    "nr": 57,
+    "place": "Glacier du Mont Miné",
+    "canton": "VS",
+    "E": 2608250.3,
+    "N": 1095670.1,
+    "height_m": 2955,
+    "photo_date": "2023",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.4,
+    "status": "open",
+    "description": "Crimson thing 0.7 x 0.35 m on bare ice, the only bright red thing within 450 m. Under snow in 2017 and 2020, so it may have melted out. Gear, cloth or red stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.917308,
+     46.0723
+    ]
+   },
+   "properties": {
+    "nr": 58,
+    "place": "Chessjengletscher",
+    "canton": "VS",
+    "E": 2637034.7,
+    "N": 1102421.4,
+    "height_m": 2748,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.36,
+    "status": "open",
+    "description": "Crimson straight strip 0.8-1.1 m long at the same place 2019 to 2023. Piece of a pole, ski or slat."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.827712,
+     46.423255
+    ]
+   },
+   "properties": {
+    "nr": 59,
+    "place": "Vadret dal Corvatsch",
+    "canton": "GR",
+    "E": 2783629.7,
+    "N": 1144118.6,
+    "height_m": 2948,
+    "photo_date": "2021-09-01",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.34,
+    "status": "open",
+    "description": "Very vivid red soft patch 2.3 x 0.8 m, there since 2012, split into two lobes by 2022. Sheet, net or cloth. Ski area."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.699162,
+     46.589421
+    ]
+   },
+   "properties": {
+    "nr": 60,
+    "place": "Glatscher da Maighels",
+    "canton": "GR",
+    "E": 2696600.8,
+    "N": 1160570.2,
+    "height_m": 2658,
+    "photo_date": "2025",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Royal-blue thing 0.5 x 0.9 m, not there in 2022. Sack, barrel or cloth."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.303414,
+     45.953503
+    ]
+   },
+   "properties": {
+    "nr": 61,
+    "place": "Glacier du Grand Combin",
+    "canton": "VS",
+    "E": 2589513.8,
+    "N": 1089111.6,
+    "height_m": 3418,
+    "photo_date": "2024-08-23",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Violet bit of 0.4 m at the edge of the ice. No infrared photo."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.694762,
+     46.038694
+    ]
+   },
+   "properties": {
+    "nr": 62,
+    "place": "Triftgletscher above Zermatt",
+    "canton": "VS",
+    "E": 2619828.2,
+    "N": 1098605.0,
+    "height_m": 2998,
+    "photo_date": "2022-07-15",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.28,
+    "status": "open",
+    "description": "Vivid blue bright spot 0.4 x 0.45 m in sunlit rubble. A blue spot 1 m away in 2023 too. Blue stone or plastic."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.90868,
+     46.073096
+    ]
+   },
+   "properties": {
+    "nr": 63,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2636366.6,
+    "N": 1102505.8,
+    "height_m": 2834,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.28,
+    "status": "open",
+    "description": "White solid thing of 0.45 m with a dark patch on bare rock, only 2021 and 2022. Like a small measuring station."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.060735,
+     46.428996
+    ]
+   },
+   "properties": {
+    "nr": 64,
+    "place": "Grosser Aletschgletscher",
+    "canton": "VS",
+    "E": 2647817.5,
+    "N": 1142150.2,
+    "height_m": 2053,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.27,
+    "status": "open",
+    "description": "Dark spot 0.35 x 0.3 m on clean ice, the only one of 656 dark spots that is bright in infrared."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.915726,
+     46.070201
+    ]
+   },
+   "properties": {
+    "nr": 65,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2636913.7,
+    "N": 1102187.3,
+    "height_m": 2842,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.26,
+    "status": "open",
+    "description": "Two red spots of 0.3 and 0.25 m at the edge of a big slab, 2018-2021. Paint mark or small piece."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.915742,
+     46.070148
+    ]
+   },
+   "properties": {
+    "nr": 66,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2636915.0,
+    "N": 1102181.4,
+    "height_m": 2845,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.26,
+    "status": "open",
+    "description": "Dark red round spot of 0.4 m, same place 2018-2023. Small thing, paint mark or stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.916346,
+     46.072268
+    ]
+   },
+   "properties": {
+    "nr": 67,
+    "place": "Chessjengletscher",
+    "canton": "VS",
+    "E": 2636960.3,
+    "N": 1102417.4,
+    "height_m": 2751,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.26,
+    "status": "open",
+    "description": "Pale brick-red oval 0.55 x 0.7 m at the tip of a stone, same form 2017-2023. Painted stone, can or stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.964507,
+     46.398646
+    ]
+   },
+   "properties": {
+    "nr": 68,
+    "place": "Vadret Pers",
+    "canton": "GR",
+    "E": 2794228.6,
+    "N": 1141713.8,
+    "height_m": 2782,
+    "photo_date": "2025",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Orange-red and magenta-red things 1.7 m apart, new since 2022. One may be a sitting person."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.957904,
+     46.395841
+    ]
+   },
+   "properties": {
+    "nr": 69,
+    "place": "Vadret Pers",
+    "canton": "GR",
+    "E": 2793731.0,
+    "N": 1141385.8,
+    "height_m": 2867,
+    "photo_date": "2025",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Vivid red thing 0.9 x 0.8 m, new since 2022."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.82487,
+     46.089602
+    ]
+   },
+   "properties": {
+    "nr": 70,
+    "place": "Kingletscher",
+    "canton": "VS",
+    "E": 2629873.2,
+    "N": 1104305.4,
+    "height_m": 3039,
+    "photo_date": "2025-09-19",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Orange-peach oval 0.35 x 0.8 m at a cliff edge, on both strips, not there 2022 to 2024 nor in 2026. Resting chamois, pack or clothing."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.885268,
+     46.047575
+    ]
+   },
+   "properties": {
+    "nr": 71,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2634571.4,
+    "N": 1099658.2,
+    "height_m": 3838,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Sky-blue thing 0.65 x 0.75 m on a ridge crest with a short dark shadow, only 2021. Most likely a sitting climber or a pack."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.204158,
+     46.549803
+    ]
+   },
+   "properties": {
+    "nr": 72,
+    "place": "Tierberggletscher",
+    "canton": "BE",
+    "E": 2658710.5,
+    "N": 1155676.6,
+    "height_m": 2820,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.18,
+    "status": "open",
+    "description": "Blue-grey, infrared-bright patch 0.9 x 0.7 m under a boulder, three like it within 60 m. Wet film likely, cloth not excluded."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.12498,
+     46.648599
+    ]
+   },
+   "properties": {
+    "nr": 73,
+    "place": "Hengsterengletscher",
+    "canton": "BE",
+    "E": 2652542.2,
+    "N": 1166602.7,
+    "height_m": 2771,
+    "photo_date": "2019-08-25",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.18,
+    "status": "open",
+    "description": "Compact dark red patch 0.8 x 0.6 m on rock freed by the ice since 2016, unchanged 2017-2024. Probably rock."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.733051,
+     46.063056
+    ]
+   },
+   "properties": {
+    "nr": 74,
+    "place": "Hohlichtgletscher",
+    "canton": "VS",
+    "E": 2622782.4,
+    "N": 1101323.6,
+    "height_m": 2870,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.16,
+    "status": "open",
+    "description": "Red-brown thing of 0.45 m with dark prongs, new on unchanged ground, on both strips. Resting animal, burrow or pack."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.809432,
+     45.952769
+    ]
+   },
+   "properties": {
+    "nr": 75,
+    "place": "Grenzgletscher",
+    "canton": "VS",
+    "E": 2628750.9,
+    "N": 1089088.5,
+    "height_m": 2826,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.16,
+    "status": "open",
+    "description": "Flat even brown-red patch 0.5 x 0.6 m where two crevasses meet on clean ice, no like stone within 45 m. Cloth, leather or stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.287756,
+     45.937151
+    ]
+   },
+   "properties": {
+    "nr": 76,
+    "place": "Combin du Valsorey, Glacier de Corbassière",
+    "canton": "VS",
+    "E": 2588296.1,
+    "N": 1087296.0,
+    "height_m": 3996,
+    "photo_date": "2022-07-15",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.12,
+    "status": "open",
+    "description": "Red and blue, about 1.1 m high, on a ridge near 4,000 m. Most likely a climber, with a possible partner 11 m away."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.059531,
+     45.965491
+    ]
+   },
+   "properties": {
+    "nr": 77,
+    "place": "Glacier de Saleinaz",
+    "canton": "VS",
+    "E": 2570609.5,
+    "N": 1090506.5,
+    "height_m": 2996,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.04,
+    "chance_belongings_or_gear": 0.1,
+    "status": "open",
+    "description": "Teal and violet thing of 0.45 m, about 0.4 m high, with a small brown spot on steep firn, only 2021. Most like two stones."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.016001,
+     46.125804
+    ]
+   },
+   "properties": {
+    "nr": 78,
+    "place": "Weissmies, above the Triftgletscher",
+    "canton": "VS",
+    "E": 2644626.9,
+    "N": 1108420.4,
+    "height_m": 3949,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.6,
+    "status": "open",
+    "description": "Round dark spot of 0.3 m on the Weissmies ridge, the only infrared-bright thing around, not there in 2024. Gear likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.731813,
+     45.955708
+    ]
+   },
+   "properties": {
+    "nr": 79,
+    "place": "Klein Matterhorngletscher",
+    "canton": "VS",
+    "E": 2622731.1,
+    "N": 1089389.8,
+    "height_m": 2898,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Pink-red piece 0.45 x 0.2 m and a white bar of 1.35 m along a dark crack, second red spot 2.7 m away. No infrared photo."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.937149,
+     46.047843
+    ]
+   },
+   "properties": {
+    "nr": 80,
+    "place": "Allalingletscher",
+    "canton": "VS",
+    "E": 2638587.1,
+    "N": 1099712.2,
+    "height_m": 2775,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Very bright red spot of 0.45 m at the edge of a stone-filled crevasse, new, the only such red within 50 m."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.911626,
+     46.047587
+    ]
+   },
+   "properties": {
+    "nr": 81,
+    "place": "Allalingletscher",
+    "canton": "VS",
+    "E": 2636611.6,
+    "N": 1099671.5,
+    "height_m": 3111,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Even red patch 0.75 x 0.7 m against the side of a white boulder in a band of debris."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.857736,
+     46.139088
+    ]
+   },
+   "properties": {
+    "nr": 82,
+    "place": "Riedgletscher",
+    "canton": "VS",
+    "E": 2632386.0,
+    "N": 1109819.5,
+    "height_m": 3105,
+    "photo_date": "2026-08-19",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Green spot of 0.45 m, the only one far and wide on bare ice, dark in infrared."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.725887,
+     45.961288
+    ]
+   },
+   "properties": {
+    "nr": 83,
+    "place": "Unterer Theodulgletscher",
+    "canton": "VS",
+    "E": 2622269.3,
+    "N": 1090008.4,
+    "height_m": 2849,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.48,
+    "status": "open",
+    "description": "Vivid red ragged strip 0.7 x 0.15 m beside a boulder, reddish there already in 2020. Below the cable cars."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.491103,
+     46.374374
+    ]
+   },
+   "properties": {
+    "nr": 84,
+    "place": "Glacier de la Plaine Morte",
+    "canton": "BE",
+    "E": 2604036.5,
+    "N": 1135890.3,
+    "height_m": 2762,
+    "photo_date": "2026-08-19",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.48,
+    "status": "open",
+    "description": "Flat violet-grey piece 0.6 x 0.4 m, very bright in infrared."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.892877,
+     46.058843
+    ]
+   },
+   "properties": {
+    "nr": 85,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2635153.1,
+    "N": 1100914.2,
+    "height_m": 3314,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.4,
+    "status": "open",
+    "description": "Bright red thing 1.0 x 0.6 m at a crevasse. In 2022 a red double panel 3.2 x 0.7 m lay 58 m further. Probably lost ski-area equipment."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.886371,
+     46.111572
+    ]
+   },
+   "properties": {
+    "nr": 86,
+    "place": "Hobalmgletscher",
+    "canton": "VS",
+    "E": 2634616.2,
+    "N": 1106772.9,
+    "height_m": 3342,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.4,
+    "status": "open",
+    "description": "Bright red strip 0.9 x 0.25 m below a pale slab, 306 m north-west of the Mischabel hut. Sling or paint."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.733236,
+     45.9586
+    ]
+   },
+   "properties": {
+    "nr": 87,
+    "place": "Klein Matterhorngletscher",
+    "canton": "VS",
+    "E": 2622840.2,
+    "N": 1089711.7,
+    "height_m": 2865,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.38,
+    "status": "open",
+    "description": "Almost square bright red piece of 0.7 m with a black part at the corner of a crack. Found again 15 m further in 2025: rusty stone most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.731378,
+     45.956753
+    ]
+   },
+   "properties": {
+    "nr": 88,
+    "place": "Unterer Theodulgletscher",
+    "canton": "VS",
+    "E": 2622696.9,
+    "N": 1089505.8,
+    "height_m": 2886,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.38,
+    "status": "open",
+    "description": "Bright yellow smooth thing 0.55 x 0.45 m on rubble below the ski lift, yellower than all ochre stones within 45 m. Plastic, cloth or stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.714098,
+     45.966842
+    ]
+   },
+   "properties": {
+    "nr": 89,
+    "place": "Oberer Theodulgletscher",
+    "canton": "VS",
+    "E": 2621353.2,
+    "N": 1090622.6,
+    "height_m": 2972,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.37,
+    "status": "open",
+    "description": "Vivid even red thing 1.0 x 0.7 m on the shore of a drained lake, 1.4 m further in 2020, gone in 2023. Moved plastic or cloth. Ski area."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.706908,
+     45.967569
+    ]
+   },
+   "properties": {
+    "nr": 90,
+    "place": "Oberer Theodulgletscher",
+    "canton": "VS",
+    "E": 2620795.5,
+    "N": 1090701.4,
+    "height_m": 2941,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.37,
+    "status": "open",
+    "description": "Even salmon-red round thing of 0.45 m on ground freed from ice in 2020-21, gone in 2023. Ball, cloth or ski-area marker."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.826075,
+     46.420201
+    ]
+   },
+   "properties": {
+    "nr": 91,
+    "place": "Vadret dal Corvatsch",
+    "canton": "GR",
+    "E": 2783514.2,
+    "N": 1143775.4,
+    "height_m": 3156,
+    "photo_date": "2021-09-01",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.37,
+    "status": "open",
+    "description": "Red band 1.7 x 0.6 m in 2019, since 2020 only a thin red line under a pale shape."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.256066,
+     45.969996
+    ]
+   },
+   "properties": {
+    "nr": 92,
+    "place": "Glacier de Boveire",
+    "canton": "VS",
+    "E": 2585846.7,
+    "N": 1090952.6,
+    "height_m": 3121,
+    "photo_date": "2024-08-23",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.32,
+    "status": "open",
+    "description": "Smooth yellow ball of 0.35 m in a crack of bare ice. Ochre stones of the same yellow lie 38 m west. Helmet, ball or stone."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.623284,
+     45.996281
+    ]
+   },
+   "properties": {
+    "nr": 93,
+    "place": "Schönbielgletscher, Zmutt side",
+    "canton": "VS",
+    "E": 2614305.5,
+    "N": 1093874.6,
+    "height_m": 2521,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Crimson dot of 0.4 m on debris."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.480585,
+     45.971096
+    ]
+   },
+   "properties": {
+    "nr": 94,
+    "place": "Glacier du Mont Collon",
+    "canton": "VS",
+    "E": 2603250.7,
+    "N": 1091059.0,
+    "height_m": 3222,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Small coloured spot of about 0.7 m."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.840273,
+     45.936157
+    ]
+   },
+   "properties": {
+    "nr": 95,
+    "place": "Grenzgletscher",
+    "canton": "VS",
+    "E": 2631151.8,
+    "N": 1087253.5,
+    "height_m": 3584,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Red thing of 0.7 m at a crevasse on the normal route. Living climber most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.673566,
+     45.968205
+    ]
+   },
+   "properties": {
+    "nr": 96,
+    "place": "Furgggletscher",
+    "canton": "VS",
+    "E": 2618210.6,
+    "N": 1090763.9,
+    "height_m": 3274,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Red thing 0.45 x 0.3 m beside a crevasse."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.994216,
+     46.151161
+    ]
+   },
+   "properties": {
+    "nr": 97,
+    "place": "Lagginhorngletscher",
+    "canton": "VS",
+    "E": 2642923.1,
+    "N": 1111227.0,
+    "height_m": 3182,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Red and white bits within 0.5 m in the shaded gap of a slab, on both strips. The gap was empty in 2024. Marker or gear."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.838466,
+     45.938764
+    ]
+   },
+   "properties": {
+    "nr": 98,
+    "place": "Grenzgletscher",
+    "canton": "VS",
+    "E": 2631010.2,
+    "N": 1087542.6,
+    "height_m": 3460,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Red thing of 0.3 m and blue thing of 0.4 m side by side. Looks harmless."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.65953,
+     46.072735
+    ]
+   },
+   "properties": {
+    "nr": 99,
+    "place": "Glacier du Besso",
+    "canton": "VS",
+    "E": 2617090.0,
+    "N": 1102381.0,
+    "height_m": 3155,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Dark magenta thing 0.5 x 0.25 m on debris, not there in 2017 and 2020."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.92608,
+     45.999062
+    ]
+   },
+   "properties": {
+    "nr": 100,
+    "place": "Schwarzberggletscher",
+    "canton": "VS",
+    "E": 2637763.9,
+    "N": 1094284.1,
+    "height_m": 3301,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Brown bar 1.1 x 0.35 m. Stone likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.324342,
+     45.936055
+    ]
+   },
+   "properties": {
+    "nr": 101,
+    "place": "Tour de Boussine, Glacier de la Tsessette",
+    "canton": "VS",
+    "E": 2591133.7,
+    "N": 1087169.3,
+    "height_m": 3826,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Orange dot near the summit of the Tour de Boussine."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.39495,
+     46.014614
+    ]
+   },
+   "properties": {
+    "nr": 102,
+    "place": "Glacier du Lindaret",
+    "canton": "VS",
+    "E": 2596615.4,
+    "N": 1095897.0,
+    "height_m": 3208,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Brown thing with a violet spot, 1.5 x 0.8 m, alone on smooth snow. Stones or dirt likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.923693,
+     45.998072
+    ]
+   },
+   "properties": {
+    "nr": 103,
+    "place": "Schwarzberggletscher",
+    "canton": "VS",
+    "E": 2637579.7,
+    "N": 1094172.9,
+    "height_m": 3382,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.3,
+    "status": "open",
+    "description": "Brown thing 1.4 x 0.5 m, other stones 8 m away. Stone likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.728841,
+     45.959394
+    ]
+   },
+   "properties": {
+    "nr": 104,
+    "place": "Unterer Theodulgletscher",
+    "canton": "VS",
+    "E": 2622499.1,
+    "N": 1089798.7,
+    "height_m": 2860,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.29,
+    "status": "open",
+    "description": "Orange round thing of 0.42 m alone on bare ice, slightly redder than rusty stones. Cable cars 300 m away."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.828356,
+     46.420145
+    ]
+   },
+   "properties": {
+    "nr": 105,
+    "place": "Vadret dal Corvatsch",
+    "canton": "GR",
+    "E": 2783689.7,
+    "N": 1143774.5,
+    "height_m": 3104,
+    "photo_date": "2021-09-01",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.28,
+    "status": "open",
+    "description": "Red strip 3 x 0.35 m on a rock edge, 2019-2025. Its lower half had moved 0.8 m by 2025. Soft strip or red rock."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.820442,
+     46.415928
+    ]
+   },
+   "properties": {
+    "nr": 106,
+    "place": "Vadret dal Corvatsch",
+    "canton": "GR",
+    "E": 2783095.8,
+    "N": 1143287.5,
+    "height_m": 3234,
+    "photo_date": "2021-09-01",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.28,
+    "status": "open",
+    "description": "Vivid red soft patch 1.4 x 0.5 m on a ridge crest, 2019-2025, its outline changes a little. Paint, cloth or net."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.487019,
+     46.387086
+    ]
+   },
+   "properties": {
+    "nr": 107,
+    "place": "Glacier de la Plaine Morte",
+    "canton": "BE",
+    "E": 2603721.4,
+    "N": 1137303.3,
+    "height_m": 2730,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.27,
+    "status": "open",
+    "description": "Small vivid red bit of 0.25 m, redder than any stone, gone in 2026. Perhaps the parachute of a weather balloon lost 0.5 km away."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.98818,
+     46.136192
+    ]
+   },
+   "properties": {
+    "nr": 108,
+    "place": "Triftgletscher above Saas-Grund",
+    "canton": "VS",
+    "E": 2642468.4,
+    "N": 1109559.8,
+    "height_m": 2890,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.27,
+    "status": "open",
+    "description": "Infrared-bright pinkish dash 0.45 x 0.15 m on dirty ice, on both strips. A red ski-run marker stood 24 m away in 2024."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.727004,
+     45.959339
+    ]
+   },
+   "properties": {
+    "nr": 109,
+    "place": "Unterer Theodulgletscher",
+    "canton": "VS",
+    "E": 2622356.7,
+    "N": 1089792.0,
+    "height_m": 2853,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.27,
+    "status": "open",
+    "description": "Red strip 0.35 x 0.15 m in a crack of the ice, very red although in shade. Cable cars 160 m away."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.112339,
+     46.519743
+    ]
+   },
+   "properties": {
+    "nr": 110,
+    "place": "Fieschergletscher",
+    "canton": "VS",
+    "E": 2651697.4,
+    "N": 1152270.5,
+    "height_m": 2929,
+    "photo_date": "2024-08-22",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Yellow 0.5 x 0.35 m, red 0.35 m, dark violet 1.0 x 0.4 m and other pieces within 4 m, about 300 m from the Finsteraarhorn hut. Their shadows fit things 0.4-0.7 m high: most likely people sitting with packs."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.993017,
+     46.134873
+    ]
+   },
+   "properties": {
+    "nr": 111,
+    "place": "Triftgletscher above Saas-Grund",
+    "canton": "VS",
+    "E": 2642843.2,
+    "N": 1109415.7,
+    "height_m": 3038,
+    "photo_date": "2023-08-10",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.15,
+    "status": "open",
+    "description": "Vivid red strip 0.4 x 0.15 m at the edge of a stone, 69 m south of the 1992 climbers' likely place, only on 10 Aug 2023."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.954123,
+     46.538584
+    ]
+   },
+   "properties": {
+    "nr": 112,
+    "place": "Jungfrau, Silbergrätli",
+    "canton": "BE",
+    "E": 2639542.9,
+    "N": 1154273.0,
+    "height_m": 3752,
+    "photo_date": "2024",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.15,
+    "status": "open",
+    "description": "Vivid red thing of 0.6 m with dark-blue, white and yellow spots within 1 m on the crest of the Silbergraetli (Jungfrau). Climber most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.03132,
+     45.980741
+    ]
+   },
+   "properties": {
+    "nr": 113,
+    "place": "Glacier de Saleinaz",
+    "canton": "VS",
+    "E": 2568431.4,
+    "N": 1092212.8,
+    "height_m": 3142,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.1,
+    "status": "open",
+    "description": "Three red bits within 3.5 m on a climbing ridge, none in 2020, 2022 and 2023. Climbers most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.341163,
+     46.350378
+    ]
+   },
+   "properties": {
+    "nr": 114,
+    "place": "Gältegletscher",
+    "canton": "BE",
+    "E": 2592496.2,
+    "N": 1133226.2,
+    "height_m": 2810,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Grey straight bar 1.2 x 0.4 m alone on snow. Slab of rock most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.866043,
+     45.955266
+    ]
+   },
+   "properties": {
+    "nr": 115,
+    "place": "Gornergletscher",
+    "canton": "VS",
+    "E": 2633139.1,
+    "N": 1089388.3,
+    "height_m": 3713,
+    "photo_date": "2019-09-03",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark thing 1.4 x 0.9 m on steep snow below a rock spur. Fallen rock 80 %."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.340136,
+     46.349288
+    ]
+   },
+   "properties": {
+    "nr": 116,
+    "place": "Gältegletscher",
+    "canton": "BE",
+    "E": 2592417.0,
+    "N": 1133105.2,
+    "height_m": 2852,
+    "photo_date": "2023",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark grey-brown bar 1.7 x 0.4 m, slightly bent, on clean snow, a second one 11.5 m east. Rope team or slabs of rock."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.934415,
+     46.625508
+    ]
+   },
+   "properties": {
+    "nr": 117,
+    "place": "Glatscher da Lavaz",
+    "canton": "GR",
+    "E": 2714551.0,
+    "N": 1164897.8,
+    "height_m": 2495,
+    "photo_date": "2025",
+    "chance_human_remains": 0.03,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark wine-red bar 0.95 x 0.45 m with a blue shadow at its north end, on bare ice, only 2025. Stone 60 %, sitting hiker 25 %."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.169898,
+     46.525794
+    ]
+   },
+   "properties": {
+    "nr": 118,
+    "place": "Oberaarjoch, Studergletscher",
+    "canton": "VS",
+    "E": 2656107.9,
+    "N": 1152982.7,
+    "height_m": 3154,
+    "photo_date": "2024-08-30",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.7,
+    "status": "open",
+    "description": "Single pink-red spot of 0.45 m near the Oberaarjoch. Most likely a walker."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.984552,
+     47.000532
+    ]
+   },
+   "properties": {
+    "nr": 119,
+    "place": "Glärnischfiren",
+    "canton": "GL",
+    "E": 2717568.7,
+    "N": 1206655.0,
+    "height_m": 2440,
+    "photo_date": "2026-08-13",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.65,
+    "status": "open",
+    "description": "Vivid blue spot of 0.3 m, bright in infrared, the only one of its kind."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.47265,
+     46.386764
+    ]
+   },
+   "properties": {
+    "nr": 120,
+    "place": "Tierberggletscher",
+    "canton": "BE",
+    "E": 2602616.1,
+    "N": 1137266.9,
+    "height_m": 2605,
+    "photo_date": "2024-08-22",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.45,
+    "status": "open",
+    "description": "Round bright orange thing of 0.5-0.7 m on grey stones."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.73259,
+     45.960312
+    ]
+   },
+   "properties": {
+    "nr": 121,
+    "place": "Unterer Theodulgletscher",
+    "canton": "VS",
+    "E": 2622789.4,
+    "N": 1089901.8,
+    "height_m": 2843,
+    "photo_date": "2024-08-20",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.45,
+    "status": "open",
+    "description": "Red spot 0.7 x 0.5 m in the shade between stones. No infrared photo."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.994898,
+     46.133234
+    ]
+   },
+   "properties": {
+    "nr": 122,
+    "place": "Triftgletscher above Saas-Grund",
+    "canton": "VS",
+    "E": 2642989.9,
+    "N": 1109234.6,
+    "height_m": 3118,
+    "photo_date": "2024-08-23",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.38,
+    "status": "open",
+    "description": "Dark blue round spot of 0.25 m, very bright in infrared."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.634303,
+     46.074386
+    ]
+   },
+   "properties": {
+    "nr": 123,
+    "place": "Glacier de Zinal",
+    "canton": "VS",
+    "E": 2615137.7,
+    "N": 1102559.4,
+    "height_m": 2208,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Dull red thing 0.3 x 0.45 m in debris. Rusty stone or scrap."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.88569,
+     46.630101
+    ]
+   },
+   "properties": {
+    "nr": 124,
+    "place": "Vadret da Porchabella",
+    "canton": "GR",
+    "E": 2787367.4,
+    "N": 1167238.8,
+    "height_m": 2807,
+    "photo_date": "2025",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.2,
+    "status": "open",
+    "description": "Crimson round thing of 0.45 m on wet debris-covered ice, only 2025."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.031518,
+     46.491876
+    ]
+   },
+   "properties": {
+    "nr": 125,
+    "place": "Grosser Aletschfirn",
+    "canton": "VS",
+    "E": 2645519.0,
+    "N": 1149122.7,
+    "height_m": 2678,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.15,
+    "status": "open",
+    "description": "Blue-grey thing 0.7 x 0.4 m on the ice at Konkordiaplatz. Puddle, bare ice or gear."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.979992,
+     46.534272
+    ]
+   },
+   "properties": {
+    "nr": 126,
+    "place": "Jungfrau, Jungfraufirn",
+    "canton": "VS",
+    "E": 2641530.6,
+    "N": 1153807.0,
+    "height_m": 3411,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.15,
+    "status": "open",
+    "description": "Vivid red thing 0.45 x 0.35 m on the rock spur of the normal Jungfrau route, not there in 2020."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.870435,
+     46.575054
+    ]
+   },
+   "properties": {
+    "nr": 127,
+    "place": "Glatscher dallas Tuors",
+    "canton": "GR",
+    "E": 2709754.1,
+    "N": 1159198.6,
+    "height_m": 2663,
+    "photo_date": "2025",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.15,
+    "status": "open",
+    "description": "Vivid red thing of 0.5 m in shade."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.705267,
+     46.321627
+    ]
+   },
+   "properties": {
+    "nr": 128,
+    "place": "Vadrecc dal Forn",
+    "canton": "GR",
+    "E": 2774547.4,
+    "N": 1132546.6,
+    "height_m": 2408,
+    "photo_date": "2025",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.12,
+    "status": "open",
+    "description": "Rust-red thing of 0.4 m beside a dark hollow in debris. Rusty stone or scrap."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.287277,
+     45.935396
+    ]
+   },
+   "properties": {
+    "nr": 129,
+    "place": "Combin du Valsorey, Plateau du Couloir",
+    "canton": "VS",
+    "E": 2588258.6,
+    "N": 1087101.0,
+    "height_m": 3805,
+    "photo_date": "2022-07-15",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.1,
+    "status": "open",
+    "description": "Blue flat triangle 0.6 x 0.45 m on rock at the edge of the snow, same place 2022 and 2023, not there in 2020. Small lost piece of gear or cloth."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.826183,
+     45.92585
+    ]
+   },
+   "properties": {
+    "nr": 130,
+    "place": "Zwillingsgletscher",
+    "canton": "VS",
+    "E": 2630064.6,
+    "N": 1086102.2,
+    "height_m": 4412,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark person-sized bar on snow that cannot be told from a stone at 25 cm."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.777865,
+     45.930754
+    ]
+   },
+   "properties": {
+    "nr": 131,
+    "place": "Schwärzegletscher",
+    "canton": "VS",
+    "E": 2626313.8,
+    "N": 1086630.1,
+    "height_m": 3712,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark person-sized bar on snow that cannot be told from a stone at 25 cm."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.725789,
+     45.950734
+    ]
+   },
+   "properties": {
+    "nr": 132,
+    "place": "Unterer Theodulgletscher",
+    "canton": "VS",
+    "E": 2622266.0,
+    "N": 1088835.1,
+    "height_m": 3005,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Small dark and coloured group, about 3 m across."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.742818,
+     45.938451
+    ]
+   },
+   "properties": {
+    "nr": 133,
+    "place": "Klein Matterhorngletscher",
+    "canton": "VS",
+    "E": 2623591.8,
+    "N": 1087474.6,
+    "height_m": 3900,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark person-sized bar on snow that cannot be told from a stone at 25 cm."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.806978,
+     45.936673
+    ]
+   },
+   "properties": {
+    "nr": 134,
+    "place": "Zwillingsgletscher",
+    "canton": "VS",
+    "E": 2628569.0,
+    "N": 1087298.2,
+    "height_m": 3317,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark bar 1.3 x 0.4 m on snow in shade that cannot be told from a stone at 25 cm."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.851539,
+     45.939333
+    ]
+   },
+   "properties": {
+    "nr": 135,
+    "place": "Grenzgletscher",
+    "canton": "VS",
+    "E": 2632023.8,
+    "N": 1087611.1,
+    "height_m": 4010,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark person-sized bar on snow that cannot be told from a stone at 25 cm."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.756316,
+     45.941067
+    ]
+   },
+   "properties": {
+    "nr": 136,
+    "place": "Breithorn north side, Triftjigletscher",
+    "canton": "VS",
+    "E": 2624637.5,
+    "N": 1087769.5,
+    "height_m": 3802,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Dark person-sized bar on snow that cannot be told from a stone at 25 cm."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.855603,
+     45.933416
+    ]
+   },
+   "properties": {
+    "nr": 137,
+    "place": "Grenzgletscher",
+    "canton": "VS",
+    "E": 2632342.5,
+    "N": 1086955.0,
+    "height_m": 3960,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Reddish-brown bar 1.6 x 0.5 m on snow that cannot be told from a stone at 25 cm."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.362335,
+     46.351952
+    ]
+   },
+   "properties": {
+    "nr": 138,
+    "place": "Wildhorn, Glacier du Wildhorn",
+    "canton": "VS",
+    "E": 2594126.2,
+    "N": 1133399.4,
+    "height_m": 3101,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.04,
+    "status": "open",
+    "description": "Dark red-brown spindle 1.6 x 0.35 m on snow, 2.5 m beside a hole. Opening of a crevasse most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.216811,
+     46.3247
+    ]
+   },
+   "properties": {
+    "nr": 139,
+    "place": "Glacier de Tsanfleuron",
+    "canton": "VS",
+    "E": 2582915.8,
+    "N": 1130391.4,
+    "height_m": 2788,
+    "photo_date": "2023",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.04,
+    "status": "open",
+    "description": "Grey straight bar 1.1 x 0.45 m on snow. Slab of rock most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.056759,
+     45.999368
+    ]
+   },
+   "properties": {
+    "nr": 140,
+    "place": "Glacier d'Orny",
+    "canton": "VS",
+    "E": 2570413.0,
+    "N": 1094273.5,
+    "height_m": 2808,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.02,
+    "chance_belongings_or_gear": 0.03,
+    "status": "open",
+    "description": "Dark cross shape 1.2 x 0.4 m with a wine-red end on rough ice, 2 m from the ski route. Walker with shadow most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.184944,
+     46.62742
+    ]
+   },
+   "properties": {
+    "nr": 141,
+    "place": "Hangendgletscher",
+    "canton": "BE",
+    "E": 2657154.9,
+    "N": 1164290.3,
+    "height_m": 3112,
+    "photo_date": "2024",
+    "chance_human_remains": 0.015,
+    "chance_belongings_or_gear": 0.15,
+    "status": "open",
+    "description": "Vivid green flat oval 0.75 x 0.55 m on bare rock, only 2024."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.203462,
+     46.550204
+    ]
+   },
+   "properties": {
+    "nr": 142,
+    "place": "Tierberggletscher",
+    "canton": "BE",
+    "E": 2658656.7,
+    "N": 1155720.6,
+    "height_m": 2815,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.015,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Teal, infrared-bright strip 1.7 x 0.4 m with straight edges across a boulder that was bare in 2022 and 2023. Natural most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.155096,
+     46.562438
+    ]
+   },
+   "properties": {
+    "nr": 143,
+    "place": "Strahlegg, Lauteraarrothörner",
+    "canton": "BE",
+    "E": 2654935.0,
+    "N": 1157045.6,
+    "height_m": 3261,
+    "photo_date": "2023",
+    "chance_human_remains": 0.015,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Red-violet thing 0.8 x 0.4 m on a patch of snow."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.482797,
+     46.381511
+    ]
+   },
+   "properties": {
+    "nr": 144,
+    "place": "Glacier de la Plaine Morte",
+    "canton": "VS",
+    "E": 2603397.0,
+    "N": 1136683.3,
+    "height_m": 2703,
+    "photo_date": "2026-08-19",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.5,
+    "status": "open",
+    "description": "Bright turquoise triangle 1.2 x 0.8 m on grey gravel. Sheet or cloth."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.981331,
+     46.154021
+    ]
+   },
+   "properties": {
+    "nr": 145,
+    "place": "Tälligletscher",
+    "canton": "VS",
+    "E": 2641925.4,
+    "N": 1111538.0,
+    "height_m": 2916,
+    "photo_date": "2025-09-06",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.35,
+    "status": "open",
+    "description": "Red-pink dot of 0.2 m, same place 2024 and 2025. Paint, cloth or plastic. Ski area."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.434474,
+     46.616972
+    ]
+   },
+   "properties": {
+    "nr": 146,
+    "place": "Tiefengletscher",
+    "canton": "UR",
+    "E": 2676278.7,
+    "N": 1163341.0,
+    "height_m": 2914,
+    "photo_date": "2025",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.12,
+    "status": "open",
+    "description": "Yellow round thing of 0.8 m beside a boulder."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.154159,
+     46.544283
+    ]
+   },
+   "properties": {
+    "nr": 147,
+    "place": "Finsteraargletscher",
+    "canton": "BE",
+    "E": 2654881.6,
+    "N": 1155026.8,
+    "height_m": 2542,
+    "photo_date": "2025-09-18",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.11,
+    "status": "open",
+    "description": "Sky-blue bottle or canister."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.871662,
+     46.618564
+    ]
+   },
+   "properties": {
+    "nr": 148,
+    "place": "Vadret Pischa",
+    "canton": "GR",
+    "E": 2786333.4,
+    "N": 1165923.5,
+    "height_m": 3053,
+    "photo_date": "2025",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.1,
+    "status": "open",
+    "description": "Red thing of 0.45 m with a pale strip on scree, only 2025."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.872407,
+     46.614933
+    ]
+   },
+   "properties": {
+    "nr": 149,
+    "place": "Vadret Pischa",
+    "canton": "GR",
+    "E": 2786402.9,
+    "N": 1165521.9,
+    "height_m": 2972,
+    "photo_date": "2025",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.1,
+    "status": "open",
+    "description": "Vivid pink-red thing 0.5 x 0.4 m at a patch of snow in shade, only 2025."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.999918,
+     46.584016
+    ]
+   },
+   "properties": {
+    "nr": 150,
+    "place": "Eiger, foot of the north face",
+    "canton": "BE",
+    "E": 2643019.7,
+    "N": 1159347.4,
+    "height_m": 2358,
+    "photo_date": "2024",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.08,
+    "status": "open",
+    "description": "Vivid blue thing of 0.8 m at the foot of the Eiger north face, at the same place in 2018. Stuck gear or plastic."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.895178,
+     46.618611
+    ]
+   },
+   "properties": {
+    "nr": 151,
+    "place": "Glatscher da Medel",
+    "canton": "GR",
+    "E": 2711560.7,
+    "N": 1164074.7,
+    "height_m": 2826,
+    "photo_date": "2025",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.08,
+    "status": "open",
+    "description": "Wine-red round thing of 0.45 m on rock newly free of ice. Perhaps survey paint."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.542502,
+     46.764967
+    ]
+   },
+   "properties": {
+    "nr": 152,
+    "place": "Bächenfirn",
+    "canton": "UR",
+    "E": 2684321.4,
+    "N": 1179902.3,
+    "height_m": 2654,
+    "photo_date": "2025",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.08,
+    "status": "open",
+    "description": "Red thing of 0.5 m."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.12869,
+     46.527609
+    ]
+   },
+   "properties": {
+    "nr": 153,
+    "place": "Below the Finsteraarhorn, Studergletscher",
+    "canton": "VS",
+    "E": 2652944.4,
+    "N": 1153155.8,
+    "height_m": 3413,
+    "photo_date": "2024-08-30",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Crimson dot of 0.45 m on firn in August 2023 and August 2024, gone in 2025. Most likely remains of a weather balloon that came down 0.8 km away in January 2023."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.407213,
+     46.705204
+    ]
+   },
+   "properties": {
+    "nr": 154,
+    "place": "Vadret da Sesvenna",
+    "canton": "GR",
+    "E": 2826966.3,
+    "N": 1176960.2,
+    "height_m": 3081,
+    "photo_date": "2025",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.05,
+    "status": "open",
+    "description": "Vivid red thing 7 m from the path to Piz Sesvenna. Hiker most likely."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.875378,
+     46.048434
+    ]
+   },
+   "properties": {
+    "nr": 155,
+    "place": "Feegletscher",
+    "canton": "VS",
+    "E": 2633805.3,
+    "N": 1099749.4,
+    "height_m": 3715,
+    "photo_date": "2021-08-14",
+    "chance_human_remains": 0.01,
+    "chance_belongings_or_gear": 0.1,
+    "status": "solved",
+    "description": "Blue square, orange strip and two thin strips, unmoved 2019-2023: fixed equipment."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.367047,
+     46.626963
+    ]
+   },
+   "properties": {
+    "nr": 156,
+    "place": "Alpligletscher",
+    "canton": "BE",
+    "E": 2671101.0,
+    "N": 1164388.3,
+    "height_m": 3019,
+    "photo_date": "2024-08-23",
+    "chance_human_remains": 0.0,
+    "chance_belongings_or_gear": 0.0,
+    "status": "solved",
+    "description": "Group of coloured things: people sitting with their gear, gone on a photo taken about two hours later."
+   }
+  }
+ ]
+}

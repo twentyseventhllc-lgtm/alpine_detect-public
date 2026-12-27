@@ -1,0 +1,7 @@
+import sys; sys.path.insert(0,"/data/glacier_work/search/stdphoto"); from style25 import *; import pandas as pd
+a=pd.read_csv(O+"/test25.csv"); b=pd.read_csv(O+"/../net/paint/test_painted.csv"); m=a.merge(b,on=["id","n"],suffixes=("","_o")); q=m[(m.what=="remains")&(m.kind==m.kind_o)&(m.clothing==m.clothing_o)&((m.row-m.row_o).abs()<4)&m.kind.isin(sys.argv[2].split(","))]; q=q.sample(int(sys.argv[3]),random_state=int(sys.argv[4])); P=[]
+def f(x,r,c):
+    g=cv2.copyMakeBorder(x,40,40,40,40,cv2.BORDER_CONSTANT)[r:r+80,c:c+80]; lo,hi=np.percentile(g,[.3,99.7]); return cv2.resize(np.clip((g.astype(np.float32)-lo)/max(hi-lo,60)*255,0,255).astype(np.uint8),(300,300),interpolation=cv2.INTER_NEAREST)
+for r in q.itertuples():
+    x=cv2.imread(f"{O}/../net/paint/test_painted/{r.id}.png"); y=cv2.imread(f"{O}/test25/{r.id}.png"); z=cv2.imread(f"{O}/win/{r.id}.png"); k=np.hstack([f(x,r.row,r.col),f(y,r.row,r.col),f(z,r.row,r.col)]); cv2.putText(k,f"{r.kind} {r.clothing} {r.light}/{r.light_o} cover {r.cover} {r.fyear}/{r.year25} {r.area}m2 c {r.contrast_o}/{r.contrast}",(4,14),0,.45,(0,0,0),3); cv2.putText(k,f"{r.kind} {r.clothing} {r.light}/{r.light_o} cover {r.cover} {r.fyear}/{r.year25} {r.area}m2 c {r.contrast_o}/{r.contrast}",(4,14),0,.45,(0,255,255),1); P.append(cv2.copyMakeBorder(k,2,2,2,2,cv2.BORDER_CONSTANT))
+cv2.imwrite(sys.argv[1],np.vstack([np.hstack(P[i:i+2]) for i in range(0,len(P)//2*2,2)]),[1,85])

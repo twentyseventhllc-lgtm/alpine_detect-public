@@ -1,0 +1,621 @@
+E,N,photo,class,p_remains,p_gear,size_m,note
+2792021.0,1139221.6,2025,living_person,0.0,0.0,1.8,orange-red person with a long shadow on a track on the glacier
+2794195.3,1139479.6,2025,living_person,0.0,0.0,1.8,two or three people one with orange-red clothing on a track
+2790116.6,1139387.1,2025,living_person,0.0,0.0,1.6,dark-red dot with shadow to the north on snow near Piz Bernina
+2790138.2,1139314.6,2025,living_person,0.0,0.0,1.6,dark dot with shadow to the north on snow near Piz Bernina
+2790477.0,1139691.7,2025,dark_unclear,0.03,0.03,1.35,grey-green dark bar 1.35 x .45 on smooth snow 15 m from crevasses of the same colour; most likely a hole
+2794255.7,1139349.0,2025,dark_unclear,0.02,0.02,1.75,grey bar with red tinge beside crevasses of the same grey; most likely an opening
+2792480.2,1139854.3,2025,dark_unclear,0.02,0.05,0.7,dark-red spot in shade on snow
+2793880.5,1140196.3,2025,dark_unclear,0.01,0.02,0.7,lone dark oval in shade; other stones with melt rings near
+2795151.8,1140426.5,2025,dark_unclear,0.01,0.01,0.8,lone olive-dark thing on snow; stone
+2663359.7,1139751.8,2023,man_made,0.02,0.1,0.45,small dark-red spot on dirty ice between moss cushions
+2638775.0,1139605.8,2023,dark_unclear,0.01,0.03,0.65,olive-yellow square on snow in shade; brown stone most likely
+2638576.6,1142179.7,2023,gear_or_living,0.01,0.05,0.9x0.5,"crimson thing on top of an 8 m boulder that rides on the Beichgletscher; the same boulder top was bare in 2020 = pack, jacket or resting hiker (route Oberaletsch hut - Beichpass)"
+2793731.0,1141385.8,2025,manmade,0.04,0.2,0.9x0.8,"vivid red thing between stones on the Vadret Pers, 2867 m; none within 130 m in 2022; no shadow of a person"
+2794228.6,1141713.8,2025,manmade,0.04,0.2,1.0x0.8 + 0.5x0.4,"orange-red piece and magenta-red piece 1.7 m apart on debris-covered ice of the Vadret Pers, 2783 m, ski route 38 m; none within 140 m in 2022"
+2643398.3,1144986.3,2023,unclear,0.02,0.02,1.2x0.5,"olive dark bar on snow with a small reddish spot at the N end, 3314 m; stone or hole likely"
+2792752.2,1141395.4,2025,unclear,0.02,0.02,1.0x0.5,"dark grey bar on smooth snow, Vadret Pers 3050 m; stone or hole likely"
+2793187.0,1142849.1,2025,natural,0.02,0.02,1.6x0.4,"wine-red dark strip at an ice crack, colour fringe of a hole likely"
+2624293.4,1142054.9,2023,installation,0.005,0.01,1.4x0.25 + 0.9x0.4 17 m E,orange-red strips below the Gandegg-Hockenhorngrat gondola = ski-area material
+2618492.3,1143264.2,2023,natural,0.01,0.03,0.9x0.6,"salmon hook-shaped top of a stone, Balmhorngletscher"
+2796847.7,1141371.8,2025,unclear,0.005,0.02,0.5,pale pink dot on rock
+2794411.9,1143003.4,2025,living,0.0,0.0,,several living hikers 2794350-2794439/1142994-1143068
+2795057.5,1141781.4,2025,living,0.0,0.0,,group of six living people on the ice
+2794455.7,1141337.0,2025,living,0.0,0.0,,group of living people
+2794819.4,1141132.2,2025,living,0.0,0.0,,living person with shadow
+2644727.9,1145609.4,2023,unclear,0.02,0.03,1.1x0.45,"flat pinkish-grey patch on the Mittelaletsch glacier, 2755 m, faint, no shadow; stone slab likely"
+2641079.4,1146744.3,2023,unclear,0.01,0.01,1.1x0.4,"small brown-grey thing with blue-grey tail NW on snow, Grosser Aletschfirn 3403 m; stone or lone walker"
+2628459.5,1146868.7,2023,natural,0.01,0.01,1.0x0.3,"dark crimson bar at a crevasse edge, Kanderfirn; colour fringe (raw 135/108/122)"
+2627966.2,1146564.3,2023,natural,0.005,0.005,0.8x0.35,"same kind, Kanderfirn"
+2623843.3,1146757.6,2024,natural,0.01,0.02,1.1x0.8,"white-blue crescent with brown-yellow edge beside the Kander glacier: snow rest and stone, or something moving"
+2805549.8,1144510.0,2025,natural,0.005,0.01,0.8x0.6,"rusty stone in a melt hole, Vedreit da Camp"
+2791644.6,1144066.6,2025,living,0.0,0.0,,"hiker with long shadow, Morteratsch"
+2791683.3,1144712.9,2025,living,0.0,0.0,,"hiker in red, Morteratsch forefield"
+2791693.7,1144686.8,2025,living,0.0,0.0,,"hikers in red at a boulder, Morteratsch forefield"
+2626471.9,1147591.4,2023,manmade,0.01,0.1,0.55,round salmon-red disc alone on fine debris beside the Kanderfirn; twin of the next one 640 m away: survey targets or route markers
+2626017.6,1147144.2,2023,manmade,0.01,0.1,0.6x0.55,"round salmon-red thing at the end of a crack, white stone beside it; same colour and size as the one above"
+2630784.4,1147672.0,2023,unclear,0.02,0.05,1.1x0.6,"dark red and black thing on shaded snow, Petersgrat, 2023 only; other dark stones around; stone or resting person"
+2634898.2,1147676.7,2023,unclear,0.01,0.01,2.1x0.35,dark-blue bar with a bend at the east end on the Jegi glacier: walker with shadow or crevasse opening
+2625825.8,1147947.7,2024,living,0.0,0.0,,three dots in a row on the Kanderfirn = rope party or stones
+2653052.7,1147968.6,2023,natural,0.005,0.005,0.8x0.4,dark-blue slit beside a stone
+2647507.3,1147366.3,2023,natural,0.005,0.02,0.6x0.5,"teal-blue round spot in debris of the Grosser Aletsch glacier, two more dark-blue ones 5 m away: water holes"
+2623831.9,1148524.2,2024,natural,0.0,0.0,1.6x0.5,"dark red bent patch on a flat boulder, same shape 2018, 2021, 2024: hollow or rust"
+2681725.8,1147141.3,2024,natural,0.0,0.0,,"yellow stone, fixed since 2018"
+2647586.6,1148501.0,2023,living,0.0,0.0,,red dot with long shadow = walker on the Grosser Aletschfirn; second walker 2647588.2/1148495.8
+2647588.2,1148495.8,2023,living,0.0,0.0,,see above
+2726789.4,1148056.9,2025,living,0.003,0.01,,"blue dot with shadow, 5 m from the alpine path below Poncion di Fracion = hiker"
+2724920.9,1148740.1,2025,living,0.003,0.03,0.7x0.35,vivid red on the path at the top of the Vogelberg = hiker or gear of one
+2723803.7,1148903.9,2025,living,0.005,0.02,0.6,"blue dot at the foot of a 3.7 m shadow, 77 m from the Vogeljoch = hiker"
+2630055.7,1148367.8,2023,manmade,0.002,0.02,0.8,pink and sky-blue bit 30 m from the Mutthorn hut = hut litter
+2632600.2,1148845.8,2024,unclear,0.01,0.05,2x0.3,"two small red dots 1 m apart on polished rock in front of the Breithorn glacier (Lauterbrunnen), new since 2021, no path: paint marks or small gear"
+2629794.2,1148431.1,2024,natural,0.01,0.01,0.9x0.55,"rust-brown oval alone on firn, 300 m from the Mutthorn: stone"
+2627503.4,1148424.2,2024,unclear,0.005,0.02,0.5,"faint pink-red spot on an ice rib, Kanderfirn"
+2630935.3,1148238.7,2023,natural,0.01,0.0,1.7x0.5,dark crimson bar in a furrow of the snow: crevasse mouth with colour fringe
+2640623.0,1148345.8,2023,natural,0.005,0.0,1.5,teal and magenta end of a crevasse: colour fringe
+2641053.8,1148172.4,2023,natural,0.005,0.0,1.4,same
+2644272.5,1148897.4,2023,natural,0.005,0.01,0.5,"sky-blue spot in the middle moraine with a dark rim, second one 9 m away: ice showing through"
+2629012.9,1148814.2,2024,natural,0.005,0.0,2.3x0.5,"olive-brown slab on firn, several more stones beside it"
+2629000.1,1148810.3,2024,natural,0.005,0.0,1.5x0.6,"stone, see above"
+2631388.5,1148180.5,2024,natural,0.01,0.01,2.3x1,"wedge-shaped olive block with short shadow, alone on snow 40 m from a rock rib"
+2631406.1,1148225.3,2024,natural,0.01,0.01,1.8x0.7,"block, see above"
+2628071.0,1149403.9,2024,natural,0.0,0.0,1.39,"stone, crevasse edge or colour fringe"
+2628153.4,1149067.9,2024,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2628416.2,1149261.1,2024,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2628593.0,1149250.1,2024,natural,0.0,0.0,1.14,"stone, crevasse edge or colour fringe"
+2628646.9,1149066.6,2024,natural,0.0,0.0,2.5,"stone, crevasse edge or colour fringe"
+2628845.0,1149349.8,2024,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2628996.3,1149417.9,2024,natural,0.0,0.0,2.28,"stone, crevasse edge or colour fringe"
+2629041.6,1149143.8,2024,natural,0.0,0.0,2.28,"stone, crevasse edge or colour fringe"
+2630995.5,1149883.8,2024,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2631013.4,1149891.8,2024,natural,0.0,0.0,0.36,"stone, crevasse edge or colour fringe"
+2631859.0,1149986.6,2024,natural,0.0,0.0,0.5,"stone, crevasse edge or colour fringe"
+2633882.6,1149451.1,2024,plant,0.005,0.01,0.9,"magenta-red .9 x .4 m in the forefield, 2,176 m, green plants beside it, not there 2021: red plants (willowherb)"
+2633883.3,1149465.0,2024,plant,0.005,0.01,0.7,"dark red .7 m, 14 m from the last, same explanation"
+2634953.8,1149130.1,2024,natural,0.0,0.0,2.14,"stone, crevasse edge or colour fringe"
+2635754.7,1149151.1,2024,natural,0.0,0.0,0.81,"stone, crevasse edge or colour fringe"
+2636951.8,1149806.2,2024+2023,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2637019.4,1149235.3,2023+2024,natural,0.0,0.0,0.45,"stone, crevasse edge or colour fringe"
+2637085.8,1149017.3,2023+2024,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2637274.7,1149501.5,2023,rock,0.01,0.02,2.3,"blue + orange + red patch 2.3 m in the shade beside rock, Mittaghorn NW face 3,723 m: rock outcrop"
+2637765.8,1149727.4,2023,natural,0.0,0.0,1.79,"stone, crevasse edge or colour fringe"
+2638006.5,1149829.8,2023+2024,natural,0.0,0.0,0.42,"stone, crevasse edge or colour fringe"
+2639380.2,1149237.8,2023,natural,0.0,0.0,2.16,"stone, crevasse edge or colour fringe"
+2641206.6,1149671.5,2023,natural,0.0,0.0,1.61,"stone, crevasse edge or colour fringe"
+2642000.7,1149898.7,2023,natural,0.0,0.0,1.42,"stone, crevasse edge or colour fringe"
+2643856.8,1149980.2,2023,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2644971.0,1149067.4,2023,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2645519.0,1149122.7,2023,unclear small,0.02,0.15,0.7,"blue-grey .7 x .4 m on debris-covered ice, 2023 only: puddle, bare ice or lost gear"
+2645840.3,1149141.1,2023,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2646574.5,1149364.3,2023,natural,0.0,0.0,1.08,"stone, crevasse edge or colour fringe"
+2647010.5,1149823.0,2023,natural,0.0,0.0,1.35,"stone, crevasse edge or colour fringe"
+2647057.6,1149699.1,2023,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2647157.4,1149714.6,2023,paint most likely,0.0,0.02,0.4,two red spots beside a boulder near the Konkordia hut
+2647165.9,1149735.5,2023,paint most likely,0.0,0.02,0.4,red spot beside a boulder near the Konkordia hut
+2647260.2,1149769.8,2023,"paint, there in 2020",0.0,0.0,0.7,bright red paint mark near the Konkordia hut
+2647261.1,1149757.0,2023,"paint, there in 2020",0.0,0.0,0.5,bright red paint mark near the Konkordia hut
+2649017.5,1149966.8,2023,stone most likely,0.02,0.02,1.4,"violet-blue + red-brown bar 1.4 x .4 m on steep snow, 2023; blue end WNW like the shadows of its neighbours: stone with shadow"
+2650056.1,1149658.6,2023,fixed,0.0,0.0,0.8,"rust streak, same since 2017"
+2650896.7,1149380.3,2023,natural,0.0,0.0,0.85,"stone, crevasse edge or colour fringe"
+2652523.4,1149171.9,2023,natural,0.0,0.0,1.28,"stone, crevasse edge or colour fringe"
+2654480.6,1149479.0,2023,water,0.0,0.01,0.5,round blue spot in smooth ice: water hole
+2656203.4,1149214.2,2023,natural,0.0,0.0,0.71,"stone, crevasse edge or colour fringe"
+2723906.1,1149340.7,2025,ice or foam,0.0,0.01,0.8,pale thing on a lake
+2724909.8,1149081.1,2025,natural,0.0,0.0,1.75,"stone, crevasse edge or colour fringe"
+2724931.0,1149065.5,2025,natural,0.0,0.0,1.7,"stone, crevasse edge or colour fringe"
+2724943.0,1149063.6,2025,natural,0.0,0.0,2.0,"stone, crevasse edge or colour fringe"
+2724967.4,1149044.3,2025,natural,0.0,0.0,1.77,"stone, crevasse edge or colour fringe"
+2724972.7,1149040.6,2025,natural,0.0,0.0,2.4,"stone, crevasse edge or colour fringe"
+2624915.1,1150396.7,2024,natural,0.0,0.0,0.71,"stone, plant, fixed over the years or colour fringe"
+2625215.3,1150218.6,2024,living,0.005,0.01,1.64,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625538.4,1150863.1,2024,living,0.005,0.01,0.57,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625539.0,1150858.3,2024,living,0.005,0.01,0.67,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625566.3,1150977.9,2024,living,0.005,0.01,1.86,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625582.5,1150856.6,2024,living,0.005,0.01,1.39,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625590.3,1150816.6,2024,living,0.005,0.01,1.14,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625591.4,1150861.1,2024,living,0.005,0.01,1.84,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625592.8,1150986.6,2024,living,0.005,0.01,2.34,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625598.2,1150859.0,2024,living,0.005,0.01,2.86,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625648.4,1150971.4,2024,living,0.005,0.01,1.27,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file (yellow strip near a helipad)"
+2625682.5,1150476.6,2024,living,0.005,0.01,1.14,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625683.4,1150481.5,2024,living,0.005,0.01,0.94,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625683.6,1150473.0,2024,living,0.005,0.01,1.88,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625695.1,1150333.5,2024,living,0.005,0.01,1.78,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625695.7,1150343.4,2024,living,0.005,0.01,1.98,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file"
+2625836.6,1150601.3,2024,living,0.005,0.01,1.0,"living hikers near the Bluemlisalp hut and glacier, clear shadow or group in single file (vivid red cloth, sitting)"
+2627324.5,1151722.8,2024,living,0.005,0.01,1.58,two living walkers on the path to the Gspaltenhorn hut
+2627524.1,1151529.8,2024,unclear small,0.01,0.05,1.06,"green .7 m on gravel, 2024 only: plant tuft or green cloth"
+2627708.6,1151423.7,2024,natural,0.0,0.0,0.64,"stone, plant, fixed over the years or colour fringe"
+2627836.7,1150887.5,2024,natural,0.0,0.0,0.64,"stone, plant, fixed over the years or colour fringe"
+2630927.8,1150765.9,2024,natural,0.0,0.01,0.28,white vein with pink dot
+2636712.2,1150741.4,2024,natural,0.0,0.0,0.64,"stone, plant, fixed over the years or colour fringe"
+2639076.9,1150903.8,2023+2024,natural,0.0,0.0,0.71,"stone, plant, fixed over the years or colour fringe"
+2639667.4,1150145.3,2023,crevasse or stone,0.0,0.01,1.78,"dark irregular 1.3 x .5 m on snow, hole or stone"
+2640242.3,1150811.8,2023,crevasse,0.0,0.01,2.08,dark bar at the end of a crevasse
+2640772.6,1150921.9,2023,crevasse,0.0,0.01,2.44,hole with dirt
+2644164.8,1150249.8,2023,natural,0.0,0.0,1.53,"stone, plant, fixed over the years or colour fringe"
+2645535.5,1150126.5,2023,stone,0.0,0.01,2.55,orange-red side of a pale boulder on the medial moraine; red only 1.2 times green = rust
+2647072.2,1150093.3,2023,equipment,0.0,0.01,0.71,red .5 m on rock 105 m west of the Konkordia hut = mark or stairs
+2647122.9,1150085.3,2023,equipment,0.0,0.01,0.71,red 3.5 m bar 53 m west of the Konkordia hut = hut equipment
+2647124.2,1150081.3,2023,equipment,0.0,0.01,0.71,same red bar
+2649228.1,1150623.0,2023,natural,0.0,0.0,1.0,"stone, plant, fixed over the years or colour fringe"
+2649241.5,1150617.7,2023,natural,0.0,0.0,0.57,"stone, plant, fixed over the years or colour fringe"
+2649427.5,1150857.2,2023,natural,0.0,0.0,0.64,"stone, plant, fixed over the years or colour fringe"
+2649620.3,1150235.5,2023,snow in shade,0.0,0.01,0.71,blue .7 m with white rim = snow rest in a hollow
+2649966.6,1150192.0,2023,crevasse,0.0,0.01,2.19,green + dark hole = crevasse opening
+2650152.0,1150396.0,2023,crevasse,0.0,0.01,1.58,dark bar at the end of a crevasse
+2654456.6,1150919.4,2023,natural,0.0,0.0,1.13,"stone, plant, fixed over the years or colour fringe"
+2654630.2,1150051.4,2023,stone,0.0,0.01,0.71,small pinkish stone beside a square boulder; red 1.18 times green
+2654669.1,1150365.5,2023,natural,0.0,0.0,2.14,"stone, plant, fixed over the years or colour fringe"
+2657355.9,1150433.9,2023,snow in shade,0.0,0.01,0.71,"blue .5 m between rocks, 3,216 m; same hue as the snow in shade around it"
+2658181.3,1150305.9,2023,natural,0.0,0.0,0.71,"stone, plant, fixed over the years or colour fringe"
+2722562.7,1150341.5,2025,natural,0.0,0.0,2.4,"stone, plant, fixed over the years or colour fringe"
+2722614.7,1150941.0,2025,natural,0.0,0.0,2.55,"stone, plant, fixed over the years or colour fringe"
+2723876.9,1150073.7,2025,natural,0.0,0.0,0.22,"stone, plant, fixed over the years or colour fringe"
+2723932.2,1150105.4,2025,natural,0.0,0.0,0.71,"stone, plant, fixed over the years or colour fringe"
+2724004.7,1149547.0,2025,natural,0.0,0.0,1.35,"stone, plant, fixed over the years or colour fringe"
+2724192.2,1149467.7,2025,natural,0.0,0.0,0.71,"stone, plant, fixed over the years or colour fringe"
+2724980.2,1149996.9,2025,natural,0.0,0.0,0.71,"stone, plant, fixed over the years or colour fringe"
+2725031.5,1149007.8,2025,natural,0.0,0.0,1.0,"stone, plant, fixed over the years or colour fringe"
+2725034.6,1149037.5,2025,natural,0.0,0.0,2.08,"stone, plant, fixed over the years or colour fringe"
+2725071.5,1149081.7,2025,natural,0.0,0.0,1.64,"stone, plant, fixed over the years or colour fringe"
+2725097.1,1149122.2,2025,natural,0.0,0.0,2.62,"stone, plant, fixed over the years or colour fringe"
+2729598.6,1149948.9,2025,natural,0.0,0.0,0.71,"stone, plant, fixed over the years or colour fringe"
+2763426.7,1150539.0,2025,natural,0.0,0.0,0.64,"stone, plant, fixed over the years or colour fringe"
+2763505.5,1149912.2,2025,natural,0.0,0.0,0.71,"stone, plant, fixed over the years or colour fringe"
+2637227.8,1151217.4,2024,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2637855.0,1153823.4,2024,natural,0.0,0.0,0.85,"stone, water hole, shade, fixed over the years or colour fringe"
+2638983.0,1151985.0,2024,natural,0.0,0.0,1.91,"stone, water hole, shade, fixed over the years or colour fringe"
+2639752.3,1151240.2,2024,natural,0.0,0.0,0.36,"stone, water hole, shade, fixed over the years or colour fringe"
+2639781.7,1153830.2,2024,natural,0.0,0.0,1.08,"stone, water hole, shade, fixed over the years or colour fringe"
+2639867.1,1152963.7,2024+2023,natural,0.01,0.01,1.03,faint reddish-brown smudge 1 x .5 m on dirty snow
+2640537.3,1153708.9,2023,living,0.005,0.01,3.42,two walkers on the trodden snow path near the Jungfraujoch
+2640658.1,1151195.4,2023,crevasse,0.01,0.01,1.92,"grey bar 1.3 x .35 m on firn, same grey and direction as the crevasses near by"
+2640773.5,1152923.9,2024+2023,crevasse,0.01,0.01,2.55,bar in line with other openings
+2641530.6,1153807.0,2023,climber or gear,0.02,0.15,0.36,"vivid red .45 x .35 m on the rock spur of the normal Jungfrau route (3,411 m), new in 2023: climber or lost gear"
+2641626.6,1152569.9,2023,natural,0.0,0.0,0.42,"stone, water hole, shade, fixed over the years or colour fringe"
+2641854.3,1153924.5,2023,natural,0.0,0.0,0.86,"stone, water hole, shade, fixed over the years or colour fringe"
+2642226.2,1152606.6,2023,natural,0.0,0.0,2.5,"stone, water hole, shade, fixed over the years or colour fringe"
+2643660.7,1153724.1,2023,natural,0.0,0.0,0.42,"stone, water hole, shade, fixed over the years or colour fringe"
+2643771.8,1152121.0,2023,natural,0.0,0.0,1.13,"stone, water hole, shade, fixed over the years or colour fringe"
+2644003.3,1151743.0,2023,stone,0.0,0.01,0.71,pale orange stone .5 m and a water hole
+2644134.6,1153200.2,2023,natural,0.0,0.0,1.08,"stone, water hole, shade, fixed over the years or colour fringe"
+2644216.3,1151796.1,2023,natural,0.0,0.0,1.62,"stone, water hole, shade, fixed over the years or colour fringe"
+2644359.4,1151329.9,2023,natural,0.0,0.0,1.84,"stone, water hole, shade, fixed over the years or colour fringe"
+2644663.7,1152412.1,2023,unclear small,0.01,0.05,0.5,blue-white and dark-red dot .4 m on debris
+2645427.3,1151869.3,2023,living,0.005,0.01,1.75,two hikers beside the Jungfraufirn moraine
+2645850.2,1152190.7,2023,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2647102.2,1152277.0,2023,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2648003.4,1152175.8,2023,stone,0.01,0.01,1.7,"greenish-grey bar 1.1 m, stone field from the rock wall 10-30 m away"
+2648011.1,1152204.9,2023,stone,0.0,0.0,1.77,group of stones on snow
+2648014.7,1152206.6,2023,stone,0.0,0.0,1.77,group of stones on snow
+2648164.3,1151840.5,2023,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2648796.3,1153049.9,2023,natural,0.0,0.0,1.03,"stone, water hole, shade, fixed over the years or colour fringe"
+2649911.1,1151689.1,2023,living,0.005,0.01,0.42,rope team of three below the Gruenhornluecke
+2649924.4,1151688.6,2023,living,0.005,0.01,1.46,same rope team
+2649928.4,1151689.2,2023,living,0.005,0.01,1.88,same rope team
+2650878.6,1153914.1,2023,natural,0.0,0.0,0.45,"stone, water hole, shade, fixed over the years or colour fringe"
+2651218.6,1153922.2,2023,natural,0.0,0.0,0.28,"stone, water hole, shade, fixed over the years or colour fringe"
+2651326.6,1151031.1,2023,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2651489.4,1151244.8,2023,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2654991.4,1151265.4,2023,natural,0.0,0.0,1.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2678501.0,1152874.7,2023,fixed,0.0,0.0,0.98,same red spot 2018-2023
+2679164.0,1153040.6,2025+2023,natural,0.0,0.0,0.5,"stone, water hole, shade, fixed over the years or colour fringe"
+2721421.5,1151856.6,2025,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2721942.9,1151975.4,2025,living,0.005,0.01,2.73,"walker on snow with foot trail, Grauhorngletscher"
+2721976.2,1151697.4,2025,stone,0.01,0.02,1.06,small stone with shadow to the NNE
+2722427.0,1151160.3,2025,natural,0.0,0.0,1.7,"stone, water hole, shade, fixed over the years or colour fringe"
+2723415.4,1152409.3,2025,fixed,0.0,0.0,0.71,"red dot at the same place 2019, 2022, 2025: rust or paint"
+2724674.9,1152558.1,2025,natural,0.0,0.0,2.92,"stone, water hole, shade, fixed over the years or colour fringe"
+2724926.2,1153922.5,2025,natural,0.0,0.0,2.14,"same shape green in 2022, dark red in 2025: pool or plant patch"
+2742423.0,1152106.3,2025,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2748207.0,1152906.2,2025,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2748234.9,1152544.2,2025,natural,0.0,0.0,0.71,"stone, water hole, shade, fixed over the years or colour fringe"
+2748351.7,1152942.6,2025,natural,0.0,0.0,2.97,"stone, water hole, shade, fixed over the years or colour fringe"
+2748379.4,1152793.5,2025,natural,0.0,0.0,1.75,"stone, water hole, shade, fixed over the years or colour fringe"
+2748989.8,1152819.0,2025,natural,0.0,0.0,1.42,"stone, water hole, shade, fixed over the years or colour fringe"
+2773728.4,1153886.2,2025,natural,0.0,0.0,2.19,"stone, water hole, shade, fixed over the years or colour fringe"
+2639212.2,1155112.9,2024,natural,0.0,0.0,2.11,"stone, crevasse, water, plants, shade or fixed over the years"
+2639453.8,1154070.8,2024,natural,0.0,0.0,1.72,"stone, crevasse, water, plants, shade or fixed over the years"
+2639542.9,1154273.0,2024,climber or gear,0.03,0.15,0.71,"vivid red .6 m with dark blue, white and yellow spots within 1 m, on the crest of the Silbergraetli (Jungfrau, 3,752 m), 2024 only (snow in 2021/2018): climber or climbing gear"
+2640189.8,1154900.5,2023+2024,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2640365.8,1154906.7,2023+2024,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2640560.6,1155313.0,2024,natural,0.0,0.0,0.78,"stone, crevasse, water, plants, shade or fixed over the years"
+2641112.6,1155467.9,2023+2024,shade,0.005,0.0,0.57,dark spot in shade under a cornice
+2641544.2,1155189.4,2023,natural,0.0,0.0,1.36,"stone, crevasse, water, plants, shade or fixed over the years"
+2641551.5,1155193.5,2023,natural,0.0,0.0,1.41,"stone, crevasse, water, plants, shade or fixed over the years"
+2641749.2,1154998.1,2023,dirt or rubbish,0.01,0.03,2.16,"brown 1.4 x .9 m below the Jungfraujoch buildings, colour like the dirt patches around"
+2642213.8,1155624.7,2023,stone,0.01,0.01,2.39,"reddish-brown 1.3 x .5 m + .3 m stone, colour like the rock above"
+2643288.0,1155752.9,2023,living,0.005,0.02,1.92,"dark violet bar + brown dot beside the walking path to the Moenchsjoch hut: person with shadow, pack"
+2643866.1,1155535.8,2023,natural,0.0,0.0,0.78,"stone, crevasse, water, plants, shade or fixed over the years"
+2643883.3,1154153.4,2023,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2644201.8,1155877.1,2023,rock,0.005,0.0,1.84,bar parallel to the rock ribs
+2644427.0,1155223.8,2023,stone,0.01,0.01,2.01,brown 1.6 m in two parts below the Trugberg
+2644529.4,1154602.6,2023,natural,0.0,0.0,1.36,"stone, crevasse, water, plants, shade or fixed over the years"
+2644592.9,1155034.3,2023,crevasse,0.005,0.0,2.19,bar in line with crevasse openings in shade
+2644844.6,1155142.3,2023,crevasse,0.005,0.0,1.56,"bar with bright rim, second one 8 m N"
+2644879.7,1154072.2,2023,crevasse,0.005,0.0,1.72,dark hole at the end of a crack
+2646941.5,1155716.6,2023,dust window,0.015,0.01,2.16,"brown 1.6 x .5 m with a side arm, Ewigschneefeld 3,562 m, colour like the dust patches around"
+2647319.2,1155415.1,2023,natural,0.0,0.0,1.35,"stone, crevasse, water, plants, shade or fixed over the years"
+2647619.9,1155510.6,2023,crevasse,0.01,0.01,1.72,"grey-brown bar 1.3 x .4 m on firn, 3,780 m"
+2647709.1,1154521.8,2023,natural,0.0,0.0,2.33,"stone, crevasse, water, plants, shade or fixed over the years"
+2647937.4,1154774.6,2023,stone,0.01,0.01,1.56,"two-lobed grey-brown .9 x .4 m, 3,597 m"
+2652109.8,1155009.4,2023,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2652535.4,1154489.4,2023,living,0.005,0.01,0.71,"red + dark person at the Hugisattel (4,089 m), foot trail beside it"
+2653373.9,1155461.8,2023,crevasse,0.005,0.0,1.94,one of a row of openings
+2675446.6,1155639.0,2025,natural,0.0,0.0,1.7,"stone, crevasse, water, plants, shade or fixed over the years"
+2675533.8,1155798.6,2025,natural,0.0,0.0,2.16,"stone, crevasse, water, plants, shade or fixed over the years"
+2675582.0,1155894.7,2025,natural,0.0,0.0,1.75,"stone, crevasse, water, plants, shade or fixed over the years"
+2675622.6,1155841.7,2025,natural,0.0,0.0,2.06,"stone, crevasse, water, plants, shade or fixed over the years"
+2675640.2,1155726.1,2025,natural,0.0,0.0,1.78,"stone, crevasse, water, plants, shade or fixed over the years"
+2676493.8,1155090.2,2025,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2677189.0,1155138.6,2025,natural,0.0,0.0,1.9,"stone, crevasse, water, plants, shade or fixed over the years"
+2679684.2,1154375.7,2025,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2679688.9,1154485.2,2025,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2724347.8,1154376.6,2025,natural,0.0,0.0,0.64,"stone, crevasse, water, plants, shade or fixed over the years"
+2724375.3,1154346.2,2025,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2730063.4,1155121.0,2025,natural,0.0,0.0,0.5,"stone, crevasse, water, plants, shade or fixed over the years"
+2731857.0,1155857.9,2025,natural,0.0,0.0,0.36,"stone, crevasse, water, plants, shade or fixed over the years"
+2756052.3,1155936.6,2025,natural,0.0,0.0,2.22,"stone, crevasse, water, plants, shade or fixed over the years"
+2773588.7,1154872.2,2025,stone,0.005,0.0,2.13,block with triangular shadow
+2775513.5,1154044.5,2025,natural,0.0,0.0,0.71,"stone, crevasse, water, plants, shade or fixed over the years"
+2640367.9,1156125.3,2024,stone,0.01,0.03,0.71,R/G 1.25
+2642294.2,1156446.2,2024,stone,0.01,0.02,1.77,
+2642580.7,1156280.9,2024,living,0.002,0.002,0.98,"climbers on the Moench / Moenchsjoch, 2024"
+2642582.2,1156283.9,2024,living,0.002,0.002,0.71,"climbers on the Moench / Moenchsjoch, 2024"
+2642856.3,1158327.1,2024,noise,0.005,0.01,0.71,
+2642913.5,1156481.0,2024,living,0.002,0.002,1.13,"climbers on the Moench / Moenchsjoch, 2024"
+2642937.8,1156470.6,2024,living,0.002,0.002,2.02,"climbers on the Moench / Moenchsjoch, 2024"
+2642946.2,1156467.3,2024,living,0.002,0.002,2.62,"climbers on the Moench / Moenchsjoch, 2024"
+2642949.7,1156466.2,2024,living,0.002,0.002,1.91,"climbers on the Moench / Moenchsjoch, 2024"
+2643019.7,1159347.4,2024,other man-made,0.01,0.08,0.64,"vivid blue .8 x .5 m in shade at the foot of the Eiger north face (2,358 m), same place already 2018 (5 sigma), perhaps 2015: stuck gear or plastic; on 2026 single photos 20260724_023_110550_487..489"
+2643043.4,1156585.8,2024,stone,0.01,0.01,1.92,"dark lumps on snow N of the Moench summit, rocks 30 m NE"
+2643048.3,1156597.5,2024,stone,0.01,0.01,1.94,"dark lumps on snow N of the Moench summit, rocks 30 m NE"
+2643096.2,1156386.2,2024,living,0.002,0.002,1.0,"climbers on the Moench / Moenchsjoch, 2024"
+2643108.2,1156367.0,2024,living,0.002,0.002,0.71,"climbers on the Moench / Moenchsjoch, 2024"
+2643120.5,1156328.6,2024,living,0.002,0.002,0.57,"climbers on the Moench / Moenchsjoch, 2024"
+2643182.1,1156252.2,2024,living,0.002,0.002,0.36,"climbers on the Moench / Moenchsjoch, 2024"
+2643272.4,1156981.8,2024,living,0.002,0.002,2.25,"climbers on the Moench / Moenchsjoch, 2024"
+2643312.1,1156101.5,2024+2023,gear/stone,0.01,0.03,1.86,160 m from the hut
+2643378.4,1156826.7,2024,living,0.002,0.002,1.92,"climbers on the Moench / Moenchsjoch, 2024"
+2643425.7,1158299.4,2024,living,0.005,0.01,0.72,climber on the ridge Eiger - Moench
+2643449.0,1156006.3,2024+2023,living,0.001,0.002,2.22,"people, hut and machine at the Moenchsjoch hut"
+2643456.1,1156021.4,2024+2023,living,0.001,0.002,3.0,"people, hut and machine at the Moenchsjoch hut"
+2643468.1,1156085.4,2024+2023,living,0.001,0.002,0.71,"people, hut and machine at the Moenchsjoch hut"
+2643472.3,1156035.8,2024+2023,living,0.001,0.002,2.73,"people, hut and machine at the Moenchsjoch hut"
+2643473.8,1156077.1,2024+2023,living,0.001,0.002,0.71,"people, hut and machine at the Moenchsjoch hut"
+2643474.7,1156087.2,2024+2023,living,0.001,0.002,0.71,"people, hut and machine at the Moenchsjoch hut"
+2643497.6,1156112.8,2024+2023,living,0.001,0.002,0.57,"people, hut and machine at the Moenchsjoch hut"
+2643513.5,1156084.2,2024+2023,living,0.001,0.002,1.58,"people, hut and machine at the Moenchsjoch hut"
+2643531.3,1158271.1,2024,stone/dirt,0.005,0.005,2.44,
+2643543.7,1158327.6,2024,stone/dirt,0.005,0.005,1.44,
+2643551.8,1156101.9,2024+2023,living,0.001,0.002,1.75,"people, hut and machine at the Moenchsjoch hut"
+2643568.3,1158297.1,2024,living,0.01,0.01,2.33,"dark bar 2.3 m with reddish end, shadow to 313 deg: climber near the Eigerjoch"
+2643639.0,1158781.0,2024,living,0.005,0.01,0.71,climber on the ridge Eiger - Moench
+2643663.9,1156716.9,2024,living,0.002,0.002,1.14,"climbers on the Moench / Moenchsjoch, 2024"
+2643686.8,1156684.5,2024,living,0.002,0.002,1.2,"climbers on the Moench / Moenchsjoch, 2024"
+2643697.3,1156725.3,2024,stone/dirt,0.005,0.005,3.04,
+2644569.5,1157685.7,2024,natural,0.005,0.005,0.64,
+2646071.0,1156062.5,2023,dust window/stone,0.015,0.01,2.08,colour in the middle of the dark things around
+2651184.2,1159820.9,2024,noise,0.005,0.01,0.71,
+2651695.8,1158583.4,2024,living/gear,0.01,0.04,0.86,"orange .65 x .85, lime green .5, brown-red 1.5 m patch, 1-2 m from the footpath on the Gaagg (3,167 m, way to the Schreckhorn), 2024 only: resting or camping party; on 2026 single photos 20260903_025_101436_460..467"
+2651914.9,1159163.4,2024,stone/dirt,0.01,0.03,0.72,R/G 1.14 on ice
+2652066.3,1159649.0,2024,natural,0.002,0.002,0.71,"same place in older photos (rust, mark)"
+2652094.7,1159685.4,2024,natural,0.002,0.002,1.86,"same place in older photos (rust, mark)"
+2652217.1,1157429.8,2023,stone,0.01,0.01,1.53,
+2652732.0,1156605.1,2023,dust window/stone,0.015,0.01,1.77,colour in the middle of the dark things around
+2652765.4,1157969.3,2023+2024,natural,0.005,0.005,1.91,
+2652775.0,1158453.4,2024,natural,0.01,0.03,0.5,weak blue .35 x .7 m in dirty firn: hole
+2652798.5,1158373.4,2024,stone,0.01,0.01,1.5,
+2652811.0,1158415.9,2024,stone,0.01,0.01,1.17,
+2654292.7,1158693.6,2023,natural,0.005,0.005,1.06,
+2654294.3,1158010.2,2023,dust window/stone,0.015,0.01,1.77,colour in the middle of the dark things around
+2654419.7,1158700.4,2023,natural,0.005,0.005,0.85,
+2654459.3,1158047.4,2023,natural,0.002,0.002,0.71,"same place in older photos (rust, mark)"
+2654486.5,1158622.4,2023,natural,0.005,0.005,1.06,
+2654530.7,1158628.2,2023,natural,0.005,0.005,1.06,
+2654571.5,1158618.6,2023,natural,0.005,0.005,1.06,
+2654748.6,1158601.8,2023,stone,0.01,0.01,1.25,
+2654935.0,1157045.6,2023,unclear,0.015,0.05,1.08,"red-violet .8 x .4 m on a snow patch 2023, R/G 1.16"
+2655204.3,1158041.4,2023,natural,0.002,0.002,1.43,"same place in older photos (rust, mark)"
+2657443.0,1159437.7,2023,natural,0.005,0.005,0.64,
+2660001.8,1159820.2,2023,stone,0.01,0.01,1.64,
+2676069.8,1156065.3,2025,natural,0.002,0.002,0.57,"same place in older photos (rust, mark)"
+2708661.8,1158697.4,2025,natural,0.002,0.002,1.14,"same place in older photos (rust, mark)"
+2772519.8,1157488.2,2025,natural,0.005,0.005,2.48,
+2773343.4,1156360.3,2025,natural,0.005,0.005,0.28,
+2773604.3,1156595.5,2025,natural,0.005,0.005,0.71,
+2773641.8,1155247.1,2025,natural,0.005,0.005,2.08,
+2773643.5,1155179.1,2025,natural,0.005,0.005,2.58,
+2773731.3,1155259.9,2025,natural,0.005,0.005,2.47,
+2773778.7,1155014.7,2025,natural,0.005,0.005,0.71,
+2774119.4,1155840.5,2025,natural,0.002,0.002,0.64,"same place in older photos (rust, mark)"
+2774488.9,1155508.3,2025,natural,0.002,0.002,0.64,"same place in older photos (rust, mark)"
+2775068.2,1157100.7,2025,shade/ice,0.01,0.03,1.06,
+2780867.8,1156003.4,2025,natural,0.005,0.005,0.71,
+2651888.3,1164587.7,2024,stone/dirt,0.01,0.01,2.41,
+2652263.0,1164498.2,2024,stone/dirt,0.01,0.01,2.0,
+2653510.5,1162991.0,2024,stone/dirt,0.01,0.01,1.98,
+2656329.8,1161003.3,2024+2023,stone,0.015,0.01,1.39,"dark violet-brown shapes among fallen stones, Grienbaergligletscher, R/G 1.05"
+2656330.7,1160997.1,2023+2024,stone,0.015,0.01,2.25,"dark violet-brown shapes among fallen stones, Grienbaergligletscher, R/G 1.05"
+2656408.6,1163629.0,2024,natural,0.005,0.005,0.85,
+2656447.1,1161074.2,2024+2023,stone,0.015,0.01,1.56,"dark violet-brown shapes among fallen stones, Grienbaergligletscher, R/G 1.05"
+2656688.5,1160339.0,2023,natural,0.005,0.005,0.78,
+2657154.9,1164290.3,2024,other man-made,0.015,0.15,1.13,"vivid green smooth flat oval .75 x .55 m on bare rock, 3,112 m, Chammligrat near the Hangendgletscherhorn, 2024 only, nothing like it within 140 m, no shadow; 2026 single photos 20260903_025_101436_507/508_41219"
+2657696.2,1160416.6,2023,natural,0.005,0.005,2.51,
+2658144.6,1162493.4,2024,natural,0.005,0.005,0.71,
+2658283.7,1160871.4,2023+2024,natural,0.005,0.005,1.08,
+2658515.5,1160640.4,2023,natural,0.005,0.005,2.28,
+2658639.8,1160346.6,2023,natural,0.005,0.005,2.02,
+2658952.6,1160232.9,2023,natural,0.005,0.005,3.12,
+2660237.8,1159892.7,2023,natural,0.005,0.005,1.98,
+2660385.3,1159739.5,2023,natural,0.005,0.005,2.36,
+2660488.7,1159877.5,2023,natural,0.005,0.005,1.53,
+2662103.2,1159444.2,2023,natural,0.005,0.005,1.98,
+2662178.2,1159518.9,2023,natural,0.005,0.005,1.2,
+2662657.7,1159479.1,2023,natural,0.005,0.005,2.11,
+2663443.0,1161187.4,2023,natural,0.005,0.005,0.32,
+2669693.9,1164841.9,2024,natural,0.005,0.005,0.85,
+2670432.2,1161595.8,2023,natural,0.005,0.005,0.72,
+2670594.7,1161601.1,2023,natural,0.005,0.005,1.3,
+2670640.6,1161543.9,2023,natural,0.005,0.005,2.14,
+2670904.5,1162373.0,2023,natural,0.005,0.005,2.27,
+2670915.2,1162445.5,2023,natural,0.005,0.005,2.27,
+2670922.8,1162469.0,2023,natural,0.005,0.005,2.02,
+2670963.4,1162526.6,2023,natural,0.005,0.005,2.92,
+2670981.7,1162525.5,2023,natural,0.005,0.005,2.56,
+2674169.8,1162058.4,2025+2023,unclear,0.01,0.08,2.0,"red .6 x .25 m in a rock crack, 3,013 m W of the Galenstock, 2025 only (2023 tile = same picture)"
+2674494.6,1161951.4,2025,natural,0.005,0.005,0.64,
+2674789.8,1160742.7,2025,living,0.003,0.01,2.33,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2674878.4,1162211.4,2025,living/gear,0.01,0.06,3.36,"single vivid colour in climbing ground, 2025 only"
+2674958.5,1162744.5,2025,living,0.003,0.01,2.92,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2675076.5,1161791.0,2025,fixed,0.001,0.001,0.86,same place since 2018
+2675164.3,1161357.9,2025,living,0.003,0.01,0.71,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2675196.3,1161338.9,2025,living,0.003,0.01,1.25,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2675203.0,1161319.1,2025,living,0.003,0.01,1.36,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2675225.4,1163777.0,2025,natural,0.005,0.005,2.02,
+2675306.2,1161270.3,2025,living,0.003,0.01,2.05,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2675355.0,1160909.3,2025,natural,0.005,0.005,1.75,
+2675363.0,1160903.8,2025,natural,0.005,0.005,1.61,
+2675437.5,1161310.3,2025,living,0.003,0.01,1.28,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2675466.3,1162209.4,2025,natural,0.005,0.005,1.17,
+2675645.4,1161766.2,2025,living,0.003,0.01,1.49,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2675654.1,1162432.4,2025,living/gear,0.01,0.06,0.58,"single vivid colour in climbing ground, 2025 only"
+2675791.4,1163189.4,2025,living/gear,0.01,0.06,1.12,"single vivid colour in climbing ground, 2025 only"
+2675836.2,1162870.1,2025,natural,0.005,0.005,0.71,
+2676278.7,1163341.0,2025,unclear,0.01,0.12,0.71,"yellow round .8 m beside a boulder, Tiefengletscher, 2,914 m, 2025 only"
+2676462.2,1163035.3,2025,living,0.003,0.01,2.55,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2676527.1,1162883.9,2025,living,0.003,0.01,1.91,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2676608.1,1162136.6,2025,fixed,0.001,0.001,0.71,same place since 2018
+2676611.8,1162869.4,2025,natural,0.005,0.005,1.17,
+2676836.6,1162273.3,2025,living/gear,0.01,0.06,1.58,"single vivid colour in climbing ground, 2025 only"
+2677083.7,1163554.9,2025,living,0.003,0.01,1.08,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2677141.8,1162417.7,2025,natural,0.005,0.005,1.06,
+2677163.0,1163617.8,2025,living,0.003,0.01,0.71,"climbers/walkers Galenstock - Bielenhorn - Sidelen - Albert Heim area, 2025"
+2688935.3,1161570.2,2025,fixed,0.001,0.001,0.42,same place since 2018
+2689087.7,1161765.4,2025,fixed,0.001,0.001,1.5,same place since 2018
+2689172.7,1161660.4,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689174.3,1161511.0,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689197.5,1161625.1,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689200.1,1161538.2,2025,ski area,0.002,0.02,1.98,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689201.1,1161599.4,2025,ski area,0.002,0.02,2.5,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689201.4,1161612.7,2025,ski area,0.002,0.02,2.69,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689209.1,1161492.1,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689211.1,1161437.7,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689222.9,1161721.9,2025,ski area,0.002,0.02,2.62,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689232.8,1161393.3,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689236.9,1161519.8,2025,ski area,0.002,0.02,0.22,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689251.4,1161437.0,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689273.4,1161743.3,2025,ski area,0.002,0.02,2.33,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689276.6,1161470.5,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689318.9,1161514.2,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689636.2,1162552.2,2025,stone/ski area,0.002,0.01,2.08,orange-red bars in debris below the Gemsstock
+2689645.7,1162552.6,2025,stone/ski area,0.002,0.01,1.14,orange-red bars in debris below the Gemsstock
+2689660.7,1162457.0,2025,stone/ski area,0.002,0.01,0.71,orange-red bars in debris below the Gemsstock
+2689669.8,1162445.0,2025,stone/ski area,0.002,0.01,0.71,orange-red bars in debris below the Gemsstock
+2689720.2,1162416.1,2025,stone/ski area,0.002,0.01,0.71,orange-red bars in debris below the Gemsstock
+2689720.6,1161875.0,2025,ski area,0.002,0.02,0.71,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689737.6,1161855.2,2025,ski area,0.002,0.02,0.42,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689750.7,1162486.2,2025,stone/ski area,0.002,0.01,2.88,orange-red bars in debris below the Gemsstock
+2689768.6,1162085.4,2025,ski area,0.002,0.02,1.34,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689845.7,1161903.9,2025,ski area,0.002,0.02,2.33,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689852.6,1161904.0,2025,ski area,0.002,0.02,1.97,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689862.7,1162103.9,2025,ski area,0.002,0.02,1.14,"red poles, boards, white ball beside the service road, St. Annafirn/Gemsstock, 2025"
+2689909.4,1162374.3,2025,stone/ski area,0.002,0.01,0.71,orange-red bars in debris below the Gemsstock
+2689929.1,1162311.5,2025,stone/ski area,0.002,0.01,0.28,orange-red bars in debris below the Gemsstock
+2689929.4,1162273.1,2025,stone/ski area,0.002,0.01,0.71,orange-red bars in debris below the Gemsstock
+2689935.8,1162370.6,2025,stone/ski area,0.002,0.01,1.17,orange-red bars in debris below the Gemsstock
+2689937.7,1162373.0,2025,stone/ski area,0.002,0.01,0.71,orange-red bars in debris below the Gemsstock
+2690000.7,1162368.5,2025,stone/ski area,0.002,0.01,0.71,orange-red bars in debris below the Gemsstock
+2696600.9,1160570.2,2025,other man-made,0.02,0.4,1.89,"known: Maighels blue thing, same 2025 photo"
+2698539.5,1159265.3,2025,natural,0.005,0.005,0.71,
+2703616.6,1163752.2,2025,natural,0.005,0.005,0.71,
+2709754.1,1159198.6,2025,other man-made,0.02,0.15,0.71,"vivid red .5 m in shade on rock, 2,663 m, Glatscher dallas Tuors (Val Medel), 2025 only; no 2026 photo"
+2648817.1,1171066.2,2024,stone/dirt/plant,0.004,0.01,0.71,
+2648981.0,1171033.0,2024,stone/dirt/plant,0.004,0.01,0.71,
+2656997.8,1168473.3,2024,plant/paint,0.0,0.0,1.14,"vivid green, same place 2018, 2021, 2024"
+2668688.4,1169787.8,2024,stone/dirt/plant,0.004,0.01,0.71,
+2669606.9,1168485.0,2024,stone/dirt/plant,0.004,0.01,0.85,
+2672543.0,1171473.4,2024,stone/dirt/plant,0.004,0.01,0.71,
+2672555.0,1171560.9,2024,stone/dirt/plant,0.004,0.01,0.42,
+2672801.5,1170456.4,2024+2025,stone/dirt/plant,0.004,0.01,1.56,
+2672807.8,1170254.1,2024+2025,stone/dirt/plant,0.004,0.01,0.57,
+2672857.4,1169166.6,2024+2025,stone/dirt/plant,0.004,0.01,0.71,
+2672861.5,1170765.0,2024+2025,stone/dirt/plant,0.004,0.01,1.2,
+2672871.9,1171782.6,2024+2025,stone/dirt/plant,0.004,0.01,0.92,
+2672888.6,1168246.6,2024+2025,stone/dirt/plant,0.004,0.01,2.56,
+2672911.8,1170543.0,2024+2025,stone/dirt/plant,0.004,0.01,1.48,
+2673291.3,1171027.9,2025,stone/dirt/plant,0.004,0.01,1.27,
+2673505.0,1169272.2,2025,stone/dirt/plant,0.004,0.01,0.71,
+2673549.0,1167720.2,2024,stone/dirt/plant,0.004,0.01,1.2,
+2673593.8,1167644.2,2024,stone/dirt/plant,0.004,0.01,0.5,
+2673611.5,1170715.5,2025,stone/dirt/plant,0.004,0.01,1.3,
+2673699.4,1172317.8,2024,living,0.0,0.0,1.89,"walker with long shadow, party of 2024"
+2673707.8,1167697.0,2024,stone/dirt/plant,0.004,0.01,1.86,
+2673708.9,1172305.7,2024,living,0.0,0.0,2.11,"walker with long shadow, same party"
+2673876.2,1171123.0,2025,stone/dirt/plant,0.004,0.01,1.41,
+2673969.9,1170667.2,2025,stone/dirt/plant,0.004,0.01,1.36,
+2674148.6,1167666.5,2025+2024,stone/dirt/plant,0.004,0.01,0.78,
+2674170.9,1169760.2,2025,stone/dirt/plant,0.004,0.01,0.71,
+2674364.2,1172496.0,2024,living,0.002,0.0,2.28,group of about six on snow 250 m from the hut
+2674366.9,1172494.6,2024,living,0.002,0.0,0.71,same group
+2674430.9,1168582.1,2025,stone/dirt/plant,0.004,0.01,1.41,
+2674546.6,1172714.3,2024,living/hut,0.003,0.02,1.14,magenta + dark things beside the path to the Trift hut 2024
+2674589.9,1172727.1,2024,other,0.002,0.02,0.57,yellow .5 m near the Trift hut
+2674605.5,1172769.9,2024,hut,0.0,0.0,0.71,red thing at the hut wall
+2674615.4,1172772.6,2024,hut,0.0,0.0,0.71,hut
+2674620.4,1172780.5,2024,hut,0.0,0.0,0.71,hut
+2674626.1,1172763.0,2024,hut/people,0.003,0.02,0.71,red with dark parts near the hut 2024
+2674638.9,1167669.9,2025,stone/dirt/plant,0.004,0.01,1.22,
+2674682.3,1171227.8,2025,stone/dirt/plant,0.004,0.01,1.25,
+2674954.7,1168421.8,2025,stone/dirt/plant,0.004,0.01,2.41,
+2674993.5,1170052.2,2025,stone/dirt/plant,0.004,0.01,0.92,
+2675203.0,1170782.6,2025,stone/dirt/plant,0.004,0.01,0.64,
+2675207.1,1169999.9,2025,stone/dirt/plant,0.004,0.01,0.86,
+2675230.8,1170803.8,2025,stone/dirt/plant,0.004,0.01,0.78,
+2675251.5,1165736.2,2025,stone/dirt/plant,0.004,0.01,0.36,
+2675333.1,1167083.7,2025,stone/dirt/plant,0.004,0.01,1.78,
+2675333.7,1166135.5,2025,stone/dirt/plant,0.004,0.01,0.57,
+2675658.3,1171046.6,2025,stone/dirt/plant,0.004,0.01,0.71,
+2675801.2,1164426.6,2025,stone/dirt/plant,0.004,0.01,1.3,
+2675851.8,1171485.4,2025,living,0.0,0.0,2.19,rope team of two on a snow track
+2675868.7,1166572.8,2025,stone/dirt/plant,0.004,0.01,0.28,
+2675958.2,1170992.1,2025,stone/dirt/plant,0.004,0.01,0.71,
+2676293.0,1166300.5,2025,stone/dirt/plant,0.004,0.01,0.71,
+2676533.8,1167008.6,2025,stone/dirt/plant,0.004,0.01,0.86,
+2676560.7,1171021.7,2025,stone/dirt/plant,0.004,0.01,0.82,
+2676587.8,1164506.3,2025,living,0.003,0.0,0.71,party of four or five at a rock step beside the Dammagletscher 2025
+2676588.6,1164512.1,2025,living,0.003,0.0,0.71,same party
+2676591.2,1164505.5,2025,living,0.003,0.0,0.71,same party
+2676747.8,1165209.3,2025,man-made,0.005,0.1,0.71,"yellow .7 m on rock beside the Dammagletscher 2025, 80 m from the installation"
+2676792.6,1165205.7,2025,man-made?,0.005,0.05,0.71,"blue .4 m at the tip of a shadow, 40 m from the installation"
+2676830.3,1170859.8,2025,stone/dirt/plant,0.004,0.01,1.92,
+2676832.5,1165224.7,2025,installation,0.0,0.0,0.94,"masts/boxes and orange-red paint on rock beside the Dammagletscher, new since 2021 = measuring station or landing place"
+2676832.9,1165222.9,2025,installation,0.0,0.0,0.71,same
+2676908.5,1164813.8,2025,stone/dirt/plant,0.004,0.01,1.14,
+2676991.1,1170807.4,2025,stone/dirt/plant,0.004,0.01,0.71,
+2677208.2,1170220.3,2025,stone/dirt/plant,0.004,0.01,0.71,
+2677511.4,1171818.3,2025,living,0.01,0.0,2.05,"two climbers side by side beside a snow crest, shadows WNW; same photo under 2024 and 2025"
+2677761.1,1164387.1,2025,camp,0.004,0.02,0.71,"camp between boulders at 2,613 m N of the Winterstock: red cloth 1.8 m, red mat, yellow mat, white tarp 4 x 2.5 m, green tent, blue bits within 15 m; 2025 only; no accident report found"
+2677762.2,1164380.5,2025,camp,0.004,0.02,0.71,same
+2677768.6,1164379.5,2025,camp,0.004,0.02,0.71,same
+2678424.9,1170783.7,2025,stone/dirt/plant,0.004,0.01,0.99,
+2678987.4,1170111.5,2025,stone/dirt/plant,0.004,0.01,0.71,
+2679061.0,1170952.7,2025,stone/dirt/plant,0.004,0.01,0.71,
+2679100.3,1170993.2,2025,stone/dirt/plant,0.004,0.01,0.71,
+2679106.5,1170938.6,2025,stone/dirt/plant,0.004,0.01,0.71,
+2679444.1,1169512.7,2025,stone/dirt/plant,0.004,0.01,1.48,
+2679493.0,1169558.3,2025,stone/dirt/plant,0.004,0.01,0.71,
+2679505.1,1169562.3,2025,stone/dirt/plant,0.004,0.01,0.71,
+2679738.2,1169888.3,2025,stone/dirt/plant,0.004,0.01,0.71,
+2680831.5,1164447.1,2025,stone/dirt/plant,0.004,0.01,0.58,
+2680913.3,1165193.9,2025,stone/dirt/plant,0.004,0.01,0.71,
+2710610.5,1164319.5,2025,stone/dirt/plant,0.004,0.01,1.08,
+2711560.7,1164074.7,2025,open small,0.01,0.08,0.57,"wine-red round .45 m on rock newly free of ice, Glatscher da Medel, 2025; R/G 1.52, B/G .94; perhaps survey paint"
+2711956.7,1164402.5,2025,stone/dirt/plant,0.004,0.01,1.53,
+2711973.4,1164949.4,2025,stone/dirt/plant,0.004,0.01,0.71,
+2712690.6,1165185.6,2025,stone/dirt/plant,0.004,0.01,1.64,
+2712749.3,1165401.3,2025,stone/dirt/plant,0.004,0.01,0.71,
+2714551.0,1164897.8,2025,open small,0.03,0.05,1.39,"dark wine-red/violet bar .95 x .45 m with blue shadow .35 m at its N end on bare ice, Glatscher da Lavaz, 2,494 m, 2025 only; reddest of 403 like-dark things within 40 m; alpine path 18 m away: stone .6, sitting hiker .25"
+2715479.3,1165309.8,2025,stone/dirt/plant,0.004,0.01,0.71,
+2715534.6,1166168.9,2025,stone/dirt/plant,0.004,0.01,2.56,
+2716052.0,1166163.0,2025,stone/dirt/plant,0.004,0.01,0.71,
+2716407.4,1165837.8,2025,stone/dirt/plant,0.004,0.01,0.71,
+2716420.1,1165836.3,2025,stone/dirt/plant,0.004,0.01,1.35,
+2716584.3,1165874.2,2025,stone/dirt/plant,0.004,0.01,0.71,
+2716621.0,1165864.5,2025,stone/dirt/plant,0.004,0.01,0.71,
+2716623.1,1165639.4,2025,stone/dirt/plant,0.004,0.01,0.71,
+2716747.0,1165645.2,2025,stone/dirt/plant,0.004,0.01,0.71,
+2716978.6,1165531.0,2025,stone/dirt/plant,0.004,0.01,0.71,
+2718195.4,1165471.5,2025,ice,0.002,0.0,2.4,white-pink block in a lake
+2718393.3,1165294.7,2025,stone/dirt/plant,0.004,0.01,0.71,
+2773919.9,1164007.4,2025,stone/dirt/plant,0.004,0.01,1.56,
+2773925.3,1164010.9,2025,stone/dirt/plant,0.004,0.01,1.77,
+2786333.4,1165923.5,2025,open small,0.01,0.1,0.71,"red .45 m with a pale strip on scree, 2025 only, S of the Vadret da Porchabella; R/G 1.21, B/G 1.04"
+2786402.9,1165521.9,2025,open small,0.01,0.1,1.61,"vivid pink-red .5 x .4 m at a snow patch in shade, 2025 only; R/G 1.61, B/G 1.26"
+2786603.0,1166320.9,2025,stone/dirt/plant,0.004,0.01,1.77,
+2786797.4,1167253.8,2025,stone/dirt/plant,0.004,0.01,0.71,
+2786817.4,1166103.4,2025,stone/dirt/plant,0.004,0.01,1.64,
+2786831.9,1167630.9,2025,paint,0.0,0.0,0.67,boulder that was plain in 2019 and 2022 is red in 2025 = survey mark
+2787213.0,1166166.2,2025,stone/dirt/plant,0.004,0.01,0.71,
+2787227.8,1167407.5,2025,stone/dirt/plant,0.004,0.01,0.81,
+2787344.9,1167064.1,2025,stone/dirt/plant,0.004,0.01,1.49,
+2787367.4,1167238.8,2025,open small,0.02,0.2,0.71,"crimson round .45 m on wet debris-covered ice beside the Vadret da Porchabella, 2025 only; R/G 1.24, B/G 1.03"
+2787663.1,1167049.7,2025,stone/dirt/plant,0.004,0.01,0.71,
+2787683.8,1167055.4,2025,stone/dirt/plant,0.004,0.01,0.64,
+2788060.3,1167606.2,2025,rust stone,0.005,0.02,0.5,"orange-brown .5 m; R/G 1.25 B/G .94, eight alike within 25 m"
+2788186.2,1167411.4,2025,stone/dirt/plant,0.004,0.01,0.71,
+2788321.4,1167522.7,2025,stone/dirt/plant,0.004,0.01,0.28,
+2826966.3,1176960.2,2025,person,0.01,0.05,0.6,vivid red + dark part on the ridge at Foratrida (Val Sesvenna) 7 m from the path to Piz Sesvenna; hiker
+2703218.6,1177372.9,2025,depot,0.003,0.05,0.8,deep blue thing on rock beside the Brunnifirn 2022 and 2025; in 2021 three tents stood exactly there (camp); left gear
+2684321.4,1179902.3,2025,open,0.01,0.08,0.5,red .5 m on gravel at the Baechenfirn (Uri); 2021 and 2018 under snow; no path near
+2677267.3,1178444.1,2025,mark,0.005,0.03,0.5,orange-red .5 m at the Chli Sustlifirn 4 m from a ski route; mark or rust
+2675533.5,1179794.3,2021,open,0.005,0.03,0.7,faint red streak W of the Grassen 2021
+2792987.5,1173932.7,2025,stone,0.01,0.01,0.9,two dark things 4.5 m apart on snow (Vadret da Grialetsch); low; stones
+2795200.5,1174974.6,2025,stone,0.003,0.005,0.6,brownish stone with shadow on ice among many stones
+2675672.9,1178795.3,2021,stone,0.003,0.003,1.0,stone with a trail on snow (Wendengletscher) one of ten
+2705693.9,1179803.8,2025,snow,0.002,0.005,0.7,blue-violet = snow remnant in half shade
+2695745.0,1172042.4,2025,snow,0.002,0.005,0.6,blue = snow remnant in shade 2022 and 2025
+2704447.4,1177033.3,2025,mark,0.001,0.001,0.7,line of red painted stones across the Brunnifirn (2704411/1176959 to 2704658/1177270): marked route
+2791151.3,1174510.6,2025,mark,0.0,0.0,1.0,stone painted yellow-green between 2022 and 2025 = survey mark
+2637489.8,1101107.5,2023,man_made,0.04,0.6,0.4,bright blue spot .4 m with a paler violet-blue spot .35 m beside it on debris-covered ice of the Hohlaub glacier 3046 m; no shadow; not in 2020 or 2017; perhaps plastic or cloth
+2612355.0,1100387.0,2023,man_made,0.04,0.5,0.5,bright red spot .45 m with a faint orange lobe on dirty ice beside crevasses at 3259 m near Moiry and Bricola glaciers; no shadow; only such red within 50 m around; place was under snow in 2020 and 2017
+2636611.6,1099671.5,2023,man_made,0.03,0.5,0.75,even red patch .75 x .7 m against the east side of a white boulder in the debris band beside bare ice between Allalin and Hohlaub glacier 3111 m; cloth or pack or paint on the boulder; only such red within 50 m around
+2638587.1,1099712.2,2023,man_made,0.03,0.5,0.45,very bright red spot .45 m at the edge of a stone-filled crevasse of the Allalin glacier 2775 m; new; only such red within 50 m around; alpine trail within 400 m so perhaps a marker
+2610910.1,1098121.7,2023,living_person,0.01,0.25,0.5,two red-orange spots .5 m each with a dark north side and .9 m apart; new on unchanged ground 30 m or less from a marked track at 2678 m; two walkers or fresh paint marks
+2613215.8,1097149.7,2023,living_person,0.01,0.1,0.9,two climbers side by side one sky-blue one orange with black shadows at the end of a snow crest at 3870 m on the south ridge of the Dent Blanche
+2632965.5,1101384.6,2023,living_person,0.0,0.0,1.5,one of three walkers on a track near the Alphubel 4186 m
+2632968.1,1101386.5,2023,living_person,0.0,0.0,1.5,two of three walkers on a track near the Alphubel; one in red
+2633048.2,1101519.4,2023,living_person,0.0,0.0,1.5,two of three walkers on a track near the Alphubel
+2633050.2,1101522.3,2023,living_person,0.0,0.0,1.5,one of three walkers on a track near the Alphubel in orange
+2633280.5,1101636.2,2023,living_person,0.0,0.0,1.5,two of three walkers on a trodden snow slope near the Alphubel 3972 m
+2633286.5,1101631.0,2023,living_person,0.0,0.0,1.3,one of three walkers on a trodden snow slope near the Alphubel
+2638410.8,1101451.9,2023,living_person,0.0,0.02,1.1,person in blue with black shadow close to a path near the Britannia hut
+2638511.9,1101447.7,2023,living_person,0.0,0.02,1.5,person with blue and long dark shadow on a marked track near the Britannia hut
+2638513.4,1101446.2,2023,living_person,0.0,0.02,1.5,person in red with long dark shadow on a marked track near the Britannia hut
+2615135.2,1101557.8,2023,living_person,0.002,0.1,1.4,orange-red dot .45 m with narrow dark shadow .9 m to the north on the alpine trail beside the Zinal glacier; person or a pole
+2637606.1,1101103.0,2023,man_made,0.001,0.2,0.6,bright red mark with black shadow and pale stone; same place and look in 2020 and 2017; fixed marker
+2594575.6,1098781.8,2023,man_made,0.001,0.1,0.9,orange strip at the edge of the refuge-igloo roof (Pantalons Blancs); gear or person or door at the hut
+2611858.3,1099147.7,2023,man_made,0.005,0.25,0.3,tiny pink-red spot on a pale slab in front of the Dent Blanche glacier; not in 2020; perhaps a paint mark
+2611874.2,1099151.1,2023,man_made,0.005,0.25,0.4,tiny pink-red spot in rubble 16 m from the one above; not in 2020; perhaps a paint mark
+2611775.4,1098975.8,2023,man_made,0.002,0.15,0.5,blue spot .35 x .6 m on bedrock; same place and colour in 2020; fixed mark or mineral
+2613007.6,1096898.0,2023,dark_unclear,0.005,0.15,0.45,dull red spot on smooth rock at 3754 m near the Wandflue ridge; many faint reddish patches near; probably rock colour
+2594247.3,1098699.8,2023,dark_unclear,0.01,0.03,1.5,single dark red-brown bar 1.4 x .45 m on a snow slope in shade at 3212 m; stones lay there in 2017 too; most likely a fallen slab
+2610407.8,1097186.7,2023,dark_unclear,0.005,0.02,0.9,faint red-brown stain .9 x .4 m on bare ice between cracks at 2454 m; brownish ice is common there; probably dirt or a rusty stone
+2612704.6,1102913.0,2023,dark_unclear,0.005,0.01,1.4,compact dark violet-blue 1.35 x .45 m on snow beside crevasses at 3111 m; most likely a small crevasse hole
+2584002.4,1129361.5,2023,living_person,0.02,0.05,0.8,pink-red + blue + small red within 2.5 m on bare rock beside the former Tsanfleuron ski lift; most likely walkers sitting down (or lift leftovers); not there in 2020
+2634616.2,1106772.9,2023,man_made,0.03,0.4,0.9,bright red strip .9 x .25 m below a pale slab on the rock spur 306 m NW of the Mischabel hut; cloth sling or paint; 2020 in deep shade
+2590303.8,1103253.4,2023,man_made,0.01,0.05,1.6,red-orange cloth-like patch .85 x .65 m with a curved red band 1.6 m; Tortin glacier in the Mont-Fort ski area; piste material most likely
+2590461.2,1103300.3,2023,man_made,0.01,0.05,1.0,orange-red .5 x 1 m; same ski area
+2590118.3,1103326.9,2023,man_made,0.01,0.04,1.5,orange V-shaped band; same ski area
+2590130.4,1103323.5,2023,man_made,0.01,0.03,0.4,orange-red bit 12 m beside the V-shaped band
+2590295.3,1103217.2,2023,man_made,0.0,0.02,0.9,thin red line; same ski area
+2589486.5,1103676.8,2023,man_made,0.01,0.1,0.4,pink-red bit at a boulder; same ski area
+2633848.2,1107208.6,2023,living_person,0.03,0.25,0.5,magenta-red .3 m with dark .3 m on snow 246 m SE of the Windjoch (Nadelhorn normal route)
+2617090.0,1102381.0,2023,dark_unclear,0.03,0.3,0.55,dark magenta .5 x .25 m on debris of the Glacier du Besso; not there 2020 and 2017
+2615137.7,1102559.4,2023,dark_unclear,0.02,0.2,0.5,dull red .3 x .45 m in debris; rusty stone or scrap
+2633973.9,1106784.0,2023,living_person,0.0,0.0,0.9,three dark things in line on a snow track towards the Windjoch; rope team most likely
+2617450.2,1103313.5,2023,living_person,0.0,0.0,1.5,four people with long shadows
+2581263.7,1128529.2,2023,living_person,0.0,0.0,1.2,several people on the Diablerets glacier
+2582816.7,1129941.8,2023,living_person,0.0,0.0,1.2,several people on the Diablerets glacier (also 2582893/1129814 2582268/1129973 2582283/1129922)
+2649737.4,1121436.4,2023,man_made,0.0,0.0,0.4,red foot of a standing pole with 3.5 m shadow; row of poles (also 2649754/1121437)
+2592417.0,1133105.2,2023,dark_unclear,0.03,0.05,1.7,dark grey-brown bar 1.7 x .4 m slightly bent on clean snow of the Gaeltegletscher (2852 m); a second one 1.3 x .45 m 11.5 m east at 2592428.6/1133103.2; both point NW-SE like the shadows of people; rope team or two rock slabs; not there 2021 2020 2018; 2026 raw photos exist (24 Jul)
+2592496.2,1133226.2,2023,dark_unclear,0.03,0.05,1.2,grey straight bar 1.2 x .4 m alone on snow of the Gaeltegletscher; rock slab most likely; 2026 raw photos exist (24 Jul)
+2582915.8,1130391.4,2023,dark_unclear,0.02,0.04,1.1,grey straight bar 1.1 x .45 m on snow of the Diablerets glacier; rock slab most likely; 2026 raw photos exist (24 Jul)
+2594126.2,1133399.4,2023,dark_unclear,0.02,0.04,1.6,dark red-brown spindle 1.6 x .35 m on the Wildhorn glacier 2.5 m beside a snow hole; crevasse opening most likely
+2583934.0,1129308.0,2023,man_made,0.0,0.02,0.9,about ten red orange and blue pieces of .3 to .9 m within 10 m; 14 m beside a hut of the former Tsanfleuron ski lift; equipment or resting people
+2583979.4,1129274.1,2023,man_made,0.01,0.05,0.9,violet .45 x .9 m at a rock crack 55 m from the same hut; more coloured leftovers around
+2583937.8,1129291.1,2023,man_made,0.0,0.03,0.4,orange piece near the same hut
+2583995.7,1129355.3,2023,man_made,0.0,0.03,0.5,red piece near the same hut
+2582101.0,1130863.6,2023,man_made,0.01,0.1,0.5,red .5 m at the edge of rocks in the Glacier 3000 ski area
+2582053.2,1130789.3,2023,man_made,0.0,0.01,0.7,red and dark thing on a vehicle track in snow (marker or vehicle)
+2772845.8,1133452.2,2025,man_made,0.0,0.02,0.6,red mark on a boulder 83 m from the Pass dal Casnil Sud; path marking most likely
+2774547.4,1132546.6,2025,dark_unclear,0.02,0.12,0.4,rust-red .4 m beside a dark hollow in debris of the Forno glacier; rusty stone or scrap
+2775354.2,1129353.0,2025,dark_unclear,0.01,0.1,0.3,pale red .3 m in debris of the Forno glacier
+2582378.0,1130500.0,2023,living_person,0.0,0.0,1.5,about 25 people on the Diablerets glacier (2582349-2582444 / 1130477-1130576) and more at 2582580-2582687 and 2583179-2583288
+2765451.5,1138740.6,2025,unclear,0.05,0.3,1.9,"blue oval .5 x .25 m + blue/grey-violet patch .85 x .5 m + orange-red patch .4 x .3 m in one line NNW-SSE on a smooth slab in fresh debris of the Vadrecc da la Duana (Val Bregaglia), 2790 m, 640 m NE of Piz Duan; ground under snow 2019 and 2022; line points the way the shadows fall, but the pieces are blue and far lighter than shadows; hiker or climber (living about .45), things left behind, or old gear; ski route 56 m away, nearest trail 820 m"
+2782214.2,1135836.5,2025,unclear,0.02,0.15,0.9,"blue-grey patch .75 x .4 m + dark red-brown .4 x .25 m on a small remnant of ice, Vadret da Fex, 2847 m; blue-grey stones close by: stone most likely"
+2596140.1,1135301.7,2023,living_person,0.0,0.05,1.0,"red + dark things and a blue walker with shadow 13 m away, 25-40 m from the Schnidejoch: hikers"
+2787696.7,1137979.4,2025,unclear,0.02,0.05,1.0,"dark red flat bar 1.0 x .35 m on clean snow without shadow, Vadret da la Sella, 10 m from rock: slab most likely (dark things on over-bright snow all get a red fringe on this photo)"
+2794211.4,1138741.1,2025,natural,0.01,0.01,1.2,dark Y shape in snow beside bare ice: hole
+2791662.8,1138995.9,2025,living_person,0.0,0.02,1.2,"person or two with shadow on a track, Piz Zupo / Bellavista area"
+2791715.4,1138850.6,2025,living_person,0.01,0.02,1.2,"dark red with shadow, on snow"

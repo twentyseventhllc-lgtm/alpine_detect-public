@@ -1,0 +1,2 @@
+from draw import *; from fetch import get
+X=pd.read_pickle(O+"ranked.pkl"); a,b=int(sys.argv[1]),int(sys.argv[2]); x=X[~X.known].sort_values("rank").iloc[a:b]; sheet([tile(get(r.flight,r.Eb,r.Nb),r.E,r.N,f"{int(r['rank'])} {r.zone} s{r.s2:.1f} q{r.nir_max:.1f}") for _,r in x.iterrows()],O+f"look/top_{a}.jpg"); print(x[["rank","s2","E","N","flight","zone","n","area","nir_max","NIR","R","G","B","n40"]].round(2).to_string())

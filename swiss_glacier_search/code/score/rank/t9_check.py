@@ -1,0 +1,9 @@
+"""t9_check.py: every tile has its sheet place and zoom file; zoom files hold nothing that names the source; pairs of tiles that show the same thing"""
+from things import *
+import glob
+SC=S+"/search/score/"; k=pd.read_csv(SC+"key_private.csv"); F=pd.read_pickle(O+"final.pkl"); miss=[(a,b) for a,b in zip(k.sheet,k["index"]) if not os.path.exists(f"{SC}zdata/{a:03d}_{b:02d}.npz")]; print("tiles",len(k),"without zoom file",len(miss),"| sheets",len(glob.glob(SC+"sheets/*.jpg"))); keys=set(); shp={"yes":[],"no":[]}; big={"yes":[],"no":[]}; inv={"yes":0,"no":0}
+for a,b,c in zip(k.sheet,k["index"],k.control):
+    f=f"{SC}zdata/{a:03d}_{b:02d}.npz"; z=np.load(f); keys|=set(z.files); shp[c].append((z["a"].shape,str(z["a"].dtype),z["b"].shape,str(z["b"].dtype),str(z["med"].dtype),str(z["info"].dtype))); big[c].append(os.path.getsize(f)); inv[c]+=int((z["b"].max(2)==0).any())
+print("names in the files",sorted(keys)); print({c:pd.Series(v).value_counts().to_dict() for c,v in shp.items()}); print("file size kB, quartiles",{c:(np.percentile(v,[25,50,75])/1000).round(0).tolist() for c,v in big.items()}); print("tiles with a black part in the 33 m view",inv)
+K=cKDTree(k[["E","N"]].values); p=K.query_pairs(5.); print("pairs of tiles closer than 5 m",len(p),"; closer than 3 m",len(K.query_pairs(3.)),"; with a control",sum(k.control[i]=="yes" or k.control[j]=="yes" for i,j in p)); d=[K.query(r,k=2)[0][1] for r in k[k.control=="yes"][["E","N"]].values]; print("nearest other tile to a control, metres, smallest",round(min(d),1))
+print(k[k.control=="no"].zone.value_counts().to_dict(),"known people or gear on tiles",k.known_as.notna().sum(), k.known_as.dropna().str.contains("person").sum()); print("controls by kind",k[k.control=="yes"].control_kind.value_counts().to_dict(),"surface",k[k.control=="yes"].control_surface.value_counts().to_dict(),"light",k[k.control=="yes"].control_light.value_counts().to_dict())

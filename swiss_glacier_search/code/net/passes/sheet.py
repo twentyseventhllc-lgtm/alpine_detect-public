@@ -1,0 +1,8 @@
+"""sheet.py SET LIST.csv FROM TO OUT.jpg : compact contact sheet of review tiles (natural 4 m | strong colour 4 m | natural 16 m), two columns; LIST has page,index and more"""
+import sys,sqlite3,numpy as np,cv2,pandas as pd; P="/data/glacier_work/search/net/passes/"; s,L,a,b,out=sys.argv[1:6]; Z=int(sys.argv[6]) if len(sys.argv)>6 else 236; Q=pd.read_csv(L).iloc[int(a):int(b)]; db=sqlite3.connect(f"file:{P}pages_{s}/data.db?mode=ro",uri=True); R=[]
+for n,q in zip(range(int(a),int(b)),Q.itertuples()):
+    j=db.execute("select jpg from crops where page=? and idx=?",(int(q.page),int(q.index))).fetchone(); x=cv2.imdecode(np.frombuffer(j[0],np.uint8),1).astype(np.float32); m=max(float(np.median(x[x.max(2)>0].mean(1))),8.); c=x[60:100,60:100]; nat=lambda u: np.clip(cv2.resize(u*(125./m),(Z,Z),interpolation=cv2.INTER_CUBIC),0,255).astype(np.uint8).copy()
+    f=x+4; w=f.reshape(-1,3); w=w[w.max(1)>6]; g=np.median(w,0); y=np.log(f[60:100,60:100]/g); l=y.mean(2,keepdims=True); st=np.clip(cv2.resize(np.clip(np.exp(np.clip(l*1.25,-1.6,1.1)+np.clip((y-l)*2.8,-1.2,1.2))*105,0,255),(Z,Z),interpolation=cv2.INTER_CUBIC),0,255).astype(np.uint8).copy(); T=[nat(c),st,nat(x)]
+    cv2.line(T[1],(Z-10-Z//4,Z-8),(Z-10,Z-8),(255,0,255),2); h=np.hstack(T); t=np.full((20,h.shape[1],3),255,np.uint8); cv2.putText(t,f"#{n} p{q.page}/{q.index} {str(q.flight)[4:14]} {q.E:.0f}/{q.N:.0f} {q.rkind} {q.confidence:.2f} {str(q.why)[:44]}",(3,14),0,.4,(0,0,0),1,cv2.LINE_AA); R.append(cv2.copyMakeBorder(np.vstack([t,h]),2,2,2,2,cv2.BORDER_CONSTANT,value=(0,0,0)))
+if len(R)%2: R.append(np.full_like(R[0],255))
+cv2.imwrite(out,np.vstack([np.hstack(R[i:i+2]) for i in range(0,len(R),2)]),[1,88]); print(out,len(Q))

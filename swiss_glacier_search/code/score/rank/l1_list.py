@@ -1,0 +1,2 @@
+from things import *
+T=pd.read_pickle(O+"things_v.pkl"); r=lambda s: (-s).rank(); T["rk"]=(r(T.v_b)+r(T.v_e))/2; T=T.sort_values("rk"); q=T.head(8000); q[["Eb","Nb","flight","zone"]].to_csv(O+"list1.csv",index=False); print(len(q),q.zone.value_counts().to_dict(),q.flight.nunique(),"flights"); b=(np.floor(q.Eb/51.2)*1e6+np.floor(q.Nb/51.2)); print("blocks",b.nunique()); print(q.flight.value_counts().head(12))

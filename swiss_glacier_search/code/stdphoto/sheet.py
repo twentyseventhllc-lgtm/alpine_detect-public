@@ -1,0 +1,6 @@
+"""sheet.py OUT.jpg [n=24] [seed=0]: painted test things (12.8 m crops, four times enlarged) beside the same place without the thing"""
+import sys; sys.path.insert(0,"/data/glacier_work/search/stdphoto"); from style25 import *; import pandas as pd
+o=sys.argv[1]; opt=dict(a.split("=") for a in sys.argv[2:]); D=pd.read_csv(O+"/test25.csv"); D=D[D.what==opt.get("what","remains")].sample(int(opt.get("n",24)),random_state=int(opt.get("seed",0))); P=[]
+for r in D.itertuples():
+    a,b=[cv2.copyMakeBorder(cv2.imread(f"{O}/{d}/{r.id}.png"),64,64,64,64,cv2.BORDER_CONSTANT)[r.row:r.row+128,r.col:r.col+128] for d in ("test25","win")]; lo,hi=np.percentile(b,[.3,99.7]); f=lambda x:cv2.resize(np.clip((x.astype(np.float32)-lo)/max(hi-lo,40)*255,0,255).astype(np.uint8),(384,384),interpolation=cv2.INTER_CUBIC); q=np.hstack([f(a),f(b)]); cv2.putText(q,f"{r.kind} {r.clothing} {r.light} {r.year25} {r.area}m2 c{r.contrast}",(5,15),0,.5,(0,0,0),3); cv2.putText(q,f"{r.kind} {r.clothing} {r.light} {r.year25} {r.area}m2 c{r.contrast}",(5,15),0,.5,(0,255,255),1); P.append(cv2.copyMakeBorder(q,2,2,2,2,cv2.BORDER_CONSTANT))
+c=3; cv2.imwrite(o,np.vstack([np.hstack(P[i:i+c]) for i in range(0,len(P)//c*c,c)]),[1,85])

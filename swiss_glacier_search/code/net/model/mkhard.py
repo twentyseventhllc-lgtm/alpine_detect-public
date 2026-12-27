@@ -1,0 +1,7 @@
+"""mkhard.py TABLE.csv OUT.csv PERKM2 [drop=1,2,3 numbers of places on the sheets that are real people or gear]: strongest false things of runcells.py -> hard examples (year,cE,cN,row,col,w) for feed.py; places within 5 m of a known real person or known thing are left out"""
+import sys,numpy as np,pandas as pd,os; S="/data/glacier_work"; f,out,rate=sys.argv[1],sys.argv[2],float(sys.argv[3]); opt=dict(a.split("=") for a in sys.argv[4:])
+T=pd.read_csv(f); K=pd.read_csv(f.replace(".csv",".cells.csv")); T=T[T.on==1] if opt.get("allground","0")=="0" else T; T=T.sort_values("z",ascending=False).reset_index(drop=True); drop={int(i) for i in opt.get("drop","").split(",") if i}
+P=[]
+for g in (S+"/search/net/data/people_plain.csv",S+"/search/score/people/people.csv",S+"/search/r46/paint/people.csv",S+"/search/net/data/known.csv"):
+    if os.path.exists(g): q=pd.read_csv(g); P.append(q[["E","N"]].astype(float).dropna().values) if "E" in q else None
+P=np.vstack(P); n=int(rate*K.km2.sum()); t=T[:n]; near=np.array([np.hypot(P[:,0]-e,P[:,1]-m).min()<5 for e,m in zip(t.E,t.N)]); print(len(K),"cells",round(K.km2.sum(),2),"km2;",n,"places;",int(near.sum()),"near known people or things (left out):",t.index[near].tolist()[:30]); keep=~near&~np.isin(t.index,list(drop)); q=t[keep].copy(); z=q.z.values; q["w"]=np.round(np.clip(1.+(z-np.median(z))*1.0,.4,4.),2); q[["year","cE","cN","row","col","w"]].to_csv(out,index=False); print(len(q),"hard examples; limit",round(float(z.min()),2))

@@ -1,0 +1,7 @@
+"""hardsheet.py OUT.jpg NAME [n=100] [skip=0]: the strongest mined places (12.8 m crops) to look for real people and gear among them"""
+import os,sys,glob; os.environ["OMP_NUM_THREADS"]="1"; sys.path.insert(0,"/data/glacier_work/search/stdphoto"); from bands import *; import pandas as pd; opt=dict(a.split("=") for a in sys.argv[3:]); P=pd.concat([pd.read_csv(f) for f in glob.glob(f"{O}/hard25/places_{sys.argv[2]}_*.csv")]).sort_values("z",ascending=False).reset_index(drop=True); D=P.iloc[int(opt.get("skip",0)):][:int(opt.get("n",100))]; B=Bands(); key={(f,p):i for i,(f,p) in enumerate(zip(B.I.file,B.I.pos))}; C={}
+for r in D.sort_values(["file","pos"]).itertuples():
+    b=B.get(key[(r.file,r.pos)]); y,x=max(0,min(512-128,r.row-64)),max(0,min(10000-128,r.col-64)); a=B.window(b,y,x,128,128); lo,hi=np.percentile(a,[.3,99.7]); a=np.clip((a.astype(np.float32)-lo)/max(hi-lo,50)*255,0,255).astype(np.uint8); q=cv2.resize(a,(192,192),interpolation=cv2.INTER_CUBIC)[...,::-1].copy(); t=f"{r.Index} {r.z:.1f} {str(r.year)[2:]}"; cv2.putText(q,t,(3,13),0,.42,(0,0,0),3); cv2.putText(q,t,(3,13),0,.42,(0,255,255),1); cv2.circle(q,(int((r.col-x)*1.5),int((r.row-y)*1.5)),16,(0,255,255),1); C[r.Index]=cv2.copyMakeBorder(q,1,1,1,1,cv2.BORDER_CONSTANT)
+L=[C[i] for i in sorted(C)]
+while len(L)%10: L.append(np.zeros_like(L[0]))
+cv2.imwrite(sys.argv[1],np.vstack([np.hstack(L[i:i+10]) for i in range(0,len(L),10)]),[1,85]); print(D[["z","year","E","N"]].head(3).to_string())

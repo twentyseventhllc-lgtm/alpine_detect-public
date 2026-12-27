@@ -1,0 +1,407 @@
+rank,E,N,flight,reviewer_word,reviewer_conf,verdict,note,p_remains,p_clothing_gear,p_living_or_installation,p_natural
+1,2649685.6,1143631.4,2025-09-06t1215,living person,0.98,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+2,2643463.2,1109331.8,2025-09-06t1132,living person,0.98,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+3,2622701.6,1089899.4,2025-09-06t1048,living person,0.98,living,known from an earlier round: known person (6),0.0,0.01,0.98,0.01
+4,2628802.9,1092090.0,2025-09-06t1040,living person,0.98,living,known from an earlier round: known person (5),0.0,0.01,0.98,0.01
+5,2628798.8,1092088.9,2025-09-06t1040,living person,0.98,living,known from an earlier round: known person (4),0.0,0.01,0.98,0.01
+6,2629869.0,1091702.6,2025-09-06t1040,living person,0.98,living,known from an earlier round: known person (4),0.0,0.01,0.98,0.01
+7,2643488.1,1108422.3,2025-09-06t1132,living person,0.98,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+8,2619509.0,1110257.7,2025-09-06t0949,living person,0.98,living,known from an earlier round: known person (2),0.0,0.01,0.98,0.01
+9,2629309.9,1091813.4,2025-09-06t1040,living person,0.97,living,"standing shadow, trail or party on the one photo",0.005,0.015,0.97,0.01
+10,2644721.9,1108124.0,2025-09-06t1126,living person,0.97,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+11,2622819.5,1100349.4,2025-09-06t1023,living person,0.97,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+12,2657352.1,1153517.1,2025-09-18t1118,gear,0.97,living,"olive tent 3.4 x 2.5 m with gear, people beside it moved 8 min later, not there in 2023 and 2024",0.005,0.015,0.97,0.01
+13,2649683.3,1143628.6,2025-09-06t1215,living person,0.97,living,known from an earlier round: known person (2),0.0,0.01,0.98,0.01
+14,2629129.3,1091756.1,2025-09-06t1040,living person,0.97,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+15,2628834.8,1092060.6,2025-09-06t1040,living person,0.97,living,known from an earlier round: known person (2),0.0,0.01,0.98,0.01
+16,2649687.4,1143640.4,2025-09-06t1215,living person,0.97,living,known from an earlier round: known person (3),0.0,0.01,0.98,0.01
+17,2660404.1,1154243.3,2025-09-18t1118,living person,0.97,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+18,2649686.6,1143634.3,2025-09-06t1215,living person,0.97,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+19,2643465.8,1108475.2,2025-09-06t1132,living person,0.97,living,"known from an earlier round: known person (1); still there on the second photo, but shapes or places of the people changed",0.0,0.01,0.98,0.01
+20,2644724.7,1108119.8,2025-09-06t1126,living person,0.97,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+21,2643461.5,1109351.4,2025-09-06t1132,living person,0.97,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+22,2622600.6,1090003.5,2025-09-06t1048,living person,0.97,living,known from an earlier round: known person (6),0.0,0.01,0.98,0.01
+23,2619502.0,1110256.5,2025-09-06t0949,living person,0.97,living,known from an earlier round: known person (4),0.0,0.01,0.98,0.01
+24,2644750.8,1108017.1,2025-09-06t1126,living person,0.97,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+25,2629137.6,1091751.9,2025-09-06t1040,living person,0.97,living,known from an earlier round: known person (3),0.0,0.01,0.98,0.01
+26,2668263.2,1143584.4,2025-09-06t0909,gear,0.97,installation,"yellow-green tent 2.6 x 2.3 m with a blue thing, same 6 min later; ground patch at the same spot in Aug 2024",0.01,0.05,0.92,0.02
+27,2643302.8,1108808.7,2025-09-06t1132,living person,0.97,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+28,2672782.5,1159306.8,2025-09-18t0943,living person,0.97,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+29,2619068.7,1108635.9,2025-09-06t0949,living person,0.97,living,known from an earlier round: known person (2),0.0,0.01,0.98,0.01
+30,2643250.2,1108729.0,2025-09-06t1132,living person,0.97,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+31,2643316.0,1109436.7,2025-09-06t1132,living person,0.96,living,"known from an earlier round: known person (3); still there on the second photo, but shapes or places of the people changed",0.0,0.01,0.98,0.01
+32,2621813.9,1105430.6,2025-09-06t1015,living person,0.95,living,"one photo, dark figure with short shadow; other people 67 and 99 m away",0.0,0.01,0.98,0.01
+33,2642494.2,1109219.0,2025-09-06t1139,gear,0.95,installation,"red and orange straps beside a white cover sheet, Hohsaas ski area, new in 2025",0.01,0.05,0.92,0.02
+34,2660745.6,1154350.2,2025-09-18t1118,living person,0.95,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+35,2629132.5,1091754.2,2025-09-06t1040,living person,0.95,living,known from an earlier round: known person (3),0.0,0.01,0.98,0.01
+36,2607316.0,1136492.1,2025-09-06t0942,living person,0.95,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+37,2643462.6,1109340.0,2025-09-06t1132,living person,0.95,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+38,2621748.1,1105444.5,2025-09-06t1006,living person,0.95,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+39,2610375.4,1137266.7,2025-09-06t0942,living person,0.95,living,"standing shadow, trail or party on the one photo",0.005,0.015,0.97,0.01
+40,2657356.4,1153518.7,2025-09-18t1118,living person,0.95,living,same camp as k11,0.005,0.015,0.97,0.01
+41,2628849.8,1092050.4,2025-09-06t1040,living person,0.95,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+42,2668694.2,1142884.6,2025-09-06t0915,living person,0.95,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+43,2628842.8,1092054.4,2025-09-06t1040,living person,0.95,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+44,2649274.8,1143819.7,2025-09-06t1215,living person,0.95,living,known from an earlier round: known person (2),0.0,0.01,0.98,0.01
+45,2622522.0,1090196.8,2025-09-06t1048,gear,0.95,gear,"blue thing, moved 3.8 m since July 2022",0.02,0.8,0.16,0.02
+46,2628817.5,1092086.8,2025-09-06t1040,living person,0.95,living,known from an earlier round: known person (2),0.0,0.01,0.98,0.01
+47,2620980.8,1110716.2,2025-09-06t0949,living person,0.95,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+48,2643434.9,1109227.1,2025-09-06t1132,living person,0.93,living,known from an earlier round: known person (2),0.0,0.01,0.98,0.01
+49,2659806.4,1155847.0,2025-09-18t1046,body or clothing,0.93,installation?,turquoise sheet 16 m from a camp,0.02,0.26,0.7,0.02
+50,2649313.0,1143511.9,2025-09-06t1215,living person,0.93,living,known from an earlier round: known person (2),0.0,0.01,0.98,0.01
+51,2672661.0,1159150.7,2025-09-18t0943,living person,0.93,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+52,2644752.1,1108010.6,2025-09-06t1126,living person,0.93,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+53,2672727.3,1159217.6,2025-09-18t0943,living person,0.93,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+54,2622777.2,1110350.2,2025-09-06t1015,living person,0.93,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+55,2672786.4,1159350.2,2025-09-18t0943,living person,0.93,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+56,2643323.6,1109437.5,2025-09-06t1132,living person,0.93,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+57,2629482.1,1091723.1,2025-09-06t1040,living person,0.93,living,"standing shadow, trail or party on the one photo",0.005,0.015,0.97,0.01
+58,2644313.6,1109186.2,2025-09-06t1126,living person,0.93,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+59,2629537.4,1091709.4,2025-09-06t1040,living person,0.92,living,"standing shadow, trail or party on the one photo",0.005,0.015,0.97,0.01
+60,2669944.4,1144989.1,2025-09-06t0909,body or clothing,0.92,unclear,"emerald green T, same place since 2017, ground does not move",0.03,0.34,0.33,0.3
+61,2602533.2,1136558.1,2025-09-06t0933,living person,0.92,living,one photo: person with two bicycles,0.005,0.015,0.97,0.01
+62,2660391.9,1154245.2,2025-09-18t1118,living person,0.92,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+63,2649315.9,1143521.6,2025-09-06t1215,living person,0.92,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+64,2659571.9,1157635.1,2025-09-18t1016,living person,0.92,natural,"same after 54 minutes, beside a crack",0.01,0.04,0.01,0.94
+65,2671396.9,1169654.3,2025-09-18t0943,gear,0.9,installation,"blue bar 2.0 x 0.5 m beside a blue tank and white bags, new in 2025",0.01,0.05,0.92,0.02
+66,2668867.2,1143687.4,2025-09-06t0909,living person,0.9,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+67,2621717.8,1105455.3,2025-09-06t1006,living person,0.9,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+68,2628828.9,1092068.7,2025-09-06t1040,living person,0.9,living,"two blue things at the foot of a boulder, one photo; at least five walking people within 35 m: resting members of the party or their packs",0.01,0.04,0.94,0.01
+69,2644783.8,1107928.4,2025-09-06t1126,living person,0.9,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+70,2602577.0,1136688.8,2025-09-06t0933,living person,0.9,living,"standing shadow, trail or party on the one photo",0.005,0.015,0.97,0.01
+71,2669859.8,1144328.4,2025-09-06t0909,living person,0.9,living,"resting group, shapes changed on the second flight",0.0,0.01,0.98,0.01
+72,2672708.8,1159253.2,2025-09-18t0943,living person,0.9,installation,"2.4 m pole with dark cloth, same after 6 minutes, in the collapsed ice of the Rhone grotto; in Aug 2024 white covers lay there",0.02,0.1,0.86,0.02
+73,2602552.8,1136693.1,2025-09-06t0933,living person,0.9,living,"standing shadow, trail or party on the one photo",0.005,0.015,0.97,0.01
+74,2642515.1,1109594.5,2025-09-06t1139,gear,0.9,installation,"orange sheet beside a white beam, both move with the ice, 2024 and 2025",0.01,0.1,0.88,0.01
+75,2660210.9,1154235.0,2025-09-18t1118,living person,0.88,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+76,2659609.0,1153964.1,2025-09-18t1118,living person,0.87,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+77,2672780.4,1159443.1,2025-09-18t0943,living person,0.85,living,"known from an earlier round: known person (1); still there on the second photo, but shapes or places of the people changed",0.0,0.01,0.98,0.01
+78,2622797.5,1100353.3,2025-09-06t1023,living person,0.85,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+79,2622953.2,1100278.9,2025-09-06t1023,living person,0.85,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+80,2669416.3,1144076.9,2025-09-06t0909,living person,0.85,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+81,2642758.1,1111224.3,2025-09-06t1132,living person,0.85,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+82,2660738.0,1154346.7,2025-09-18t1118,living person,0.85,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+83,2644389.7,1108581.8,2025-09-06t1132,living person,0.85,living,"known from an earlier round: known person (2); still there on the second photo, but shapes or places of the people changed",0.0,0.01,0.98,0.01
+84,2606764.3,1137539.8,2025-09-06t0933,living person,0.85,living,"three things 3 m apart, same place and size 9 minutes later (packs or sitting people); 11 to 14 m east a group of people, one of whom walked 3 m between the two photos; all gone in Aug 2026 while the ground is the same",0.01,0.05,0.93,0.01
+85,2658280.0,1157743.2,2025-09-18t1016,living person,0.85,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+86,2625033.5,1089879.6,2025-09-06t1048,gear,0.85,known gear,"Breithorn piece, known and checked before",,,,
+87,2667653.2,1143434.9,2025-09-06t0909,living person,0.85,unclear,"two infrared-bright things (dark red-brown, black) lit by the sun in the shaded gap between snow edge and rock; one photo of the day; nobody else within 60 m; no tracks seen",0.07,0.11,0.7,0.12
+88,2672763.1,1159279.3,2025-09-18t0943,living person,0.85,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+89,2647310.5,1141018.5,2025-09-06t1215,living person,0.85,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+90,2672808.1,1159487.6,2025-09-18t0943,living person,0.85,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+91,2660235.5,1154264.5,2025-09-18t1118,living person,0.85,living,"resting group, shapes changed on the second flight",0.0,0.01,0.98,0.01
+92,2623041.8,1100284.8,2025-09-06t1023,living person,0.85,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+93,2660234.2,1154261.2,2025-09-18t1118,living person,0.85,living,"resting group, shapes changed on the second flight",0.0,0.01,0.98,0.01
+94,2642828.0,1109328.2,2025-09-06t1132,gear,0.85,installation,"straight beam 4.5-5 m with a hook, same on three flights that day",0.01,0.05,0.92,0.02
+95,2672786.6,1159335.4,2025-09-18t0943,living person,0.85,living,known from an earlier round: known person (5),0.0,0.01,0.98,0.01
+96,2659806.9,1155863.1,2025-09-18t1046,gear,0.85,installation,"silver sheet or box 3.5 x 4 m, also there in Aug 2023",0.01,0.05,0.92,0.02
+97,2629090.8,1091948.7,2025-09-06t1040,living person,0.85,living,"standing shadow, trail or party on the one photo",0.005,0.015,0.97,0.01
+98,2801455.5,1192814.7,2025-09-19t1153,living person,0.85,living,one of three persons with long shadows and a stake: measuring team on the Silvretta glacier,0.0,0.01,0.98,0.01
+99,2658242.3,1157706.3,2025-09-18t1016,living person,0.82,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+100,2660337.4,1154309.2,2025-09-18t1118,living person,0.8,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+101,2642724.2,1110920.5,2025-09-06t1132,living person,0.8,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+102,2649739.0,1143628.7,2025-09-06t1215,gear,0.8,living,known from an earlier round: known gear (1) (one of a large walking party),0.0,0.01,0.98,0.01
+103,2603855.0,1136224.0,2025-09-06t0933,living person,0.8,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+104,2642727.7,1110923.3,2025-09-06t1132,living person,0.8,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+105,2603856.7,1136242.1,2025-09-06t0933,living person,0.8,living,"known from an earlier round: known person (2); still there on the second photo, but shapes or places of the people changed",0.0,0.01,0.98,0.01
+106,2624976.8,1089825.3,2025-09-06t1048,gear,0.78,known gear,"Breithorn piece, known and checked before",,,,
+107,2672705.5,1159207.9,2025-09-18t0943,living person,0.75,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+108,2643071.9,1111800.8,2025-09-06t1132,living person,0.75,living,dark body with white dot; a second one like it 6.4 m away on the same rock: two climbers; one photo,0.01,0.03,0.95,0.01
+109,2622708.3,1089726.3,2025-09-06t1048,gear,0.75,gear?,blue round thing in a melt channel on ski area ice,0.02,0.5,0.4,0.08
+110,2622794.1,1110375.6,2025-09-06t1015,living person,0.7,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+111,2625053.0,1089902.3,2025-09-06t1048,living person,0.7,known gear,"Breithorn piece, known and checked before",,,,
+112,2630707.9,1139326.8,2025-09-19t1005,gear,0.7,living,moved between two flights 8 minutes apart,0.01,0.04,0.93,0.02
+113,2622444.6,1089696.1,2025-09-06t1048,gear,0.63,gear?,blue spot on ski area ice,0.02,0.5,0.4,0.08
+114,2671299.9,1164132.6,2025-09-18t0949,gear,0.6,natural,"round disc on rock, green in 2023 and 2024, red in infrared: moss",0.01,0.04,0.01,0.94
+115,2642838.7,1109485.0,2025-09-06t1132,living person,0.6,unclear,"two pale things about 0.5 m high and a flat strip, same place 7 minutes later; nobody moving within 40 m; resting people or left gear",0.05,0.3,0.5,0.15
+116,2660446.9,1154249.3,2025-09-18t1118,living person,0.6,living,"gone, moved or changed shape on the second photo of the same day",0.0,0.01,0.98,0.01
+117,2662805.2,1163883.8,2025-09-18t0957,gear,0.6,natural,plant,0.01,0.04,0.01,0.94
+118,2627895.8,1090098.6,2025-09-06t1048,gear,0.57,natural?,"dark green mat, plant-like in infrared, one photo of the day",0.04,0.24,0.08,0.64
+119,2660455.0,1154246.5,2025-09-18t1118,body or clothing,0.55,living,"gone 8 min later, party close by",0.005,0.015,0.97,0.01
+120,2660006.2,1157030.4,2025-09-18t1016,body or clothing,0.55,natural,"moves with the ice, green in Aug 2024, yellow and brown in Sep 2025: plant",0.01,0.04,0.01,0.94
+121,2654826.5,1155272.1,2025-09-18t1102,living person,0.55,unclear,"orange, olive and dark, about 0.4 m high, not a standing person; one photo of the day; no other bright spot within 60 m; not seen in Aug 2024 at the place carried back with the ice",0.11,0.44,0.17,0.28
+122,2720301.7,1207301.3,2025-09-18t0913,gear,0.5,natural,plant,0.01,0.04,0.01,0.94
+123,2622490.8,1110175.4,2025-09-06t1006,body or clothing,0.5,natural,"same place and shape 2023, 2024 (2x), 2025 (2x)",0.01,0.04,0.01,0.94
+124,2643333.9,1109241.8,2025-09-06t1132,unclear object,0.45,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+125,2669513.4,1144204.2,2025-09-06t0909,unclear object,0.45,living,"small brown thing at the edge of the shade, same 6 minutes later, 5 m from people who moved: pack or person",0.02,0.1,0.83,0.05
+126,2622741.4,1089614.4,2025-09-06t1048,unclear object,0.45,natural,"tan stone, similar stones around",0.01,0.04,0.01,0.94
+127,2656466.4,1159130.0,2025-09-18t1046,unclear object,0.45,natural,"tan stone, similar boulder 4 m N",0.01,0.04,0.01,0.94
+128,2631518.4,1093958.8,2025-09-06t1116,body or clothing,0.42,natural,"same 2023, 2024",0.01,0.04,0.01,0.94
+129,2656249.7,1152458.9,2025-09-18t1126,unclear object,0.4,natural,"same 2023, 2024",0.01,0.04,0.01,0.94
+130,2642522.9,1109573.4,2025-09-06t1139,unclear object,0.4,installation,"timber beam 4.7 x 0.5 m, not there in 2024",0.01,0.05,0.92,0.02
+131,2660624.3,1154382.7,2025-09-18t1118,unclear object,0.4,natural,"tuft, others around it",0.01,0.04,0.01,0.94
+132,2630931.5,1105589.8,2025-09-19t1053,gear,0.4,unclear,"orange-red dot with a melt hole, same 10 minutes later; 78 places of like colour within 1 km",0.04,0.4,0.14,0.42
+133,2662752.5,1163878.5,2025-09-18t0957,unclear object,0.4,natural,"plants in a rock crack, others around",0.01,0.04,0.01,0.94
+134,2632443.3,1137234.9,2025-09-19t1013,unclear object,0.4,natural,"green cushion on rock, same on both flights",0.01,0.04,0.01,0.94
+135,2656156.7,1154501.5,2025-09-18t1110,unclear object,0.4,installation?,"new since Aug 2024: white-grey tray or box 1.0 x 0.8 m, 0.8 m high, and 9-14 m east boards, a square plate 1 m, a light blue container, a grey sheet 2 x 2 m: camp or store of people",0.02,0.25,0.7,0.03
+136,2629079.3,1091953.1,2025-09-06t1040,living person,0.4,living,"one photo, at the edge of a crack; another person with standing shadow 12 m away",0.005,0.015,0.97,0.01
+137,2673593.7,1161765.1,2025-09-18t0943,unclear object,0.4,natural,"same 2023, 2024: plant",0.01,0.04,0.01,0.94
+138,2658679.6,1157936.5,2025-09-18t1016,unclear object,0.4,natural,"moves with the ice, dark green in Aug 2024, yellow in Sep 2025: plant in autumn colour",0.01,0.04,0.01,0.94
+139,2654881.6,1155026.8,2025-09-18t1102,gear,0.38,gear,"sky-blue piece on the ice, same 8 minutes later",0.04,0.78,0.08,0.1
+140,2657446.4,1154408.2,2025-09-18t1118,body or clothing,0.37,natural,"same 2023, 2024",0.01,0.04,0.01,0.94
+141,2623164.9,1090309.3,2025-09-06t1048,unclear object,0.35,natural,"dark soil in a hollow, same 2024",0.01,0.04,0.01,0.94
+142,2719040.6,1205794.6,2025-09-18t0920,unclear object,0.35,natural,tan stone with shadow,0.02,0.1,0.03,0.85
+143,2672716.9,1159946.5,2025-09-18t0943,gear,0.35,installation,"pole of about 4 m in the ice (lines fan out differently 6 min later from the same foot), measuring pole on the Rhone glacier",0.01,0.05,0.92,0.02
+144,2671153.6,1168304.4,2025-09-18t0949,unclear object,0.35,natural,same 2024 (2x): plant,0.01,0.04,0.01,0.94
+145,2624519.8,1105948.4,2025-09-06t1054,gear,0.35,unclear,"dark blue piece between stones, same 10 minutes later, not there in Aug 2023 (ground matches weakly); six plant-like spots of nearly the same colour within 55 m",0.05,0.36,0.04,0.55
+146,2672967.0,1163325.7,2025-09-18t0943,unclear object,0.35,natural,same 2024: plant,0.01,0.04,0.01,0.94
+147,2657361.3,1154526.4,2025-09-18t1118,unclear object,0.35,natural,remains of snow or glint,0.01,0.08,0.11,0.8
+148,2669518.6,1144205.7,2025-09-06t0909,unclear object,0.33,living,"in the shade, gone 6 minutes later",0.0,0.02,0.97,0.01
+149,2622995.0,1090403.7,2025-09-06t1048,unclear object,0.33,natural,"same 2023, 2024: moss",0.01,0.04,0.01,0.94
+150,2655943.6,1157621.4,2025-09-18t1016,unclear object,0.33,natural,"same 2023, 2024: plant",0.01,0.04,0.01,0.94
+151,2671888.2,1160626.7,2025-09-18t0949,unclear object,0.32,natural,"same 2024, green: plant",0.01,0.04,0.01,0.94
+152,2658948.8,1158182.7,2025-09-18t1016,unclear object,0.3,natural,"same place Aug 2024, both 2025 flights: plant",0.01,0.04,0.01,0.94
+153,2658679.2,1155061.6,2025-09-18t1118,unclear object,0.3,natural,"stone block, same 2024; plants below",0.01,0.04,0.01,0.94
+154,2672315.4,1169429.5,2025-09-18t0943,unclear object,0.3,natural,maroon rock patch beside snow,0.01,0.04,0.01,0.94
+155,2655420.7,1157247.6,2025-09-18t1016,unclear object,0.3,natural,"tuft, others beside it",0.01,0.04,0.01,0.94
+156,2658646.7,1155110.5,2025-09-18t1118,unclear object,0.3,natural,"ground stain, same 2024",0.01,0.04,0.01,0.94
+157,2657351.6,1154503.1,2025-09-18t1118,unclear object,0.3,natural,wet strip at the foot of a rock,0.01,0.04,0.01,0.94
+158,2659615.2,1154172.0,2025-09-18t1118,unclear object,0.3,natural,"same 2023, 2024",0.01,0.04,0.01,0.94
+159,2647265.4,1141750.6,2025-09-06t1215,unclear object,0.3,natural,plant or moss,0.01,0.04,0.01,0.94
+160,2642693.5,1113144.3,2025-09-06t1126,unclear object,0.3,natural,shade in a crack,0.01,0.04,0.01,0.94
+161,2632424.0,1137261.8,2025-09-19t1013,unclear object,0.3,natural,"green dot on rock, same on both flights: plant",0.01,0.04,0.01,0.94
+162,2659213.5,1157026.1,2025-09-18t1016,unclear object,0.3,natural,"moves with the ice, green in 2023, 2024 and 2025: moss or plant",0.01,0.04,0.01,0.94
+163,2656552.3,1159149.8,2025-09-18t1046,unclear object,0.3,natural,plant or moss,0.01,0.04,0.01,0.94
+164,2657623.1,1153523.7,2025-09-18t1118,unclear object,0.3,unclear,"dark blue-black piece, same 8 minutes later, 270 m from a camp",0.05,0.33,0.1,0.52
+165,2619175.7,1106335.8,2025-09-06t0949,unclear object,0.3,natural,"brown slate, more of it around",0.01,0.04,0.01,0.94
+166,2658434.8,1157917.4,2025-09-18t1016,unclear object,0.3,natural,"moves with the ice, strong infrared in Aug 2024, plants around: plant",0.01,0.04,0.01,0.94
+167,2631522.7,1095024.6,2025-09-06t1116,unclear object,0.3,natural,"plants, more around",0.01,0.04,0.01,0.94
+168,2621394.7,1110652.8,2025-09-06t0957,unclear object,0.3,natural,"same 2023, 2024: plant in a crack",0.01,0.04,0.01,0.94
+169,2643952.0,1110468.2,2025-09-06t1126,gear,0.3,natural,"band in the rock, same 2024",0.01,0.04,0.01,0.94
+170,2604549.1,1135762.5,2025-09-06t0942,unclear object,0.3,natural,"same 2023, 2024, 2026",0.01,0.04,0.01,0.94
+171,2621359.5,1110585.1,2025-09-06t0957,unclear object,0.3,natural,same 2024: plant in a crack,0.01,0.04,0.01,0.94
+172,2718893.5,1206103.8,2025-09-18t0920,unclear object,0.3,natural,"same 2024, 2026: plant",0.01,0.04,0.01,0.94
+173,2649335.2,1143516.8,2025-09-06t1215,unclear object,0.3,natural?,"dark blue spot beside a pale stone, 20 m from people",0.02,0.16,0.2,0.62
+174,2670904.4,1168452.3,2025-09-18t0949,unclear object,0.3,natural,same 2024: plant,0.01,0.04,0.01,0.94
+175,2631445.4,1094552.5,2025-09-06t1116,unclear object,0.3,natural,"same 2023, 2024: soil by a boulder",0.01,0.04,0.01,0.94
+176,2659229.1,1157271.4,2025-09-18t1016,unclear object,0.3,natural,"flat dark patch, same shape 2022 to 2025, moves with the ice: moss",0.01,0.04,0.01,0.94
+177,2657688.5,1154209.1,2025-09-18t1118,unclear object,0.3,natural,"green, small in Aug 2024, larger in 2025, ground does not move: plant",0.01,0.05,0.01,0.93
+178,2657176.0,1153597.8,2025-09-18t1118,unclear object,0.3,natural,"same 2023, 2024",0.01,0.04,0.01,0.94
+179,2652856.0,1153556.8,2025-09-18t1102,unclear object,0.3,natural,plant or moss,0.01,0.04,0.01,0.94
+180,2652762.8,1151896.3,2025-09-18t1102,unclear object,0.3,natural,"shadow behind a standing slab, slab also there in 2023 and 2024, moves with the ice",0.01,0.04,0.01,0.94
+181,2643309.3,1109301.6,2025-09-06t1132,unclear object,0.3,living,known from an earlier round: known person (1),0.0,0.01,0.98,0.01
+182,2642999.3,1109568.8,2025-09-06t1132,unclear object,0.3,installation?,red-orange stick with pale end,0.02,0.4,0.54,0.04
+183,2631680.5,1138744.3,2025-09-19t1013,unclear object,0.3,natural,"rock coming through the snow, others around",0.01,0.04,0.01,0.94
+184,2647270.3,1141769.6,2025-09-06t1215,unclear object,0.25,natural,small brown stone or animal beside 268,0.005,0.02,0.005,0.97
+185,2660595.9,1154364.0,2025-09-18t1118,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+186,2717933.2,1206688.5,2025-09-18t0913,unclear object,0.25,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+187,2672661.5,1159291.7,2025-09-18t0943,unclear object,0.25,natural,"plant in a crack, same place 2024",0.005,0.02,0.005,0.97
+188,2630979.6,1137487.0,2025-09-19t1005,unclear object,0.25,natural,lens in the rock,0.005,0.02,0.005,0.97
+189,2669837.2,1144981.4,2025-09-06t0909,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+190,2659302.9,1159276.0,2025-09-18t1102,unclear object,0.25,natural,"dark spot, shade or dirt",0.005,0.02,0.005,0.97
+191,2658647.6,1155005.5,2025-09-18t1118,unclear object,0.25,natural,"dark spot, shade or dirt",0.005,0.02,0.005,0.97
+192,2622794.5,1089653.0,2025-09-06t1048,unclear object,0.25,natural,"three tan slivers, more of the same colour around: stone (or wood)",0.01,0.08,0.04,0.87
+193,2632240.7,1137327.6,2025-09-19t1005,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+194,2660906.2,1154392.2,2025-09-18t1118,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+195,2659640.6,1155759.2,2025-09-18t1046,unclear object,0.25,natural,"dark spot, shade or dirt",0.005,0.02,0.005,0.97
+196,2604030.1,1137338.3,2025-09-06t0933,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+197,2659224.0,1153722.5,2025-09-18t1118,unclear object,0.25,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+198,2631662.6,1094594.1,2025-09-06t1116,unclear object,0.25,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+199,2631885.1,1137354.8,2025-09-19t1005,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+200,2659777.9,1156787.1,2025-09-18t1016,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+201,2668964.5,1143932.2,2025-09-06t0909,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+202,2719589.9,1206670.2,2025-09-18t0913,unclear object,0.25,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+203,2717533.4,1207156.7,2025-09-18t0913,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+204,2662926.3,1164276.8,2025-09-18t0957,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+205,2720067.6,1207177.7,2025-09-18t0913,unclear object,0.25,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+206,2658664.5,1153356.0,2025-09-18t1118,unclear object,0.25,natural,maroon stone,0.005,0.02,0.005,0.97
+207,2631196.1,1103541.6,2025-09-19t1053,unclear object,0.25,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+208,2628605.4,1090391.9,2025-09-06t1048,unclear object,0.22,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+209,2661325.4,1153524.5,2025-09-18t1126,unclear object,0.22,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+210,2603759.6,1136028.3,2025-09-06t0933,unclear object,0.22,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+211,2604034.7,1137326.8,2025-09-06t0933,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+212,2653946.2,1151353.3,2025-09-18t1126,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+213,2620513.1,1108266.2,2025-09-06t0949,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+214,2622195.4,1101757.6,2025-09-06t1023,unclear object,0.2,natural,tan stone lit by the sun in a crack,0.02,0.1,0.03,0.85
+215,2656760.1,1152115.0,2025-09-18t1126,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+216,2631584.2,1093933.8,2025-09-06t1116,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+217,2654516.0,1159607.0,2025-09-18t1046,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+218,2655917.2,1157607.0,2025-09-18t1016,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+219,2656454.2,1152647.3,2025-09-18t1126,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+220,2654020.7,1160048.4,2025-09-18t1046,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+221,2622777.8,1090295.4,2025-09-06t1048,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+222,2622952.5,1090382.4,2025-09-06t1048,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+223,2657776.5,1153832.0,2025-09-18t1118,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+224,2669251.0,1144586.2,2025-09-06t0909,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+225,2623587.5,1105364.7,2025-09-06t1023,unclear object,0.2,natural,dirt,0.005,0.02,0.005,0.97
+226,2656683.0,1152121.6,2025-09-18t1126,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+227,2671013.3,1168200.6,2025-09-18t0949,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+228,2661486.5,1157249.9,2025-09-18t1016,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+229,2660398.3,1154242.7,2025-09-18t1118,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+230,2603993.9,1137339.8,2025-09-06t0933,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+231,2660212.6,1156860.2,2025-09-18t1016,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+232,2658656.7,1155720.7,2025-09-18t1046,unclear object,0.2,natural,stone in the shade,0.005,0.02,0.005,0.97
+233,2657405.9,1153503.0,2025-09-18t1118,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+234,2644996.3,1107940.9,2025-09-06t1126,unclear object,0.2,natural,"dot, plants around",0.005,0.02,0.005,0.97
+235,2630101.5,1090826.2,2025-09-06t1040,unclear object,0.2,natural,white stone and plants,0.005,0.02,0.005,0.97
+236,2658636.8,1152451.5,2025-09-18t1126,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+237,2631863.9,1094095.4,2025-09-06t1116,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+238,2630331.7,1095499.0,2025-09-06t1116,unclear object,0.2,natural,dark stone or sunlit snow on snow in the shade,0.005,0.02,0.005,0.97
+239,2672970.5,1159505.5,2025-09-18t0943,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+240,2657034.1,1153388.5,2025-09-18t1118,unclear object,0.2,natural,rock,0.005,0.02,0.005,0.97
+241,2670176.1,1169202.5,2025-09-18t0949,unclear object,0.2,natural,"snow left in a hollow: same colour and brightness as real snow of the same flight (NIR/R 0.92 against 0.91, NIR/B 2.62 against 2.64); 6 m away in 2023 and 2024 while the ground stayed",0.01,0.08,0.03,0.88
+242,2659254.5,1154139.0,2025-09-18t1118,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+243,2648914.3,1142183.6,2025-09-06t1215,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+244,2672266.6,1160206.6,2025-09-18t0943,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+245,2630326.4,1095482.6,2025-09-06t1116,unclear object,0.2,natural,dark stone or sunlit snow on snow in the shade,0.005,0.02,0.005,0.97
+246,2662483.2,1163522.7,2025-09-18t0957,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+247,2650579.3,1163244.6,2025-09-18t1022,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+248,2620482.7,1106967.6,2025-09-06t0957,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+249,2658551.8,1152447.4,2025-09-18t1126,unclear object,0.2,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+250,2647964.2,1140590.2,2025-09-06t1215,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+251,2673083.2,1159711.4,2025-09-18t0943,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+252,2631538.6,1094053.7,2025-09-06t1116,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+253,2652349.2,1152468.9,2025-09-18t1102,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+254,2660478.0,1154344.5,2025-09-18t1118,unclear object,0.2,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+255,2631918.9,1102024.2,2025-09-19t1103,unclear object,0.18,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+256,2662950.2,1164285.9,2025-09-18t0957,unclear object,0.18,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+257,2631754.3,1093934.3,2025-09-06t1116,unclear object,0.18,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+258,2629962.6,1138638.2,2025-09-19t1005,unclear object,0.18,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+259,2673063.4,1159716.1,2025-09-18t0943,unclear object,0.17,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+260,2647434.3,1157822.6,2025-09-18t1037,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+261,2670376.4,1170311.2,2025-09-18t0949,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+262,2718102.3,1206160.0,2025-09-18t0920,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+263,2661331.1,1153529.4,2025-09-18t1126,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+264,2719368.5,1207276.6,2025-09-18t0913,unclear object,0.15,natural,dark streak,0.005,0.02,0.005,0.97
+265,2719317.7,1207292.3,2025-09-18t0913,unclear object,0.15,natural,crossing of cracks in the ice,0.005,0.02,0.005,0.97
+266,2620618.0,1108225.4,2025-09-06t0957,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+267,2630450.0,1090599.8,2025-09-06t1048,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+268,2670275.7,1144869.1,2025-09-06t0909,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+269,2647262.9,1141769.6,2025-09-06t1215,unclear object,0.15,natural,round olive-brown thing with short shadow: mossy stone or lying animal,0.02,0.1,0.03,0.85
+270,2717510.2,1206658.0,2025-09-18t0913,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+271,2660590.8,1154327.4,2025-09-18t1118,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+272,2669093.3,1144437.0,2025-09-06t0909,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+273,2642114.8,1113873.6,2025-09-06t1132,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+274,2603684.4,1137346.2,2025-09-06t0933,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+275,2604481.8,1137527.1,2025-09-06t0933,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+276,2661483.7,1157549.2,2025-09-18t1016,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+277,2631461.9,1094509.7,2025-09-06t1116,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+278,2649297.4,1142613.7,2025-09-06t1215,unclear object,0.15,natural,brown stones,0.005,0.02,0.005,0.97
+279,2660266.8,1154255.3,2025-09-18t1118,unclear object,0.15,natural,"two dark spots with pale rim, same after 8 minutes",0.02,0.08,0.15,0.75
+280,2718772.1,1206937.3,2025-09-18t0913,unclear object,0.15,natural,"dark spot, shade or dirt",0.005,0.02,0.005,0.97
+281,2670313.2,1144880.7,2025-09-06t0909,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+282,2717572.7,1206694.2,2025-09-18t0913,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+283,2672012.5,1163705.6,2025-09-18t0943,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+284,2620757.1,1110921.4,2025-09-06t0949,unclear object,0.15,natural,plant,0.005,0.02,0.005,0.97
+285,2623210.7,1090099.6,2025-09-06t1048,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+286,2623170.3,1089756.6,2025-09-06t1048,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+287,2619446.4,1111244.8,2025-09-06t0949,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+288,2624027.4,1091170.4,2025-09-06t1040,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+289,2609045.0,1139096.4,2025-09-06t0933,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+290,2655591.6,1156258.1,2025-09-18t1102,unclear object,0.15,natural,soil in a rock crack,0.005,0.02,0.005,0.97
+291,2654217.4,1155489.5,2025-09-18t1102,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+292,2656241.7,1152122.5,2025-09-18t1126,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+293,2621323.5,1110639.2,2025-09-06t0957,unclear object,0.15,natural,hollow with soil,0.005,0.02,0.005,0.97
+294,2631709.3,1094081.5,2025-09-06t1116,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+295,2630464.2,1090589.4,2025-09-06t1048,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+296,2658555.6,1152452.8,2025-09-18t1126,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+297,2657669.2,1153755.6,2025-09-18t1118,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+298,2622619.3,1090305.0,2025-09-06t1048,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+299,2620767.4,1110935.8,2025-09-06t0949,unclear object,0.15,natural,plant,0.005,0.02,0.005,0.97
+300,2658710.6,1155676.6,2025-09-18t1046,unclear object,0.15,natural,"dark spot, shade or dirt",0.005,0.02,0.005,0.97
+301,2650663.3,1163304.6,2025-09-18t1022,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+302,2662815.6,1163881.0,2025-09-18t0957,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+303,2603601.0,1137541.0,2025-09-06t0933,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+304,2630294.5,1095587.8,2025-09-06t1116,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+305,2605027.7,1138138.7,2025-09-06t0933,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+306,2657461.0,1154432.4,2025-09-18t1118,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+307,2660067.8,1156916.2,2025-09-18t1016,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+308,2608984.3,1139109.7,2025-09-06t0933,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+309,2628577.0,1090374.9,2025-09-06t1048,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+310,2720031.4,1207204.5,2025-09-18t0913,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+311,2718918.5,1207078.0,2025-09-18t0913,unclear object,0.15,natural,"orange dot 0.3 x 0.15 m, 15 similar within 1 km",0.02,0.1,0.03,0.85
+312,2656065.7,1159636.8,2025-09-18t1022,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+313,2623247.4,1111952.6,2025-09-06t1015,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+314,2654162.0,1161619.0,2025-09-18t1022,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+315,2623207.5,1090330.7,2025-09-06t1048,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+316,2718051.1,1206796.7,2025-09-18t0913,unclear object,0.15,natural,brown stone,0.005,0.02,0.005,0.97
+317,2656236.3,1159528.6,2025-09-18t1046,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+318,2662576.4,1163728.0,2025-09-18t0957,unclear object,0.15,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+319,2717522.2,1206684.8,2025-09-18t0913,unclear object,0.15,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+320,2631487.2,1094423.9,2025-09-06t1116,unclear object,0.13,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+321,2631027.1,1094051.1,2025-09-06t1116,unclear object,0.13,natural,rock,0.005,0.02,0.005,0.97
+322,2620649.2,1110939.3,2025-09-06t0949,unclear object,0.12,natural,plants by a pale stone,0.005,0.02,0.005,0.97
+323,2631031.8,1095133.5,2025-09-06t1116,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+324,2631578.6,1094073.9,2025-09-06t1116,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+325,2623421.3,1090432.8,2025-09-06t1048,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+326,2621619.2,1110563.3,2025-09-06t0957,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+327,2656209.1,1159570.6,2025-09-18t1046,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+328,2669086.8,1144421.0,2025-09-06t0909,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+329,2629412.1,1091532.9,2025-09-06t1040,unclear object,0.12,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+330,2661135.1,1157284.5,2025-09-18t1016,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+331,2658099.9,1157874.9,2025-09-18t1016,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+332,2622760.3,1089615.0,2025-09-06t1048,unclear object,0.12,natural,tan sliver of stone,0.01,0.08,0.04,0.87
+333,2655619.8,1157394.1,2025-09-18t1016,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+334,2658711.1,1153438.5,2025-09-18t1118,unclear object,0.12,natural,glint: gone 8 minutes later,0.01,0.1,0.04,0.85
+335,2658593.6,1152375.3,2025-09-18t1126,unclear object,0.12,natural,maroon stone,0.005,0.02,0.005,0.97
+336,2659087.0,1157786.2,2025-09-18t1016,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+337,2659124.0,1157033.5,2025-09-18t1016,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+338,2642839.7,1109284.1,2025-09-06t1132,unclear object,0.12,natural,dirt,0.005,0.02,0.005,0.97
+339,2661372.8,1153544.6,2025-09-18t1126,unclear object,0.12,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+340,2630103.0,1105011.4,2025-09-19t1043,unclear object,0.12,natural,tan sliver of stone,0.005,0.02,0.005,0.97
+341,2622850.7,1090446.4,2025-09-06t1048,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+342,2661836.9,1157847.8,2025-09-18t1016,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+343,2630449.2,1095189.6,2025-09-06t1116,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+344,2620781.1,1110934.6,2025-09-06t0949,unclear object,0.12,natural,plant,0.005,0.02,0.005,0.97
+345,2631402.1,1094576.7,2025-09-06t1116,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+346,2605214.0,1136065.6,2025-09-06t0942,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+347,2631729.5,1094725.3,2025-09-06t1116,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+348,2660576.5,1157020.8,2025-09-18t1016,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+349,2623194.5,1090375.7,2025-09-06t1048,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+350,2654505.6,1161024.3,2025-09-18t1022,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+351,2650734.4,1157443.3,2025-09-18t1031,unclear object,0.12,natural,ochre stone with shadow,0.005,0.02,0.005,0.97
+352,2632891.5,1094958.1,2025-09-06t1116,unclear object,0.12,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+353,2654061.6,1152478.2,2025-09-18t1110,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+354,2644254.0,1110973.0,2025-09-06t1126,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+355,2655024.2,1151514.1,2025-09-18t1126,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+356,2631421.4,1094547.3,2025-09-06t1116,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+357,2645202.0,1108383.0,2025-09-06t1126,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+358,2719137.8,1206982.1,2025-09-18t0913,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+359,2670459.2,1144895.2,2025-09-06t0909,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+360,2672148.5,1164012.8,2025-09-18t0943,unclear object,0.12,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+361,2658838.4,1153096.2,2025-09-18t1126,unclear object,0.12,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+362,2626779.8,1091606.9,2025-09-06t1040,unclear object,0.12,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+363,2631619.8,1137200.0,2025-09-19t1005,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+364,2603289.4,1136864.8,2025-09-06t0933,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+365,2609293.2,1137694.9,2025-09-06t0933,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+366,2647681.7,1158727.9,2025-09-18t1037,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+367,2620520.2,1110945.1,2025-09-06t0949,unclear object,0.1,natural,plants at a crack,0.005,0.02,0.005,0.97
+368,2718974.8,1207297.6,2025-09-18t0913,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+369,2605576.3,1137876.9,2025-09-06t0933,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+370,2603987.6,1137313.8,2025-09-06t0933,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+371,2619084.0,1108615.8,2025-09-06t0949,unclear object,0.1,natural,dirt star on ice,0.005,0.02,0.005,0.97
+372,2622421.1,1110175.1,2025-09-06t1006,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+373,2648278.6,1159611.7,2025-09-18t1031,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+374,2649281.4,1142611.2,2025-09-06t1215,unclear object,0.1,natural,brown stone,0.005,0.02,0.005,0.97
+375,2643970.0,1109502.6,2025-09-06t1126,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+376,2605539.8,1137899.4,2025-09-06t0933,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+377,2630633.3,1095256.9,2025-09-06t1116,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+378,2663237.2,1164205.3,2025-09-18t0957,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+379,2657238.0,1153583.5,2025-09-18t1118,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+380,2658008.5,1153694.7,2025-09-18t1118,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+381,2643909.1,1109270.6,2025-09-06t1126,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+382,2620798.2,1110884.3,2025-09-06t0949,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+383,2655403.5,1151882.2,2025-09-18t1126,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+384,2622953.3,1090421.6,2025-09-06t1048,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+385,2630048.3,1095443.1,2025-09-06t1116,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+386,2670986.5,1169983.7,2025-09-18t0943,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+387,2619166.8,1110478.2,2025-09-06t0949,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+388,2622207.1,1101474.2,2025-09-06t1023,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+389,2661785.0,1157486.5,2025-09-18t1016,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+390,2658625.0,1152444.5,2025-09-18t1126,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+391,2657121.1,1153443.1,2025-09-18t1118,unclear object,0.1,natural,rock,0.005,0.02,0.005,0.97
+392,2662267.2,1157374.4,2025-09-18t1016,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+393,2668801.9,1143939.0,2025-09-06t0909,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+394,2623190.6,1089719.8,2025-09-06t1048,unclear object,0.1,natural,green plants in a rock crack,0.005,0.02,0.005,0.97
+395,2656195.4,1159575.9,2025-09-18t1022,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+396,2670286.6,1144879.1,2025-09-06t0909,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+397,2657115.5,1154432.2,2025-09-18t1118,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+398,2623230.1,1089605.6,2025-09-06t1048,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+399,2718054.6,1206854.5,2025-09-18t0913,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+400,2657185.3,1153601.1,2025-09-18t1118,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+401,2670620.2,1169576.6,2025-09-18t0949,unclear object,0.1,natural,green plants,0.005,0.02,0.005,0.97
+402,2610165.2,1137363.5,2025-09-06t0942,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+403,2602459.7,1137349.0,2025-09-06t0933,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+404,2605374.0,1137974.3,2025-09-06t0933,unclear object,0.1,natural,"plant or moss: green or olive, very bright in infrared",0.005,0.02,0.005,0.97
+405,2660885.9,1153506.8,2025-09-18t1126,unclear object,0.1,natural,"stone: tan, brown or maroon, sharp edges or same kind of stone all around",0.005,0.02,0.005,0.97
+406,2630261.4,1095380.4,2025-09-06t1116,unclear object,0.08,natural,sunlit bits of snow in the shade,0.005,0.02,0.005,0.97

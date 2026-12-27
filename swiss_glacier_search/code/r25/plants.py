@@ -1,0 +1,8 @@
+"""plants.py: colour range of plants for every 2025 flight day, from infrared-bright things beside the ice that have many alike neighbours, in good light -> plants.csv; and how living people and painted cloth lie against it"""
+import pandas as pd,numpy as np; S="/data/glacier_work"; a=pd.read_pickle(S+"/search/r46/work/i25_real.pkl"); p=pd.read_pickle(S+"/search/r46/work/i25_painted.pkl"); a["day"]=a.flight.str[4:14]; a["GR"]=a.gr.astype(float); a["BG"]=(a.br/a.gr).astype(float); b=a[(~a.A.astype(bool))&(a.nr>1.9)&(a.area>=.1)&(a.n40>=8)&(a.ground>.25)]
+print(b.groupby("day")[["GR","BG"]].quantile([.05,.1,.25,.5,.75,.8,.9,.95]).unstack().round(2).to_string()); o=b.groupby("day").agg(n=("E","size"),GR_low=("GR",lambda x:x.quantile(.07)),BG_high=("BG",lambda x:x.quantile(.88))).round(3); print(o.to_string()); o.to_csv(S+"/search/r25/plants.csv")
+from scipy.spatial import cKDTree
+q=pd.read_csv(S+"/search/score/people/people.csv"); pe=q[q.kind=="person"] if "kind" in q else q; d,i=cKDTree(pe[["E","N"]].values).query(a[["E","N"]].values,distance_upper_bound=1.); h=a[np.isfinite(d)]
+f=lambda t:(t.GR>=t.day.map(o.GR_low)-.04)&(t.BG<=t.day.map(o.BG_high)+.03)
+print("plants inside",f(b).mean().round(2),"| things at living people",len(h),"inside the plant range %.2f"%f(h).mean(),"| all things on ice with ratio>1.45:",len(a[a.A.astype(bool)&(a.nr>1.45)]),"inside %.2f"%f(a[a.A.astype(bool)&(a.nr>1.45)]).mean())
+p["day"]=p.flight.str[4:14]; p["GR"]=p.gr.astype(float); p["BG"]=(p.br/p.gr).astype(float); c=[c for c in p.columns if "cloth" in c]; print("painted",len(p),"inside the plant range",f(p).groupby(p[c[0]] if c else p.kind).mean().round(2).to_dict())

@@ -1,0 +1,2 @@
+from things import *
+A=pd.read_pickle(O+"pranked.pkl"); X=pd.read_pickle(O+"ranked.pkl"); a=A[A.ok].drop_duplicates("id").sample(20,random_state=1).copy(); x=X[X.known|(X["rank"]<200)].sample(20,random_state=3).copy(); a["pid"]=a.id; a["pv"]=a.v; x["pid"]=-1; x["pv"]=-1; F=pd.concat([a,x],ignore_index=True); F["sheet"]=900; F["idx"]=np.arange(len(F)); F.to_pickle(O+"final.pkl"); print(F[["idx","kind","clothing","surface","zone"]].to_string())
