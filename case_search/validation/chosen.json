@@ -1,0 +1,12 @@
+{
+ "method": "B1",
+ "keep": null,
+ "wide": 1000,
+ "why": "RULES.md: B1m and B2 do not beat B1 on more than half of the held-out cases; no time limit and 1000 m widening from the tuning cases",
+ "real_share": {
+  "50": 0.6666666666666666,
+  "80": 0.8888888888888888
+ },
+ "shares": null,
+ "note": "real_share = part of the held-out finds that lay inside the zone (6 and 8 of 9)"
+}

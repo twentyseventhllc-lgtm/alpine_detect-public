@@ -20,3 +20,4 @@ case_search/private/
 
 # Height, ice and speed grids of case_search, rebuilt by case_search/flow (about 0.2 GB)
 work/case_search/
+work/case_search_igm/

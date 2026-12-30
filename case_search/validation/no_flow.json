@@ -1,0 +1,118 @@
+{
+ "cases": {
+  "GAU1946": {
+   "set": "held out",
+   "B1": 0.167,
+   "distance": 0.643,
+   "loss_map": 0.626,
+   "middle_travel_m": 1091
+  },
+  "P03": {
+   "set": "held out",
+   "B1": 0.032,
+   "distance": 0.019,
+   "loss_map": 0.015,
+   "middle_travel_m": 73
+  },
+  "P04": {
+   "set": "held out",
+   "B1": 0.117,
+   "distance": 0.037,
+   "loss_map": 0.11,
+   "middle_travel_m": 0
+  },
+  "P07": {
+   "set": "held out",
+   "B1": 0.325,
+   "distance": 0.225,
+   "loss_map": 0.393,
+   "middle_travel_m": 132
+  },
+  "P09": {
+   "set": "held out",
+   "B1": 0.226,
+   "distance": 0.231,
+   "loss_map": 0.243,
+   "middle_travel_m": 39
+  },
+  "P10": {
+   "set": "held out",
+   "B1": 0.091,
+   "distance": 0.274,
+   "loss_map": 0.206,
+   "middle_travel_m": 24
+  },
+  "P11": {
+   "set": "held out",
+   "B1": 0.891,
+   "distance": 0.862,
+   "loss_map": 0.804,
+   "middle_travel_m": 15
+  },
+  "STE2004": {
+   "set": "held out",
+   "B1": 0.105,
+   "distance": 0.273,
+   "loss_map": 0.413,
+   "middle_travel_m": 12
+  },
+  "WEN1974": {
+   "set": "held out",
+   "B1": 0.22,
+   "distance": 0.243,
+   "loss_map": 0.24,
+   "middle_travel_m": 16
+  },
+  "ALE1926": {
+   "set": "tuning",
+   "B1": 0.071,
+   "distance": 0.6,
+   "loss_map": 0.61,
+   "middle_travel_m": 3974
+  },
+  "JFF1968": {
+   "set": "tuning",
+   "B1": 0.024,
+   "distance": 0.362,
+   "loss_map": 0.332,
+   "middle_travel_m": 4125
+  },
+  "P01": {
+   "set": "tuning",
+   "B1": 0.092,
+   "distance": 0.079,
+   "loss_map": 0.079,
+   "middle_travel_m": 47
+  },
+  "P02": {
+   "set": "tuning",
+   "B1": 0.16,
+   "distance": 0.147,
+   "loss_map": 0.146,
+   "middle_travel_m": 27
+  }
+ },
+ "held_out": {
+  "distance": {
+   "median": 0.243,
+   "B1_better": [
+    5,
+    9
+   ]
+  },
+  "loss_map": {
+   "median": 0.243,
+   "B1_better": [
+    6,
+    9
+   ]
+  },
+  "B1": {
+   "median": 0.167,
+   "B1_better": [
+    0,
+    9
+   ]
+  }
+ }
+}

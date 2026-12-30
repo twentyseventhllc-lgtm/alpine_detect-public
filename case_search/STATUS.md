@@ -6,10 +6,14 @@ Branch `case-search`, made from `claude/glacier-search-finds` (78cef9a). One loc
 |---|---|
 | 0 Audit | done, 30 Dec 2026 |
 | 1 Cases | done, 30 Dec 2026 |
-| 2 Validation | open |
+| 2 Validation | done, 30 Dec 2026: **not passed** |
 | 3 Maps | open |
 | 4 Rescore | open |
 | 5 Plan 2027 | open |
+
+## Phase 2: test on past finds
+
+**Not passed.** Median share searched before the find 15.4 % on 9 held-out cases (limit 10 %). Find inside the 80 % zone in 8 of 9 (limit 60 %), better than "anywhere in the melt zone" in 8 of 9. But only 4 to 5 of 9 better than a map without ice flow. All details: `validation/RESULTS.md`. Method used from here on: B1, widened by 1000 m.
 
 ## Phase 1: cases
 

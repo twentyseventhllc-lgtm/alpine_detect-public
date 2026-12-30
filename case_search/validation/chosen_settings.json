@@ -1,0 +1,29 @@
+{
+ "tau": null,
+ "wide": 1000,
+ "same_with_the_other_reading_of_5_percent": true,
+ "other_reading": [
+  null,
+  1000
+ ],
+ "mean_log_share": -3.1406881672017226,
+ "best": -3.169377949111689,
+ "cases_per_method": {
+  "B1": [
+   "ALE1926",
+   "JFF1968",
+   "P01",
+   "P02"
+  ],
+  "B1m": [
+   "ALE1926",
+   "JFF1968",
+   "P01",
+   "P02"
+  ],
+  "B2": [
+   "P01",
+   "P02"
+  ]
+ }
+}

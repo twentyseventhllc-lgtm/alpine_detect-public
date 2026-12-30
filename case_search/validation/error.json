@@ -1,0 +1,127 @@
+{
+ "morteratsch_distance": {
+  "B1": {
+   "at_surface": 0.39,
+   "distance_10_50_90_km": [
+    0.47,
+    1.78,
+    2.73
+   ],
+   "first_before": 0.38,
+   "share_closer_than_3500": 0.99
+  },
+  "B1m": {
+   "at_surface": 0.55,
+   "distance_10_50_90_km": [
+    1.33,
+    2.82,
+    3.92
+   ],
+   "first_before": 0.54,
+   "share_closer_than_3500": 0.79
+  },
+  "B2": {
+   "at_surface": 0.73,
+   "distance_10_50_90_km": [
+    1.68,
+    2.82,
+    3.89
+   ],
+   "first_before": 0.73,
+   "share_closer_than_3500": 0.79
+  }
+ },
+ "b1_error": {
+  "GAU1946": {
+   "years": 65.7,
+   "distance_to_middle_of_map": 1613,
+   "distance_to_nearest_10_percent": 333,
+   "spread_of_map": 953,
+   "middle_travel": 1091
+  },
+  "P03": {
+   "years": 74.9,
+   "distance_to_middle_of_map": 220,
+   "distance_to_nearest_10_percent": 195,
+   "spread_of_map": 783,
+   "middle_travel": 73
+  },
+  "P04": {
+   "years": 30.0,
+   "distance_to_middle_of_map": 610,
+   "distance_to_nearest_10_percent": 572,
+   "spread_of_map": 896,
+   "middle_travel": 0
+  },
+  "P07": {
+   "years": 47.7,
+   "distance_to_middle_of_map": 2716,
+   "distance_to_nearest_10_percent": 1040,
+   "spread_of_map": 1821,
+   "middle_travel": 132
+  },
+  "P09": {
+   "years": 31.0,
+   "distance_to_middle_of_map": 644,
+   "distance_to_nearest_10_percent": 556,
+   "spread_of_map": 1411,
+   "middle_travel": 39
+  },
+  "P10": {
+   "years": 33.9,
+   "distance_to_middle_of_map": 571,
+   "distance_to_nearest_10_percent": 159,
+   "spread_of_map": 1051,
+   "middle_travel": 24
+  },
+  "P11": {
+   "years": 4.4,
+   "distance_to_middle_of_map": 2971,
+   "distance_to_nearest_10_percent": 2082,
+   "spread_of_map": 775,
+   "middle_travel": 15
+  },
+  "STE2004": {
+   "years": 18.7,
+   "distance_to_middle_of_map": 596,
+   "distance_to_nearest_10_percent": 439,
+   "spread_of_map": 1741,
+   "middle_travel": 12
+  },
+  "WEN1974": {
+   "years": 40.7,
+   "distance_to_middle_of_map": 771,
+   "distance_to_nearest_10_percent": 199,
+   "spread_of_map": 905,
+   "middle_travel": 16
+  },
+  "ALE1926": {
+   "years": 86.3,
+   "distance_to_middle_of_map": 1825,
+   "distance_to_nearest_10_percent": 1020,
+   "spread_of_map": 3602,
+   "middle_travel": 3974
+  },
+  "JFF1968": {
+   "years": 54.1,
+   "distance_to_middle_of_map": 755,
+   "distance_to_nearest_10_percent": 385,
+   "spread_of_map": 1658,
+   "middle_travel": 4125
+  },
+  "P01": {
+   "years": 44.0,
+   "distance_to_middle_of_map": 1531,
+   "distance_to_nearest_10_percent": 351,
+   "spread_of_map": 1036,
+   "middle_travel": 47
+  },
+  "P02": {
+   "years": 33.7,
+   "distance_to_middle_of_map": 372,
+   "distance_to_nearest_10_percent": 118,
+   "spread_of_map": 851,
+   "middle_travel": 27
+  }
+ }
+}
