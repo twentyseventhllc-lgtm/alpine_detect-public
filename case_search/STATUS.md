@@ -9,7 +9,11 @@ Branch `case-search`, made from `claude/glacier-search-finds` (78cef9a). One loc
 | 2 Validation | done, 30 Dec 2026: **not passed** |
 | 3 Maps | done, 30 Dec 2026 |
 | 4 Rescore | done, 30 Dec 2026 |
-| 5 Plan 2027 | open |
+| 5 Plan 2027 | done, 30 Dec 2026 |
+
+## Phase 5: plan for summer 2027
+
+`plan/README.md` (actions by chance per franc), one page per zone, `plan/all_zones_2027.kml` and `.geojson`, `REPORT.md`.
 
 ## Phase 4: new chances for the old list
 
@@ -17,7 +21,7 @@ Branch `case-search`, made from `claude/glacier-search-finds` (78cef9a). One loc
 
 ## Phase 3: maps
 
-14 cases in `maps/out/`, table in `maps/README.md`. Highest chance to lie open: the companion of Corbassiere (47 %). The Rottal looked best at first (62 %), but a reviewer found that the model ignores avalanche snow and rubble there; corrected to 45 % at the end of summer 2026 and 10 % in an average summer 2027.
+14 cases in `maps/out/`, table in `maps/README.md`. Highest chance to lie open in summer 2027: the companion of Corbassiere (48 %) and somebody in the Rottal (46 %). Two reviewers found two mistakes in the Rottal numbers (avalanche snow ignored; melt of 2027 far too cold); both are corrected and described there.
 
 ## Phase 2: test on past finds
 
