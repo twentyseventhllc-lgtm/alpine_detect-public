@@ -1,0 +1,162 @@
+{
+ "id": "T_PIG2014",
+ "area": "PIG",
+ "date": 2014.3,
+ "grade": "C",
+ "summary": "Two ski tourers lost in fog between the top of the Pigne d'Arolla and the Vignettes hut, 18 April 2014. The area of the last phone signal is known to the rescuers but not published.",
+ "hypotheses": [
+  {
+   "name": "crevasse on or near the way down to the col",
+   "p": 0.4,
+   "kind": "route",
+   "line": [
+    [
+     2601300,
+     1093250
+    ],
+    [
+     2601500,
+     1092950
+    ],
+    [
+     2602000,
+     1092750
+    ],
+    [
+     2602350,
+     1092800
+    ],
+    [
+     2602700,
+     1093080
+    ]
+   ],
+   "sigma": 250,
+   "why": "their goal",
+   "depth": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "over the north side",
+   "p": 0.2,
+   "kind": "fall",
+   "line": [
+    [
+     2600900,
+     1093380
+    ],
+    [
+     2601300,
+     1093340
+    ],
+    [
+     2601900,
+     1093330
+    ],
+    [
+     2602350,
+     1093260
+    ]
+   ],
+   "sigma": 60,
+   "why": "fog",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "over the south cliffs",
+   "p": 0.2,
+   "kind": "fall",
+   "line": [
+    [
+     2601350,
+     1093050
+    ],
+    [
+     2601700,
+     1092700
+    ],
+    [
+     2602100,
+     1092600
+    ],
+    [
+     2602450,
+     1092650
+    ]
+   ],
+   "sigma": 60,
+   "why": "fog",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "wrong way south-west over the Brenay glacier",
+   "p": 0.12,
+   "kind": "area",
+   "line": [
+    [
+     2600300,
+     1093300
+    ],
+    [
+     2601200,
+     1093200
+    ],
+    [
+     2601100,
+     1092300
+    ],
+    [
+     2600500,
+     1091600
+    ],
+    [
+     2599700,
+     1092300
+    ]
+   ],
+   "sigma": 0,
+   "why": "fog",
+   "depth": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "elsewhere round the summit",
+   "p": 0.08,
+   "kind": "area",
+   "line": [
+    [
+     2600300,
+     1093900
+    ],
+    [
+     2602900,
+     1094300
+    ],
+    [
+     2603000,
+     1092000
+    ],
+    [
+     2600800,
+     1091500
+    ]
+   ],
+   "sigma": 0,
+   "why": "area only",
+   "depth": [
+    0,
+    30
+   ]
+  }
+ ]
+}

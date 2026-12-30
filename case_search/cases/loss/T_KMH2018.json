@@ -1,0 +1,166 @@
+{
+ "id": "T_KMH2018",
+ "area": "MAT",
+ "date": 2018.27,
+ "grade": "C",
+ "summary": "One ski tourer alone, last seen at the Klein Matterhorn top station at 09:10 on 7 April 2018. Route unknown, long search without result.",
+ "hypotheses": [
+  {
+   "name": "Schwarztor and Schwaerze glacier",
+   "p": 0.35,
+   "kind": "route",
+   "line": [
+    [
+     2626150,
+     1086600
+    ],
+    [
+     2626150,
+     1087300
+    ],
+    [
+     2626050,
+     1088000
+    ],
+    [
+     2625900,
+     1088700
+    ],
+    [
+     2625800,
+     1089400
+    ],
+    [
+     2625700,
+     1090100
+    ]
+   ],
+   "sigma": 250,
+   "why": "named by a guide; heavily crevassed",
+   "depth": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "plateau from the Klein Matterhorn to the Schwarztor",
+   "p": 0.2,
+   "kind": "route",
+   "line": [
+    [
+     2622700,
+     1087300
+    ],
+    [
+     2623300,
+     1086550
+    ],
+    [
+     2624200,
+     1086600
+    ],
+    [
+     2625200,
+     1086400
+    ],
+    [
+     2626100,
+     1086450
+    ]
+   ],
+   "sigma": 250,
+   "why": "way to get there; partly in Italy",
+   "depth": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "Theodul glacier, off the pistes",
+   "p": 0.2,
+   "kind": "area",
+   "line": [
+    [
+     2621000,
+     1088800
+    ],
+    [
+     2622300,
+     1088900
+    ],
+    [
+     2622600,
+     1087200
+    ],
+    [
+     2621200,
+     1086700
+    ]
+   ],
+   "sigma": 0,
+   "why": "way back to Zermatt",
+   "depth": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "Unterer Theodul glacier and glaciers under the Breithorn",
+   "p": 0.1,
+   "kind": "area",
+   "line": [
+    [
+     2622500,
+     1089800
+    ],
+    [
+     2625400,
+     1090000
+    ],
+    [
+     2625400,
+     1087900
+    ],
+    [
+     2622600,
+     1087800
+    ]
+   ],
+   "sigma": 0,
+   "why": "steep ski runs",
+   "depth": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "anywhere else in the box",
+   "p": 0.15,
+   "kind": "area",
+   "line": [
+    [
+     2618000,
+     1090500
+    ],
+    [
+     2627500,
+     1090500
+    ],
+    [
+     2627500,
+     1086000
+    ],
+    [
+     2620500,
+     1085800
+    ]
+   ],
+   "sigma": 0,
+   "why": "rescue chief: can be practically anywhere",
+   "depth": [
+    0,
+    30
+   ]
+  }
+ ]
+}

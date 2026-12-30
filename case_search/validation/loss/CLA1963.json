@@ -1,0 +1,256 @@
+{
+ "id": "CLA1963",
+ "area": "HUF",
+ "date": 1963.39,
+ "date_note": "aircraft A 9 May 1963, aircraft B 10 May 1963; B was dropped during recovery on 22 May 1963, and this is the date used",
+ "grade": "B",
+ "summary": "Two light aircraft on ski were damaged near the Planura hut and the Claridenpass within two days, nobody was hurt. Aircraft A (710000/187100, 2950 m) was lifted out by helicopter and reached the valley. Aircraft B crashed on take-off at about 2840 m on the Claridenfirn; during the lift on 22 May the load began to swing and was dropped, and its last known place is \"Claridenfirn, municipality of Linthal, 2500 m\", without coordinates. The map is therefore mainly for aircraft B.",
+ "hypotheses": [
+  {
+   "name": "aircraft B: south-eastern edge and icefall of the Claridenfirn at 2500 m",
+   "p": 0.36,
+   "kind": "area",
+   "line": [
+    [
+     2711980,
+     1189760
+    ],
+    [
+     2712200,
+     1189900
+    ],
+    [
+     2712500,
+     1189920
+    ],
+    [
+     2712550,
+     1189780
+    ],
+    [
+     2712350,
+     1189500
+    ],
+    [
+     2712400,
+     1189200
+    ],
+    [
+     2712150,
+     1189000
+    ],
+    [
+     2711980,
+     1189150
+    ],
+    [
+     2711980,
+     1189400
+    ]
+   ],
+   "sigma": 120,
+   "depth": [
+    0,
+    3
+   ],
+   "why": "On the map of the 1960s the ice reaches 2500 m here, within about 1 km of the lifting place and on the way to the Linth valley, with a drop that fits a fall of hundreds of metres."
+  },
+  {
+   "name": "aircraft B: north-eastern lower end of the Claridenfirn",
+   "p": 0.26,
+   "kind": "area",
+   "line": [
+    [
+     2712950,
+     1190950
+    ],
+    [
+     2713300,
+     1190950
+    ],
+    [
+     2713500,
+     1190550
+    ],
+    [
+     2713750,
+     1190200
+    ],
+    [
+     2713450,
+     1189960
+    ],
+    [
+     2713000,
+     1190050
+    ],
+    [
+     2712850,
+     1190450
+    ]
+   ],
+   "sigma": 120,
+   "depth": [
+    0,
+    3
+   ],
+   "why": "The gentle lower lobe towards the Clariden hut ended a little above 2500 m and lies on the flight line to the valley airfield."
+  },
+  {
+   "name": "aircraft B: below the Spitzalpelifirn",
+   "p": 0.08,
+   "kind": "area",
+   "line": [
+    [
+     2710950,
+     1188150
+    ],
+    [
+     2711250,
+     1188250
+    ],
+    [
+     2711450,
+     1187950
+    ],
+    [
+     2711400,
+     1187500
+    ],
+    [
+     2711100,
+     1187450
+    ],
+    [
+     2710900,
+     1187700
+    ]
+   ],
+   "sigma": 120,
+   "depth": [
+    0,
+    3
+   ],
+   "why": "This steep eastern branch next to the pass also comes down to about 2500 m in the same municipality."
+  },
+  {
+   "name": "aircraft B: parts left at the take-off crash",
+   "p": 0.11,
+   "kind": "route",
+   "line": [
+    [
+     2710610,
+     1187700
+    ],
+    [
+     2710620,
+     1188000
+    ],
+    [
+     2710830,
+     1188420
+    ],
+    [
+     2711100,
+     1188600
+    ],
+    [
+     2711200,
+     1188900
+    ],
+    [
+     2711150,
+     1189200
+    ]
+   ],
+   "sigma": 200,
+   "depth": [
+    0,
+    2
+   ],
+   "why": "Crash at about 2840 m near the pass and a failed lift on 21 May; the line follows this height across the upper firn."
+  },
+  {
+   "name": "aircraft A: parts left at the first crash",
+   "p": 0.07,
+   "kind": "point",
+   "line": [
+    [
+     2710000,
+     1187100
+    ]
+   ],
+   "sigma": 120,
+   "depth": [
+    0,
+    2
+   ],
+   "why": "The coordinate is published, but the aircraft itself was taken away."
+  },
+  {
+   "name": "elsewhere on the Claridenfirn and around the pass",
+   "p": 0.12,
+   "kind": "area",
+   "line": [
+    [
+     2709600,
+     1186600
+    ],
+    [
+     2709600,
+     1187500
+    ],
+    [
+     2710300,
+     1187700
+    ],
+    [
+     2710200,
+     1188700
+    ],
+    [
+     2711200,
+     1189500
+    ],
+    [
+     2712200,
+     1190400
+    ],
+    [
+     2712900,
+     1190500
+    ],
+    [
+     2712600,
+     1189950
+    ],
+    [
+     2712000,
+     1189700
+    ],
+    [
+     2711700,
+     1189100
+    ],
+    [
+     2711100,
+     1188200
+    ],
+    [
+     2710500,
+     1187200
+    ],
+    [
+     2710200,
+     1186600
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    0,
+    3
+   ],
+   "why": "Remainder: a drop higher on the firn, or wreckage of other aircraft lost near the Planura hut."
+  }
+ ]
+}

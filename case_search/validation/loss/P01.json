@@ -1,0 +1,103 @@
+{
+ "id": "P01",
+ "area": "MAT",
+ "date": 1970.63,
+ "date_note": "Set out on 18 August 1970 in the early afternoon; the last sighting and the start of the storm fall in the following days (day of the last sighting not stated).",
+ "grade": "A",
+ "summary": "Two climbers left the Hörnli hut on 18 August 1970 for the north face of the Matterhorn. They were last seen with binoculars, roped, at about 4200 m in the face; then a snow storm of several days began. Eleven days later the search found only small equipment, one report says about 50 m from the summit (side not stated).",
+ "hypotheses": [
+  {
+   "name": "Fall from the upper north face",
+   "p": 0.5,
+   "kind": "fall",
+   "line": [
+    [2616880, 1091905],
+    [2616960, 1091900],
+    [2617040, 1091900],
+    [2617120, 1091870]
+   ],
+   "sigma": 80,
+   "depth": [0, 8],
+   "why": "Last sighting at about 4200 m in the upper north face just before the storm; a fall there ends on the upper Matterhorn glacier and is covered by the new snow."
+  },
+  {
+   "name": "Fall from the exit of the face close to the summit",
+   "p": 0.22,
+   "kind": "fall",
+   "line": [
+    [2616960, 1091735],
+    [2617010, 1091720],
+    [2617070, 1091715],
+    [2617120, 1091740]
+   ],
+   "sigma": 50,
+   "depth": [0, 8],
+   "why": "Equipment was reported about 50 m from the summit, so they may have climbed almost to the top in the storm and fallen on the north side there."
+  },
+  {
+   "name": "Descent of the Hörnli ridge, fall to the north",
+   "p": 0.06,
+   "kind": "fall",
+   "line": [
+    [2617190, 1091915],
+    [2617260, 1091935],
+    [2617340, 1091960],
+    [2617480, 1092020],
+    [2617600, 1092100]
+   ],
+   "sigma": 60,
+   "depth": [0, 8],
+   "why": "If they reached the ridge they would have gone down the normal route towards the hut; north side of it."
+  },
+  {
+   "name": "Descent of the Hörnli ridge, fall to the east",
+   "p": 0.08,
+   "kind": "fall",
+   "line": [
+    [2617150, 1091760],
+    [2617240, 1091850],
+    [2617380, 1091890],
+    [2617480, 1091930],
+    [2617620, 1092020]
+   ],
+   "sigma": 60,
+   "depth": [0, 8],
+   "why": "Same descent, but fall over the east face towards the Furgg glacier."
+  },
+  {
+   "name": "Fall to the west side near the Zmutt ridge",
+   "p": 0.04,
+   "kind": "fall",
+   "line": [
+    [2616930, 1091690],
+    [2616850, 1091720],
+    [2616760, 1091770]
+   ],
+   "sigma": 60,
+   "depth": [0, 8],
+   "why": "Leaving the face towards the summit ridge or the Zmutt ridge in storm; west face above the Tiefmatten glacier."
+  },
+  {
+   "name": "Anywhere on the Matterhorn glacier below the face",
+   "p": 0.1,
+   "kind": "area",
+   "line": [
+    [2616620, 1092580],
+    [2616820, 1092260],
+    [2617060, 1092140],
+    [2617220, 1092150],
+    [2617400, 1092390],
+    [2617760, 1092350],
+    [2618150, 1092300],
+    [2618200, 1092600],
+    [2617800, 1092800],
+    [2617450, 1092850],
+    [2617000, 1092950],
+    [2616500, 1092900]
+   ],
+   "sigma": 50,
+   "depth": [0, 15],
+   "why": "Wide rest for unknown place of the fall, secondary falls and avalanches from the face, or an accident on the glacier."
+  }
+ ]
+}

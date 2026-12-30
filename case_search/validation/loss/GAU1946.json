@@ -1,0 +1,118 @@
+{
+ "id": "GAU1946",
+ "area": "GAU",
+ "date": 1946.88,
+ "date_note": "19 November 1946, about 14:25; usable parts were taken off the aircraft from 29 May to 3 June 1947",
+ "grade": "A",
+ "summary": "A twin-engined military transport aircraft (C-53) lost its way in fog and slid to a stop on the upper Gauligletscher below the Berglistock, at about 3300 m. All twelve people survived and were flown out five days later. The fuselage stayed in one piece on the ice; engines, instruments and other usable parts were taken away in 1947, the airframe was left and was later snowed under. A coordinate read from air photos of 1947 is published (654205/163848, 3303 m).",
+ "hypotheses": [
+  {
+   "name": "wreck at the air-photo position",
+   "p": 0.68,
+   "kind": "point",
+   "line": [
+    [
+     2654205,
+     1163848
+    ]
+   ],
+   "sigma": 120,
+   "depth": [
+    0,
+    3
+   ],
+   "why": "Published coordinate from air photos of 1947; its altitude (3303 m) agrees with the height model at that point."
+  },
+  {
+   "name": "same place, coordinate less exact than it looks",
+   "p": 0.13,
+   "kind": "point",
+   "line": [
+    [
+     2654205,
+     1163848
+    ]
+   ],
+   "sigma": 350,
+   "depth": [
+    0,
+    3
+   ],
+   "why": "The coordinate is called an estimate and no error is given, so a larger error must stay possible."
+  },
+  {
+   "name": "parts dropped or left on the way to the 1947 landing strip",
+   "p": 0.11,
+   "kind": "route",
+   "line": [
+    [
+     2654205,
+     1163848
+    ],
+    [
+     2654600,
+     1163900
+    ],
+    [
+     2655000,
+     1163980
+    ],
+    [
+     2655350,
+     1163980
+    ],
+    [
+     2655700,
+     1163930
+    ]
+   ],
+   "sigma": 170,
+   "depth": [
+    0,
+    2
+   ],
+   "why": "Engines and other parts were hauled in 1947 from the wreck to a strip at about 2850 m down-glacier; pieces may have stayed along that way or at the strip."
+  },
+  {
+   "name": "elsewhere on the upper Gauligletscher basin",
+   "p": 0.08,
+   "kind": "area",
+   "line": [
+    [
+     2653950,
+     1164250
+    ],
+    [
+     2654450,
+     1164350
+    ],
+    [
+     2655100,
+     1164150
+    ],
+    [
+     2655300,
+     1163300
+    ],
+    [
+     2654900,
+     1162850
+    ],
+    [
+     2654350,
+     1162850
+    ],
+    [
+     2653950,
+     1163300
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    0,
+    3
+   ],
+   "why": "Covers a second, rounder published point about 900 m away (654500/163000) and gross errors."
+  }
+ ]
+}

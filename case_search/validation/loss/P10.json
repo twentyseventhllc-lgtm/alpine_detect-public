@@ -1,0 +1,117 @@
+{
+ "id": "P10",
+ "area": "SAS",
+ "date": 1992.68,
+ "date_note": "4 September 1992, early morning start.",
+ "grade": "B",
+ "summary": "Two mountaineers left the Weissmies hut early on 4 September 1992 to cross the Weissmies (4017 m) to the Almageller hut, which they never reached. Very bad weather closed in during the ascent. In January 1993 a climbing rucksack was found on the Trift glacier, exact place not known; a search of the crevasses around that place in August 1994 found nothing.",
+ "hypotheses": [
+  {
+   "name": "Normal route on the Trift glacier",
+   "p": 0.42,
+   "kind": "route",
+   "line": [
+    [2642850, 1109760],
+    [2643080, 1109640],
+    [2643230, 1109520],
+    [2643290, 1109300],
+    [2643400, 1108950],
+    [2643210, 1108830],
+    [2643260, 1108650],
+    [2643420, 1108490],
+    [2643650, 1108420]
+   ],
+   "sigma": 150,
+   "depth": [1, 30],
+   "why": "The storm came during the ascent and a rucksack was found on this glacier; the route passes many large crevasses and ice cliffs."
+  },
+  {
+   "name": "Fall or slide from the upper ridge to the Trift glacier",
+   "p": 0.17,
+   "kind": "fall",
+   "line": [
+    [2643560, 1108440],
+    [2643700, 1108500],
+    [2643880, 1108600],
+    [2644080, 1108690],
+    [2644200, 1108740]
+   ],
+   "sigma": 80,
+   "depth": [0, 15],
+   "why": "In storm and new snow the upper west ridge is easily left to the north; the slope drops to the same glacier."
+  },
+  {
+   "name": "Trift glacier away from the route",
+   "p": 0.18,
+   "kind": "area",
+   "line": [
+    [2642550, 1109550],
+    [2642900, 1109690],
+    [2643200, 1109600],
+    [2643900, 1109480],
+    [2643800, 1109150],
+    [2643700, 1108900],
+    [2643950, 1108800],
+    [2643600, 1108520],
+    [2643250, 1108400],
+    [2643050, 1108700],
+    [2643030, 1109000],
+    [2642700, 1109130]
+   ],
+   "sigma": 50,
+   "depth": [0, 30],
+   "why": "Lost in fog, avalanche or carried down; the place of the rucksack is only known as this glacier."
+  },
+  {
+   "name": "Fall from the upper ridge to the south",
+   "p": 0.04,
+   "kind": "fall",
+   "line": [
+    [2643700, 1108390],
+    [2643900, 1108480],
+    [2644150, 1108570],
+    [2644350, 1108570]
+   ],
+   "sigma": 60,
+   "depth": [0, 8],
+   "why": "Other side of the same ridge, towards the Rottal."
+  },
+  {
+   "name": "Descent along the south-east ridge to the Zwischbergen pass",
+   "p": 0.09,
+   "kind": "route",
+   "line": [
+    [2644310, 1108620],
+    [2644600, 1108470],
+    [2644700, 1108200],
+    [2644880, 1107900],
+    [2644880, 1107450],
+    [2644950, 1107200],
+    [2645080, 1107050]
+   ],
+   "sigma": 150,
+   "depth": [0, 10],
+   "why": "If they reached the summit the descent to the hut follows this ridge."
+  },
+  {
+   "name": "Elsewhere on the Weissmies",
+   "p": 0.1,
+   "kind": "area",
+   "line": [
+    [2642000, 1109900],
+    [2643300, 1110000],
+    [2643900, 1109900],
+    [2644700, 1109300],
+    [2645300, 1108600],
+    [2645300, 1107000],
+    [2644000, 1106400],
+    [2643300, 1107500],
+    [2642900, 1108100],
+    [2642200, 1108700]
+   ],
+   "sigma": 50,
+   "depth": [0, 25],
+   "why": "Wide rest on both sides of the mountain."
+  }
+ ]
+}

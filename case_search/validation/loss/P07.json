@@ -1,0 +1,157 @@
+{
+ "id": "P07",
+ "area": "COR",
+ "date": 1975.0,
+ "date_note": "31 December 1974.",
+ "grade": "B",
+ "summary": "Two people signed the book of the Panossière hut on the Corbassière glacier around New Year 1974/75 but wrote no route in it. Their car stood in Liddes, on the west side of the mountains. They were missed only a week later; rescuers saw no avalanche trace and thought of a fall into a crevasse. The hut of that time stood higher up the moraine than the present one (old map: about E2589780 N1093200).",
+ "hypotheses": [
+  {
+   "name": "Up the Corbassière glacier to the Maisons Blanches plateau and pass",
+   "p": 0.26,
+   "kind": "route",
+   "line": [
+    [2589700, 1093150],
+    [2589400, 1092700],
+    [2589360, 1092280],
+    [2589130, 1091820],
+    [2588900, 1091130],
+    [2588635, 1090370],
+    [2588370, 1089600],
+    [2587870, 1088950],
+    [2587715, 1088100],
+    [2587500, 1087790]
+   ],
+   "sigma": 200,
+   "depth": [2, 30],
+   "why": "Usual glacier route from the hut; its passes lead back to the west side where the car stood, and it runs beside the great crevasse zone."
+  },
+  {
+   "name": "Low crossing of the glacier towards the Avouillons pass and Liddes",
+   "p": 0.2,
+   "kind": "route",
+   "line": [
+    [2589700, 1093150],
+    [2589350, 1093500],
+    [2588900, 1094150],
+    [2588450, 1094650],
+    [2588150, 1094820]
+   ],
+   "sigma": 200,
+   "depth": [2, 30],
+   "why": "Shortest way in winter between the hut and the car; the glacier must be crossed below the hut."
+  },
+  {
+   "name": "West branch to the Panossière and Boveire passes",
+   "p": 0.13,
+   "kind": "route",
+   "line": [
+    [2588635, 1090370],
+    [2588200, 1090340],
+    [2587800, 1090330],
+    [2587450, 1090600],
+    [2587140, 1090790],
+    [2586500, 1090750],
+    [2585900, 1090760],
+    [2585500, 1091450],
+    [2585230, 1092050]
+   ],
+   "sigma": 200,
+   "depth": [2, 30],
+   "why": "High ski crossing from the glacier directly down to the Liddes side."
+  },
+  {
+   "name": "Corbassière glacier around the hut",
+   "p": 0.12,
+   "kind": "area",
+   "line": [
+    [2589750, 1093400],
+    [2589300, 1093950],
+    [2588700, 1094200],
+    [2588350, 1094100],
+    [2588700, 1093300],
+    [2589100, 1092500],
+    [2589200, 1092000],
+    [2589900, 1091700],
+    [2590000, 1092300],
+    [2589850, 1093000]
+   ],
+   "sigma": 50,
+   "depth": [1, 25],
+   "why": "Accident on a short tour or when arriving or leaving in bad light."
+  },
+  {
+   "name": "Grand Combin by the north side",
+   "p": 0.09,
+   "kind": "route",
+   "line": [
+    [2587870, 1088950],
+    [2588200, 1088800],
+    [2588550, 1088560],
+    [2588980, 1088300],
+    [2589500, 1088200],
+    [2589950, 1088030],
+    [2589400, 1087850],
+    [2589250, 1087450]
+   ],
+   "sigma": 150,
+   "depth": [1, 30],
+   "why": "Goal of many parties of this hut; passes under ice cliffs."
+  },
+  {
+   "name": "East side to the Tournelon Blanc",
+   "p": 0.06,
+   "kind": "route",
+   "line": [
+    [2589750, 1093000],
+    [2589930, 1092200],
+    [2590000, 1091300],
+    [2589700, 1090550],
+    [2589450, 1090150],
+    [2590000, 1090130],
+    [2590450, 1090250],
+    [2590850, 1090800]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Ski summit from the hut along the east edge of the glacier."
+  },
+  {
+   "name": "Combin de Corbassière and Petit Combin",
+   "p": 0.06,
+   "kind": "route",
+   "line": [
+    [2587800, 1090330],
+    [2587550, 1090950],
+    [2587290, 1091290],
+    [2587030, 1091900],
+    [2586750, 1092150],
+    [2586620, 1092430]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Ski summits west of the glacier."
+  },
+  {
+   "name": "Elsewhere on the sheet",
+   "p": 0.08,
+   "kind": "area",
+   "line": [
+    [2585000, 1090500],
+    [2585000, 1093500],
+    [2586500, 1095300],
+    [2588700, 1095700],
+    [2589800, 1094000],
+    [2590600, 1092000],
+    [2591000, 1090700],
+    [2590100, 1088500],
+    [2589800, 1087200],
+    [2587300, 1087400],
+    [2586300, 1089800]
+   ],
+   "sigma": 50,
+   "depth": [0, 30],
+   "why": "Wide rest, also for the western approach from Liddes."
+  }
+ ]
+}

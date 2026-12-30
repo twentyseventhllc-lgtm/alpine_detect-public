@@ -1,0 +1,110 @@
+{
+ "id": "JFF1968",
+ "area": "ALE",
+ "date": 1968.5,
+ "date_note": "30 June 1968",
+ "grade": "A",
+ "summary": "A four-seat light aircraft (PA-28) on a sightseeing flight crossed the Jungfraujoch from the north, turned left in a strong down-draught, lost speed and hit the Jungfraufirn. All three people on board died and were recovered at the time; the whole wreck was left on the ice. The accident report gives 641.800/154.800 at 3360 m, 500 m south of and 85 m below the Jungfraujoch station.",
+ "hypotheses": [
+  {
+   "name": "wreck at the reported coordinate",
+   "p": 0.64,
+   "kind": "point",
+   "line": [
+    [
+     2641800,
+     1154800
+    ]
+   ],
+   "sigma": 110,
+   "depth": [
+    0,
+    2
+   ],
+   "why": "Coordinate, altitude and the description relative to the station agree with each other within about 100 m."
+  },
+  {
+   "name": "same place with a larger error",
+   "p": 0.17,
+   "kind": "point",
+   "line": [
+    [
+     2641800,
+     1154750
+    ]
+   ],
+   "sigma": 300,
+   "depth": [
+    0,
+    2
+   ],
+   "why": "The digits come from machine-read text, and a press report gives a slightly higher altitude."
+  },
+  {
+   "name": "debris spread along the flight and slope direction",
+   "p": 0.12,
+   "kind": "route",
+   "line": [
+    [
+     2641650,
+     1155000
+    ],
+    [
+     2641800,
+     1154800
+    ],
+    [
+     2641980,
+     1154640
+    ],
+    [
+     2642200,
+     1154450
+    ]
+   ],
+   "sigma": 130,
+   "depth": [
+    0,
+    2
+   ],
+   "why": "The aircraft flew south and turned left (east) before impact, and loose parts move down the firn to the south-east."
+  },
+  {
+   "name": "elsewhere on the uppermost Jungfraufirn",
+   "p": 0.07,
+   "kind": "area",
+   "line": [
+    [
+     2641450,
+     1155100
+    ],
+    [
+     2641950,
+     1155200
+    ],
+    [
+     2642500,
+     1155000
+    ],
+    [
+     2642700,
+     1154300
+    ],
+    [
+     2642200,
+     1153900
+    ],
+    [
+     2641550,
+     1154100
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    0,
+    3
+   ],
+   "why": "Remainder for a wrong coordinate or for parts carried off."
+  }
+ ]
+}

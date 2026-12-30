@@ -1,0 +1,79 @@
+{
+ "id": "T_ROT2006a",
+ "area": "ALE",
+ "date": 2006.56,
+ "grade": "A",
+ "summary": "Guide and client on the descent from the Jungfrau near the Rottalsattel, 24 July 2006. A jacket and a rucksack were recovered below at the time.",
+ "hypotheses": [
+  {
+   "name": "fell west into the Rottal couloir",
+   "p": 0.93,
+   "kind": "fall",
+   "line": [
+    [
+     2640455,
+     1153620
+    ],
+    [
+     2640335,
+     1153700
+    ],
+    [
+     2640295,
+     1153780
+    ],
+    [
+     2640195,
+     1153860
+    ],
+    [
+     2640195,
+     1153940
+    ],
+    [
+     2640290,
+     1154020
+    ]
+   ],
+   "sigma": 25,
+   "why": "things found below",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "fell east towards the Jungfraufirn",
+   "p": 0.07,
+   "kind": "fall",
+   "line": [
+    [
+     2640575,
+     1153620
+    ],
+    [
+     2640455,
+     1153700
+    ],
+    [
+     2640415,
+     1153780
+    ],
+    [
+     2640315,
+     1153860
+    ],
+    [
+     2640315,
+     1153940
+    ]
+   ],
+   "sigma": 25,
+   "why": "small",
+   "depth": [
+    0,
+    6
+   ]
+  }
+ ]
+}

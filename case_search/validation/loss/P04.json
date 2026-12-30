@@ -1,0 +1,127 @@
+{
+ "id": "P04",
+ "area": "SAS",
+ "date": 1987.61,
+ "date_note": "Missing since 11 August 1987.",
+ "grade": "C",
+ "summary": "A man of about 43 on summer holiday did not come back from a walk or mountain tour in the Hohsaas area above Saas-Grund on 11 August 1987. Route, goal and last sighting are not known. The lift station at Hohsaas stands at the edge of the Trift glacier, which carries the normal route to the Weissmies.",
+ "hypotheses": [
+  {
+   "name": "Normal route to the Weissmies over the Trift glacier",
+   "p": 0.33,
+   "kind": "route",
+   "line": [
+    [2642850, 1109760],
+    [2643080, 1109640],
+    [2643230, 1109520],
+    [2643290, 1109300],
+    [2643400, 1108950],
+    [2643210, 1108830],
+    [2643260, 1108650],
+    [2643420, 1108490],
+    [2643650, 1108420],
+    [2643900, 1108560],
+    [2644120, 1108640],
+    [2644250, 1108620]
+   ],
+   "sigma": 150,
+   "depth": [1, 30],
+   "why": "The most common mountain tour from Hohsaas; it starts directly on a glacier with many crevasses."
+  },
+  {
+   "name": "Edge and lower part of the Trift glacier",
+   "p": 0.2,
+   "kind": "area",
+   "line": [
+    [2642500, 1109560],
+    [2642850, 1109720],
+    [2643150, 1109600],
+    [2643900, 1109500],
+    [2643750, 1109150],
+    [2643350, 1109000],
+    [2643050, 1109050],
+    [2642700, 1109130],
+    [2642520, 1109250]
+   ],
+   "sigma": 50,
+   "depth": [0, 25],
+   "why": "A walker without rope could step on the ice close to the lift station or take a short cut down over it."
+  },
+  {
+   "name": "Normal route to the Lagginhorn",
+   "p": 0.15,
+   "kind": "route",
+   "line": [
+    [2642780, 1109990],
+    [2642850, 1110250],
+    [2642750, 1110550],
+    [2642580, 1110850],
+    [2642520, 1111150],
+    [2642560, 1111420],
+    [2642850, 1111620],
+    [2643150, 1111780],
+    [2643450, 1111870],
+    [2643590, 1111885]
+   ],
+   "sigma": 150,
+   "depth": [0, 15],
+   "why": "Second usual summit from Hohsaas, often done alone and without rope."
+  },
+  {
+   "name": "Holaub glacier and Laggin pass",
+   "p": 0.09,
+   "kind": "route",
+   "line": [
+    [2642900, 1110030],
+    [2643100, 1110150],
+    [2643280, 1110400],
+    [2643450, 1110530],
+    [2643700, 1110590]
+   ],
+   "sigma": 180,
+   "depth": [1, 20],
+   "why": "Small glacier directly behind the station with a simple looking pass on top."
+  },
+  {
+   "name": "Paths and moraines around Hohsaas",
+   "p": 0.12,
+   "kind": "area",
+   "line": [
+    [2641700, 1110500],
+    [2641700, 1111000],
+    [2642500, 1110950],
+    [2642900, 1110600],
+    [2642950, 1110000],
+    [2642700, 1109850],
+    [2642000, 1109750],
+    [2641600, 1109900]
+   ],
+   "sigma": 50,
+   "depth": [0, 2],
+   "why": "The word walk fits the marked paths between Hohsaas, the Weissmies hut and the Tälli; mostly no ice."
+  },
+  {
+   "name": "Elsewhere in the Hohsaas area",
+   "p": 0.11,
+   "kind": "area",
+   "line": [
+    [2641300, 1109300],
+    [2641300, 1111300],
+    [2642100, 1112200],
+    [2642900, 1113100],
+    [2643700, 1112800],
+    [2643650, 1111900],
+    [2643750, 1110900],
+    [2643900, 1109900],
+    [2644300, 1109200],
+    [2644300, 1108600],
+    [2643500, 1108250],
+    [2642900, 1108000],
+    [2642000, 1108600]
+   ],
+   "sigma": 50,
+   "depth": [0, 25],
+   "why": "Wide rest including the Fletschhorn, Mällig and Tälli glaciers."
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "P05",
+ "area": "MAT",
+ "date": 1990.59,
+ "date_note": "Last telephone call on 1 August 1990, reported missing on 4 August 1990.",
+ "grade": "D",
+ "summary": "A man of 27 wanted to walk from Chamonix over the Valais Alps to Domodossola in August 1990 and never arrived. Last call on 1 August, place unknown; no stage, hut or sighting is known. Hikers said that the glaciers were very soft. The sheet with the high glacier passes west of Zermatt was chosen because several variants of such a route meet there; the true place may lie on any other sheet.",
+ "hypotheses": [
+  {
+   "name": "High route over the Col de Valpelline to Zermatt",
+   "p": 0.36,
+   "kind": "route",
+   "line": [
+    [2610850, 1092650],
+    [2610940, 1092950],
+    [2611350, 1093020],
+    [2611600, 1093400],
+    [2611930, 1093720],
+    [2612150, 1093600],
+    [2612330, 1093250],
+    [2612320, 1092950],
+    [2612700, 1093150],
+    [2612950, 1093220],
+    [2613500, 1093050],
+    [2614250, 1092950],
+    [2614900, 1093450],
+    [2615500, 1093750],
+    [2616400, 1093900]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Last and most crevassed day of the usual high route from Arolla to Zermatt."
+  },
+  {
+   "name": "Col d'Hérens to the Schönbiel hut",
+   "p": 0.18,
+   "kind": "route",
+   "line": [
+    [2611000, 1094700],
+    [2611200, 1094200],
+    [2611300, 1093800],
+    [2611500, 1093680],
+    [2611900, 1093720],
+    [2612150, 1093600],
+    [2612330, 1093250],
+    [2612320, 1092950],
+    [2612950, 1093220],
+    [2613500, 1093050],
+    [2614400, 1093300],
+    [2614850, 1093850],
+    [2614500, 1094350]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Old glacier crossing from the Evolène side, joins the first line below the pass."
+  },
+  {
+   "name": "Passage from Zermatt to Italy over the Theodul",
+   "p": 0.13,
+   "kind": "route",
+   "line": [
+    [2621950, 1090700],
+    [2621600, 1090100],
+    [2621350, 1089500],
+    [2621250, 1088900],
+    [2621150, 1088400],
+    [2621000, 1088050]
+   ],
+   "sigma": 250,
+   "depth": [1, 25],
+   "why": "A walker for Domodossola can leave Zermatt over the Theodul pass; easy glacier that many cross alone."
+  },
+  {
+   "name": "Breithorn plateau and Italian side of the Breithorn chain",
+   "p": 0.06,
+   "kind": "route",
+   "line": [
+    [2621050, 1087200],
+    [2621700, 1086850],
+    [2622400, 1086500],
+    [2623200, 1086650],
+    [2624200, 1086850],
+    [2625200, 1086950],
+    [2626100, 1086500],
+    [2626700, 1086050]
+   ],
+   "sigma": 250,
+   "depth": [1, 30],
+   "why": "High variant of the route along the frontier towards Monte Rosa."
+  },
+  {
+   "name": "Gorner glacier to the Monte Rosa group",
+   "p": 0.08,
+   "kind": "route",
+   "line": [
+    [2626900, 1092000],
+    [2627700, 1091500],
+    [2628300, 1090600],
+    [2628700, 1089800],
+    [2629100, 1089200],
+    [2629900, 1088700],
+    [2630800, 1087900]
+   ],
+   "sigma": 250,
+   "depth": [1, 30],
+   "why": "High crossing towards Macugnaga and Domodossola over the Monte Rosa group."
+  },
+  {
+   "name": "Elsewhere on the sheet",
+   "p": 0.19,
+   "kind": "area",
+   "line": [
+    [2608100, 1094500],
+    [2609500, 1096500],
+    [2612300, 1097500],
+    [2613500, 1094800],
+    [2617500, 1094000],
+    [2621500, 1092500],
+    [2625500, 1092500],
+    [2630900, 1092300],
+    [2630900, 1085500],
+    [2628000, 1085300],
+    [2625000, 1086000],
+    [2621500, 1085800],
+    [2619000, 1088500],
+    [2617000, 1091000],
+    [2612500, 1090900],
+    [2610800, 1091300],
+    [2608500, 1091500]
+   ],
+   "sigma": 50,
+   "depth": [0, 30],
+   "why": "Hardly anything is known; wide rest over all glaciers of the sheet."
+  }
+ ]
+}

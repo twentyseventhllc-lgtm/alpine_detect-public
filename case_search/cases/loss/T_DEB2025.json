@@ -1,0 +1,75 @@
+{
+ "id": "T_DEB2025",
+ "area": "OGH",
+ "date": 2025.53,
+ "grade": "A",
+ "summary": "One person fell from about 4200 m on the ridge of the Dent Blanche down the west face, 13 July 2025. A second person who fell was found, this one was not.",
+ "hypotheses": [
+  {
+   "name": "west face from the south ridge",
+   "p": 0.9,
+   "kind": "fall",
+   "line": [
+    [
+     2613285,
+     1097700
+    ],
+    [
+     2613285,
+     1097760
+    ],
+    [
+     2613305,
+     1097820
+    ],
+    [
+     2613315,
+     1097880
+    ],
+    [
+     2613315,
+     1097940
+    ]
+   ],
+   "sigma": 25,
+   "why": "height of the fall given by the police",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "hangs or lies higher in the face, comes down later",
+   "p": 0.1,
+   "kind": "fall",
+   "line": [
+    [
+     2613155,
+     1097700
+    ],
+    [
+     2613155,
+     1097760
+    ],
+    [
+     2613175,
+     1097820
+    ],
+    [
+     2613185,
+     1097880
+    ],
+    [
+     2613185,
+     1097940
+    ]
+   ],
+   "sigma": 50,
+   "why": "many searches without result",
+   "depth": [
+    0,
+    4
+   ]
+  }
+ ]
+}

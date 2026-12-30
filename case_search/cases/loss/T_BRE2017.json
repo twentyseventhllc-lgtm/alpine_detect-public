@@ -1,0 +1,88 @@
+{
+ "id": "T_BRE2017",
+ "area": "MAT",
+ "date": 2017.52,
+ "grade": "A",
+ "summary": "One person alone on the ridge between the main and the middle summit, last call about 18:30 on 8 July 2017. Rescuers fixed the place of the call (not published); beside it about 30 m of cornice had broken off on the north side.",
+ "hypotheses": [
+  {
+   "name": "fell north with the broken cornice",
+   "p": 0.68,
+   "kind": "fall",
+   "line": [
+    [
+     2624050,
+     1087745
+    ],
+    [
+     2624225,
+     1087640
+    ],
+    [
+     2624420,
+     1087590
+    ],
+    [
+     2624645,
+     1087540
+    ]
+   ],
+   "sigma": 40,
+   "why": "rescuers' main theory",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "crevasse on the south side below the main summit",
+   "p": 0.2,
+   "kind": "route",
+   "line": [
+    [
+     2623800,
+     1087300
+    ],
+    [
+     2624200,
+     1087250
+    ],
+    [
+     2624600,
+     1087150
+    ]
+   ],
+   "sigma": 150,
+   "why": "second theory (club yearbook)",
+   "depth": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "fell north further along the ridge",
+   "p": 0.12,
+   "kind": "fall",
+   "line": [
+    [
+     2624645,
+     1087540
+    ],
+    [
+     2625000,
+     1087480
+    ],
+    [
+     2625480,
+     1087390
+    ]
+   ],
+   "sigma": 40,
+   "why": "traverse was the plan",
+   "depth": [
+    0,
+    6
+   ]
+  }
+ ]
+}

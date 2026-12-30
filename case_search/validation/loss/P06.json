@@ -1,0 +1,153 @@
+{
+ "id": "P06",
+ "area": "CHE",
+ "date": 1971.57,
+ "date_note": "End of July 1971, exact day unknown (28 July assumed).",
+ "grade": "D",
+ "summary": "A British climber was reported missing at the end of July 1971; the file belongs to the region of Saas-Fee. Start, route, goal and last sighting are unknown. The sheet with the glaciers south of the village and the Britannia hut was chosen because most tours of the village lead there; the Mischabel side is not on it.",
+ "hypotheses": [
+  {
+   "name": "Fee glacier from Felskinn to the Allalinhorn",
+   "p": 0.15,
+   "kind": "route",
+   "line": [
+    [2636800, 1102150],
+    [2636000, 1102250],
+    [2635250, 1102050],
+    [2635430, 1101350],
+    [2635400, 1100700],
+    [2635100, 1100050],
+    [2634880, 1099700],
+    [2635050, 1099520],
+    [2635200, 1099460]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Normal route to the easiest high summit of the region; the lift to Felskinn existed since the end of the 1960s."
+  },
+  {
+   "name": "Fee glacier from Längfluh",
+   "p": 0.15,
+   "kind": "route",
+   "line": [
+    [2635280, 1103350],
+    [2635050, 1102950],
+    [2634850, 1102650],
+    [2634600, 1102300],
+    [2634350, 1101850],
+    [2634200, 1101300],
+    [2634080, 1100850]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Other usual start for Allalinhorn and Alphubel, very crevassed lower down."
+  },
+  {
+   "name": "Hut approach over the Chessjen glacier",
+   "p": 0.13,
+   "kind": "route",
+   "line": [
+    [2636880, 1101950],
+    [2637050, 1101800],
+    [2637400, 1101830],
+    [2637720, 1101950],
+    [2638050, 1101920],
+    [2638350, 1101780],
+    [2638400, 1101400],
+    [2638450, 1101150]
+   ],
+   "sigma": 150,
+   "depth": [1, 20],
+   "why": "Way from Felskinn over the Egginer pass to the Britannia hut, base for most climbs of the region."
+  },
+  {
+   "name": "Hohlaub glacier and Hohlaub ridge",
+   "p": 0.14,
+   "kind": "route",
+   "line": [
+    [2638300, 1101000],
+    [2637950, 1100750],
+    [2637400, 1100700],
+    [2636900, 1100500],
+    [2636600, 1099950],
+    [2636100, 1099650],
+    [2635600, 1099500],
+    [2635200, 1099460]
+   ],
+   "sigma": 180,
+   "depth": [1, 30],
+   "why": "Classic ridge climb on the Allalinhorn from the Britannia hut."
+  },
+  {
+   "name": "Allalin glacier to the Adler pass and Strahlhorn",
+   "p": 0.17,
+   "kind": "route",
+   "line": [
+    [2638200, 1100850],
+    [2637950, 1100500],
+    [2637850, 1100050],
+    [2637300, 1099950],
+    [2636700, 1099600],
+    [2636350, 1099100],
+    [2635950, 1098400],
+    [2635400, 1097800],
+    [2635150, 1097300],
+    [2634950, 1096700],
+    [2634800, 1096300]
+   ],
+   "sigma": 250,
+   "depth": [1, 30],
+   "why": "Main glacier route from the Britannia hut to Strahlhorn, Rimpfischhorn and Zermatt."
+  },
+  {
+   "name": "Allalin pass branch to the Rimpfischhorn",
+   "p": 0.07,
+   "kind": "route",
+   "line": [
+    [2636250, 1098950],
+    [2635600, 1098800],
+    [2635000, 1098600],
+    [2634550, 1098720]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Side branch of the same glacier route."
+  },
+  {
+   "name": "Rock ridge Mittaghorn to Egginer",
+   "p": 0.06,
+   "kind": "fall",
+   "line": [
+    [2638600, 1103750],
+    [2638250, 1103350],
+    [2638000, 1103000],
+    [2637950, 1102700],
+    [2637800, 1102300]
+   ],
+   "sigma": 80,
+   "depth": [0, 3],
+   "why": "Popular ridge climb close to the village; a fall to either side."
+  },
+  {
+   "name": "Elsewhere on the sheet",
+   "p": 0.13,
+   "kind": "area",
+   "line": [
+    [2634050, 1096050],
+    [2634050, 1103900],
+    [2635400, 1104300],
+    [2636200, 1103000],
+    [2637600, 1103600],
+    [2638700, 1103800],
+    [2639000, 1101000],
+    [2639000, 1099300],
+    [2638000, 1098600],
+    [2639000, 1097200],
+    [2638800, 1096050]
+   ],
+   "sigma": 50,
+   "depth": [0, 30],
+   "why": "Wide rest over all glaciers south of the village."
+  }
+ ]
+}

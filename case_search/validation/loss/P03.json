@@ -1,0 +1,111 @@
+{
+ "id": "P03",
+ "area": "TSF",
+ "date": 1942.62,
+ "date_note": "15 August 1942, last seen on the glacier at about 16:30, fog from about 17:00.",
+ "grade": "B",
+ "summary": "A couple set out from a village above Sion and walked over the Tsanfleuron glacier to an alp near Gsteig on 15 August 1942. They passed La Tour St-Martin, the south edge of the glacier, and were seen on the ice at about 16:30. At about 17:00 fog covered the glacier and a violent thunderstorm followed; they never arrived. Crevasses were searched for weeks without result.",
+ "hypotheses": [
+  {
+   "name": "Crossing to the pass west of the Oldenhorn",
+   "p": 0.25,
+   "kind": "route",
+   "line": [
+    [2583500, 1128830],
+    [2583370, 1129200],
+    [2583220, 1129600],
+    [2583030, 1130000],
+    [2582850, 1130330]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Usual way from the south edge to the pass between Oldenhorn and Sex Rouge and on to the Diablerets hut and the Pillon side."
+  },
+  {
+   "name": "Direct crossing to the Olden saddle",
+   "p": 0.32,
+   "kind": "route",
+   "line": [
+    [2583530, 1128830],
+    [2583620, 1129300],
+    [2583760, 1129800],
+    [2583930, 1130250],
+    [2584100, 1130620]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "The saddle east of the Oldenhorn, on old and new maps, leads by a path straight down to the Olden alps above Gsteig; shortest line to the goal."
+  },
+  {
+   "name": "Off the route in fog, drifting down the glacier",
+   "p": 0.23,
+   "kind": "area",
+   "line": [
+    [2583150, 1129150],
+    [2582950, 1130250],
+    [2583500, 1130500],
+    [2584200, 1130600],
+    [2585300, 1130550],
+    [2585700, 1130200],
+    [2585300, 1129500],
+    [2584700, 1129120],
+    [2583900, 1128850],
+    [2583500, 1128850]
+   ],
+   "sigma": 50,
+   "depth": [0, 30],
+   "why": "From 17:00 they had no sight; people who lose the direction on this even glacier tend to go down the slope to the east."
+  },
+  {
+   "name": "Entry further east from the karst plateau",
+   "p": 0.06,
+   "kind": "route",
+   "line": [
+    [2584500, 1128950],
+    [2584350, 1129450],
+    [2584230, 1130000],
+    [2584120, 1130600]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Way from the Miex side over the karst instead of along the crest to La Tour St-Martin."
+  },
+  {
+   "name": "Descent on the small glacier north of the pass",
+   "p": 0.05,
+   "kind": "route",
+   "line": [
+    [2582800, 1130500],
+    [2582770, 1130800],
+    [2582760, 1131100],
+    [2582650, 1131400]
+   ],
+   "sigma": 150,
+   "depth": [1, 25],
+   "why": "They may have crossed the pass before the storm and been lost on the Sex Rouge glacier, which was larger at that time."
+  },
+  {
+   "name": "Elsewhere on the ice",
+   "p": 0.09,
+   "kind": "area",
+   "line": [
+    [2581700, 1129000],
+    [2582300, 1129700],
+    [2582500, 1130300],
+    [2582600, 1131000],
+    [2583000, 1130700],
+    [2584000, 1130650],
+    [2585500, 1130650],
+    [2586200, 1130550],
+    [2585900, 1129900],
+    [2585000, 1129000],
+    [2583700, 1128750],
+    [2582900, 1129100],
+    [2582300, 1129150]
+   ],
+   "sigma": 50,
+   "depth": [0, 30],
+   "why": "Wide rest over the whole glacier of 1942."
+  }
+ ]
+}

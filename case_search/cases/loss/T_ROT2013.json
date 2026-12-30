@@ -1,0 +1,104 @@
+{
+ "id": "T_ROT2013",
+ "area": "ALE",
+ "date": 2013.57,
+ "grade": "A",
+ "summary": "Two people on the descent from the Jungfrau, 27 July 2013. One ice axe found at the Rottalsattel. Rescuers think they fell west into the Rottal couloir.",
+ "hypotheses": [
+  {
+   "name": "fell west into the Rottal couloir",
+   "p": 0.85,
+   "kind": "fall",
+   "line": [
+    [
+     2640455,
+     1153620
+    ],
+    [
+     2640335,
+     1153700
+    ],
+    [
+     2640295,
+     1153780
+    ],
+    [
+     2640195,
+     1153860
+    ],
+    [
+     2640195,
+     1153940
+    ]
+   ],
+   "sigma": 25,
+   "why": "rescuers' theory, ice axe at the pass",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "fell east towards the Jungfraufirn",
+   "p": 0.12,
+   "kind": "fall",
+   "line": [
+    [
+     2640575,
+     1153620
+    ],
+    [
+     2640455,
+     1153700
+    ],
+    [
+     2640415,
+     1153780
+    ],
+    [
+     2640315,
+     1153860
+    ],
+    [
+     2640315,
+     1153940
+    ]
+   ],
+   "sigma": 25,
+   "why": "other side of the pass",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "on the way over the firn",
+   "p": 0.03,
+   "kind": "route",
+   "line": [
+    [
+     2640550,
+     1153750
+    ],
+    [
+     2641000,
+     1153900
+    ],
+    [
+     2641400,
+     1154500
+    ],
+    [
+     2641600,
+     1155100
+    ]
+   ],
+   "sigma": 150,
+   "why": "small",
+   "depth": [
+    2,
+    30
+   ]
+  }
+ ]
+}

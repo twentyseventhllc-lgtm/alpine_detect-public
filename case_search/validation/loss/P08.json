@@ -1,0 +1,172 @@
+{
+ "id": "P08",
+ "area": "MAT",
+ "date": 1986.7,
+ "date_note": "September 1986, exact day unknown (middle of the month assumed).",
+ "grade": "D",
+ "summary": "A climber of 38 did not come back from a mountain tour near Zermatt in September 1986. Start, route, goal and last sighting are unknown. The sheet with the Matterhorn, the Theodul glaciers and the Gorner glacier was chosen as the most visited glacier area near Zermatt.",
+ "hypotheses": [
+  {
+   "name": "Matterhorn Hörnli ridge, fall to the east",
+   "p": 0.12,
+   "kind": "fall",
+   "line": [
+    [2617150, 1091760],
+    [2617380, 1091890],
+    [2617620, 1092020],
+    [2617850, 1092130],
+    [2618050, 1092200]
+   ],
+   "sigma": 60,
+   "depth": [0, 5],
+   "why": "Most climbed and most fatal route of the area; falls mostly end on the east side."
+  },
+  {
+   "name": "Matterhorn, fall to the north",
+   "p": 0.07,
+   "kind": "fall",
+   "line": [
+    [2617010, 1091720],
+    [2617190, 1091915],
+    [2617340, 1091960],
+    [2617600, 1092100],
+    [2617850, 1092190]
+   ],
+   "sigma": 60,
+   "depth": [0, 8],
+   "why": "Same mountain, north side of the ridge or the north face."
+  },
+  {
+   "name": "Theodul pass and upper Theodul glacier",
+   "p": 0.12,
+   "kind": "route",
+   "line": [
+    [2621950, 1090700],
+    [2621600, 1090100],
+    [2621350, 1089500],
+    [2621250, 1088900],
+    [2621150, 1088400],
+    [2621050, 1087900],
+    [2621050, 1087300]
+   ],
+   "sigma": 250,
+   "depth": [1, 25],
+   "why": "Easy glacier way between Zermatt, Gandegg hut and the frontier which many people cross without rope."
+  },
+  {
+   "name": "Breithorn normal route",
+   "p": 0.08,
+   "kind": "route",
+   "line": [
+    [2622600, 1087150],
+    [2622800, 1086750],
+    [2623200, 1086700],
+    [2623600, 1087000],
+    [2623900, 1087400],
+    [2623850, 1087750]
+   ],
+   "sigma": 200,
+   "depth": [1, 30],
+   "why": "Easy high summit from the cable car that opened in 1979."
+  },
+  {
+   "name": "Gorner and Grenz glacier to the Monte Rosa",
+   "p": 0.14,
+   "kind": "route",
+   "line": [
+    [2626900, 1092000],
+    [2627700, 1091500],
+    [2628300, 1090600],
+    [2628700, 1089800],
+    [2629100, 1089200],
+    [2629700, 1088800],
+    [2630300, 1088200],
+    [2630900, 1087500]
+   ],
+   "sigma": 250,
+   "depth": [1, 30],
+   "why": "Way to the Monte Rosa hut and on to the highest summits, long and crevassed."
+  },
+  {
+   "name": "Zmutt, Stockji and Tiefmatten glaciers",
+   "p": 0.1,
+   "kind": "route",
+   "line": [
+    [2614700, 1094300],
+    [2614700, 1093600],
+    [2614200, 1092950],
+    [2613500, 1093050],
+    [2612950, 1093220],
+    [2612320, 1092950],
+    [2612330, 1093250],
+    [2611930, 1093720],
+    [2611350, 1093020],
+    [2610900, 1092750]
+   ],
+   "sigma": 250,
+   "depth": [1, 30],
+   "why": "Tours from the Schönbiel hut to Tête Blanche and Dent d'Hérens."
+  },
+  {
+   "name": "Pollux, Castor and Schwarztor",
+   "p": 0.07,
+   "kind": "route",
+   "line": [
+    [2624000, 1086900],
+    [2625200, 1086850],
+    [2626100, 1086400],
+    [2626700, 1086050],
+    [2627100, 1086000],
+    [2627500, 1085650]
+   ],
+   "sigma": 250,
+   "depth": [1, 30],
+   "why": "High tours along the frontier from the Breithorn plateau."
+  },
+  {
+   "name": "Furgg glacier below the Matterhorn east side",
+   "p": 0.04,
+   "kind": "area",
+   "line": [
+    [2618100, 1091900],
+    [2618700, 1092000],
+    [2619500, 1091500],
+    [2620600, 1090700],
+    [2620600, 1089700],
+    [2619300, 1089800],
+    [2618500, 1090500],
+    [2618150, 1091300]
+   ],
+   "sigma": 50,
+   "depth": [0, 20],
+   "why": "Approach or falls between Hörnli hut and Furgg ridge."
+  },
+  {
+   "name": "Elsewhere on the sheet",
+   "p": 0.26,
+   "kind": "area",
+   "line": [
+    [2608100, 1094500],
+    [2609500, 1096500],
+    [2612300, 1097500],
+    [2613500, 1094800],
+    [2617500, 1094000],
+    [2621500, 1092500],
+    [2625500, 1092500],
+    [2630900, 1092300],
+    [2630900, 1085500],
+    [2628000, 1085300],
+    [2625000, 1086000],
+    [2621500, 1085800],
+    [2619000, 1088500],
+    [2617000, 1091000],
+    [2612500, 1090900],
+    [2610800, 1091300],
+    [2608500, 1091500]
+   ],
+   "sigma": 50,
+   "depth": [0, 30],
+   "why": "Hardly anything is known; wide rest over all glaciers of the sheet."
+  }
+ ]
+}

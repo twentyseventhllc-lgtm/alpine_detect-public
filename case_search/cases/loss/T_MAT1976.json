@@ -1,0 +1,101 @@
+{
+ "id": "T_MAT1976",
+ "area": "MAT",
+ "date": 1976.66,
+ "grade": "C",
+ "summary": "Five people of a party of seven, caught by a snowstorm just below the top of the Matterhorn on 27 Aug 1976 and never seen again. A former rescue chief supposes a fall down the east face.",
+ "hypotheses": [
+  {
+   "name": "east face to the Furgg glacier",
+   "p": 0.45,
+   "kind": "fall",
+   "line": [
+    [
+     2617080,
+     1091720
+    ],
+    [
+     2617000,
+     1091620
+    ],
+    [
+     2617260,
+     1091880
+    ]
+   ],
+   "sigma": 50,
+   "why": "view of a former rescue chief",
+   "depth": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "north face to the Matterhorn glacier",
+   "p": 0.2,
+   "kind": "fall",
+   "line": [
+    [
+     2616880,
+     1091860
+    ],
+    [
+     2617010,
+     1091860
+    ],
+    [
+     2617110,
+     1091900
+    ]
+   ],
+   "sigma": 25,
+   "why": "other side of the usual ridge",
+   "depth": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "south face, Italian side",
+   "p": 0.25,
+   "kind": "fall",
+   "line": [
+    [
+     2616980,
+     1091560
+    ],
+    [
+     2616820,
+     1091440
+    ]
+   ],
+   "sigma": 25,
+   "why": "they came from the Italian side",
+   "depth": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "west face to the Tiefmatten glacier",
+   "p": 0.1,
+   "kind": "fall",
+   "line": [
+    [
+     2616850,
+     1091700
+    ],
+    [
+     2616720,
+     1091560
+    ]
+   ],
+   "sigma": 50,
+   "why": "smallest",
+   "depth": [
+    0,
+    8
+   ]
+  }
+ ]
+}

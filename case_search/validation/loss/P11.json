@@ -1,0 +1,104 @@
+{
+ "id": "P11",
+ "area": "MAT",
+ "date": 2019.24,
+ "date_note": "28 March 2019, last seen about 09:15 to 09:30, last sign of the phone shortly before 21:00.",
+ "grade": "B",
+ "summary": "A ski tourer of 63 left the lift station at Plateau Rosa on the morning of 28 March 2019 on touring skis with the Breithorn as told goal. The phone was on Swiss cells all day until shortly before 21:00; its last zone was a part of the lower Theodul glacier several hundred metres wide. Helicopters searched mainly there without result, then about 2 m of new snow fell.",
+ "hypotheses": [
+  {
+   "name": "Ski descent of the lower Theodul glacier",
+   "p": 0.5,
+   "kind": "route",
+   "line": [
+    [2621300, 1088030],
+    [2621580, 1088110],
+    [2621890, 1088310],
+    [2622245, 1088690],
+    [2622440, 1088990],
+    [2622490, 1089310],
+    [2622490, 1089650],
+    [2622490, 1089990],
+    [2622630, 1090260]
+   ],
+   "sigma": 200,
+   "depth": [1, 25],
+   "why": "Usual off-piste ski line on the glacier where the phone was last located; the upper part crosses a wide field of crevasses."
+  },
+  {
+   "name": "Lower Theodul glacier away from the ski line",
+   "p": 0.21,
+   "kind": "area",
+   "line": [
+    [2621650, 1088480],
+    [2622080, 1088900],
+    [2622280, 1089300],
+    [2622350, 1089850],
+    [2622600, 1090300],
+    [2622900, 1090200],
+    [2622950, 1089600],
+    [2623000, 1088800],
+    [2622600, 1088650],
+    [2622200, 1088350],
+    [2621800, 1088150]
+   ],
+   "sigma": 50,
+   "depth": [1, 25],
+   "why": "The phone zone is only known as part of this glacier."
+  },
+  {
+   "name": "Descent north from the Breithorn plateau",
+   "p": 0.1,
+   "kind": "route",
+   "line": [
+    [2623150, 1086950],
+    [2623000, 1087350],
+    [2622850, 1087750],
+    [2622800, 1088200],
+    [2622800, 1088650],
+    [2622750, 1089100]
+   ],
+   "sigma": 150,
+   "depth": [1, 30],
+   "why": "After the Breithorn he may have taken or fallen into the steep glacier between Klein Matterhorn and Breithorn, which joins the phone zone."
+  },
+  {
+   "name": "Way from Plateau Rosa to the Breithorn",
+   "p": 0.1,
+   "kind": "route",
+   "line": [
+    [2620950, 1087150],
+    [2621400, 1087050],
+    [2621800, 1086750],
+    [2622300, 1086450],
+    [2622800, 1086550],
+    [2623300, 1086700],
+    [2623700, 1087050],
+    [2623930, 1087450],
+    [2623850, 1087750]
+   ],
+   "sigma": 150,
+   "depth": [1, 25],
+   "why": "Announced goal; most of it lies on the upper glacier in Switzerland."
+  },
+  {
+   "name": "Elsewhere on the Theodul and Breithorn glaciers",
+   "p": 0.09,
+   "kind": "area",
+   "line": [
+    [2620950, 1087000],
+    [2621100, 1088600],
+    [2621300, 1090000],
+    [2622600, 1090900],
+    [2623900, 1090900],
+    [2624000, 1088500],
+    [2624200, 1087600],
+    [2623500, 1086200],
+    [2621800, 1085900]
+   ],
+   "sigma": 50,
+   "depth": [0, 30],
+   "why": "Wide rest because the phone position was not published."
+  }
+ ]
+}

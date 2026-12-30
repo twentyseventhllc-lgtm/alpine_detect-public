@@ -1,0 +1,117 @@
+{
+ "id": "T_BER2011",
+ "area": "MOR",
+ "date": 2011.32,
+ "grade": "B",
+ "summary": "One person alone from the Boval hut to the Piz Bernina by the Gurgel and the east ridge, about 28 April 2011 (year calculated from the source, not printed). Tracks ended above the Gurgel. Red trousers, orange jacket, blue helmet. May have been found since.",
+ "hypotheses": [
+  {
+   "name": "crevasse or slab above the Gurgel",
+   "p": 0.45,
+   "kind": "route",
+   "line": [
+    [
+     2790380,
+     1140150
+    ],
+    [
+     2790350,
+     1139850
+    ],
+    [
+     2790250,
+     1139500
+    ],
+    [
+     2790300,
+     1139150
+    ]
+   ],
+   "sigma": 150,
+   "why": "tracks ended here",
+   "depth": [
+    1,
+    30
+   ]
+  },
+  {
+   "name": "fell from the east ridge to the north",
+   "p": 0.35,
+   "kind": "fall",
+   "line": [
+    [
+     2789970,
+     1139760
+    ],
+    [
+     2790150,
+     1139600
+    ],
+    [
+     2790300,
+     1139450
+    ]
+   ],
+   "sigma": 50,
+   "why": "goal of the day",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "fell from the east ridge to the south",
+   "p": 0.1,
+   "kind": "fall",
+   "line": [
+    [
+     2789960,
+     1139700
+    ],
+    [
+     2790100,
+     1139520
+    ]
+   ],
+   "sigma": 50,
+   "why": "other side",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "elsewhere on the upper Morteratsch glacier",
+   "p": 0.1,
+   "kind": "area",
+   "line": [
+    [
+     2790000,
+     1140300
+    ],
+    [
+     2790900,
+     1140400
+    ],
+    [
+     2791300,
+     1139300
+    ],
+    [
+     2790600,
+     1138900
+    ],
+    [
+     2790000,
+     1139300
+    ]
+   ],
+   "sigma": 0,
+   "why": "route not certain",
+   "depth": [
+    0,
+    30
+   ]
+  }
+ ]
+}

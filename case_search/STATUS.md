@@ -5,11 +5,31 @@ Branch `case-search`, made from `claude/glacier-search-finds` (78cef9a). One loc
 | Phase | State |
 |---|---|
 | 0 Audit | done, 30 Dec 2026 |
-| 1 Cases | open |
+| 1 Cases | done, 30 Dec 2026 |
 | 2 Validation | open |
 | 3 Maps | open |
 | 4 Rescore | open |
 | 5 Plan 2027 | open |
+
+## Phase 1: cases
+
+- `cases/cases.csv`: 45 rows, one per person or group: 14 targets, 16 past finds, 15 others that are only listed. No names; names, quotes and links are in `case_search/private/` on this machine only.
+- `cases/loss/`: loss maps of 11 targets (start of the fall or route, with a chance for each way it may have happened). For the three partly solved cases the maps drawn for the test are used (ALE1926, P07 = Corbassiere, MOR1963).
+- `validation/loss/`: 19 loss maps of past finds, drawn by helpers who did not see the find reports. The find places were estimated by another helper who did not see the loss reports.
+- Quality of the 45: 11 A, 12 B, 16 C, 6 D. Usable for the test: 13 past finds.
+
+**New facts found**
+
+- **Corbassiere 2022:** the recovery photos fix the find place at about E2589540 N1090340, error about 60 m (calculated from two photos crossed; hand-picked points). It was never published.
+- Corbassiere: the hut-book story is confirmed second-hand (newspaper, February 2023). It is not fully clear whether the entry was from New Year 1974/75 or the year before. Their car stood at Liddes, on the other side of the mountain.
+- A second woman is missing on the Grand Combin since April 1981 and may lie in the same glacier. A find there could be either.
+- Breithorn 2017: rescuers fixed the exact place of the last call; beside it about 30 m of cornice had broken off on the north side (newspaper, July 2017). The coordinate is not published.
+- Morteratsch: the "lower half of a man" found in 2013 near the Boval hut is a separate find with no published identity. It is not shown to be the man of 1963.
+- Aletsch 1926: a newspaper of 1926 says the rucksacks were left at the hut by the Loetschenluecke.
+- The only missing person with known clothing colours is the Bernina climber of about 2011 (red trousers, orange jacket, blue helmet). All others: not found.
+- Two climbers missing since 21 July 2023 between the Gnifetti and Margherita huts may lie in the Swiss Grenzgletscher (new row).
+
+**Limits.** Most facts come from search summaries; only police and SRF pages could be opened. Newspapers of the time (e-newspaperarchives.ch, rts.ch, 24heures.ch) are blocked or behind a robot check.
 
 ## Phase 0: audit
 

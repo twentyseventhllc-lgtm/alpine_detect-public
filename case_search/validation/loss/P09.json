@@ -1,0 +1,135 @@
+{
+ "id": "P09",
+ "area": "OGH",
+ "date": 1994.84,
+ "date_note": "4 November 1994.",
+ "grade": "C",
+ "summary": "Two climbers had an accident or were lost at the Obergabelhorn on 4 November 1994. Hut, side of the mountain and route are not known. In late autumn the ice of the north face and the ridges are the likely goals.",
+ "hypotheses": [
+  {
+   "name": "Fall from the north face or the north side of the summit ridge",
+   "p": 0.33,
+   "kind": "fall",
+   "line": [
+    [2617760, 1098650],
+    [2617850, 1098710],
+    [2617960, 1098770],
+    [2618130, 1098850],
+    [2618300, 1098960]
+   ],
+   "sigma": 70,
+   "depth": [0, 10],
+   "why": "Classic ice face that is often climbed in autumn; also the snowy side of the north-east ridge."
+  },
+  {
+   "name": "Fall from the north-east ridge to the south side",
+   "p": 0.14,
+   "kind": "fall",
+   "line": [
+    [2617800, 1098560],
+    [2617980, 1098660],
+    [2618170, 1098760],
+    [2618330, 1098880],
+    [2618520, 1098890]
+   ],
+   "sigma": 60,
+   "depth": [0, 10],
+   "why": "Usual ridge route over the Wellenkuppe; south side falls to the Gabelhorn glacier."
+  },
+  {
+   "name": "Fall from the Arben ridge to the south",
+   "p": 0.15,
+   "kind": "fall",
+   "line": [
+    [2617100, 1098360],
+    [2617300, 1098360],
+    [2617500, 1098400],
+    [2617700, 1098530]
+   ],
+   "sigma": 60,
+   "depth": [0, 10],
+   "why": "Second usual ridge, with a bivouac hut at its foot that stays open in autumn; south face above the Arben glacier."
+  },
+  {
+   "name": "Fall from the Arben ridge to the north-west",
+   "p": 0.07,
+   "kind": "fall",
+   "line": [
+    [2617100, 1098440],
+    [2617300, 1098420],
+    [2617500, 1098480],
+    [2617680, 1098600]
+   ],
+   "sigma": 60,
+   "depth": [0, 10],
+   "why": "Same ridge, other side, towards the Durand glacier."
+  },
+  {
+   "name": "Fall from the south-east ridge",
+   "p": 0.04,
+   "kind": "fall",
+   "line": [
+    [2617800, 1098510],
+    [2617950, 1098420],
+    [2618080, 1098330]
+   ],
+   "sigma": 60,
+   "depth": [0, 10],
+   "why": "Rarely used way of ascent or descent over the Ober Gabeljoch."
+  },
+  {
+   "name": "Approach over the Trift glacier and the Wellenkuppe",
+   "p": 0.08,
+   "kind": "route",
+   "line": [
+    [2619950, 1099630],
+    [2619600, 1099520],
+    [2619300, 1099350],
+    [2619130, 1099180],
+    [2618960, 1099080],
+    [2618750, 1099000],
+    [2618530, 1098955]
+   ],
+   "sigma": 120,
+   "depth": [0, 20],
+   "why": "Way from the Rothorn hut to the north-east ridge."
+  },
+  {
+   "name": "Approach from the Mountet hut to the north face",
+   "p": 0.07,
+   "kind": "route",
+   "line": [
+    [2616700, 1100750],
+    [2617050, 1100300],
+    [2617450, 1100150],
+    [2617850, 1099950],
+    [2618100, 1099650],
+    [2618150, 1099300],
+    [2617900, 1099050]
+   ],
+   "sigma": 150,
+   "depth": [1, 30],
+   "why": "Glacier with ice falls below the north face."
+  },
+  {
+   "name": "Elsewhere around the mountain",
+   "p": 0.12,
+   "kind": "area",
+   "line": [
+    [2616200, 1098200],
+    [2616300, 1100300],
+    [2617500, 1100500],
+    [2618400, 1099900],
+    [2619300, 1099700],
+    [2619800, 1098500],
+    [2619000, 1097700],
+    [2617900, 1097700],
+    [2617300, 1097600],
+    [2616600, 1097300]
+   ],
+   "sigma": 50,
+   "depth": [0, 25],
+   "why": "Wide rest over the glaciers on all sides."
+  }
+ ]
+}

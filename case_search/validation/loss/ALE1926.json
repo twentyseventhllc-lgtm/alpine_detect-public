@@ -1,0 +1,333 @@
+{
+ "id": "ALE1926",
+ "area": "ALE",
+ "date": 1926.17,
+ "date_note": "4 March 1926, afternoon; a snowstorm began that afternoon and lasted three days",
+ "grade": "B",
+ "summary": "Four young men on a ski tour reached the Hollandia hut at midday and left it in the afternoon for Konkordiaplatz, down the Grosser Aletschfirn. A snowstorm with heavy snowfall began the same afternoon and lasted three days. They never arrived and a long search found nothing. The start and the goal are certain, the place on the 6 km between them is not.",
+ "hypotheses": [
+  {
+   "name": "died in the storm on the way down the Grosser Aletschfirn",
+   "p": 0.33,
+   "kind": "route",
+   "line": [
+    [
+     2640100,
+     1147280
+    ],
+    [
+     2640350,
+     1147370
+    ],
+    [
+     2640860,
+     1147770
+    ],
+    [
+     2641600,
+     1148250
+    ],
+    [
+     2642340,
+     1148740
+    ],
+    [
+     2643000,
+     1149230
+    ],
+    [
+     2643660,
+     1149710
+    ],
+    [
+     2644300,
+     1150080
+    ],
+    [
+     2644900,
+     1150350
+    ],
+    [
+     2645850,
+     1150520
+    ]
+   ],
+   "sigma": 400,
+   "depth": [
+    0,
+    4
+   ],
+   "why": "Loss of direction and exhaustion in thick snowfall on a wide flat firn is the simplest reading for four people; the place along the way is open."
+  },
+  {
+   "name": "crevasse fall on the same way",
+   "p": 0.24,
+   "kind": "route",
+   "line": [
+    [
+     2640100,
+     1147280
+    ],
+    [
+     2640350,
+     1147370
+    ],
+    [
+     2640860,
+     1147770
+    ],
+    [
+     2641600,
+     1148250
+    ],
+    [
+     2642340,
+     1148740
+    ],
+    [
+     2643000,
+     1149230
+    ],
+    [
+     2643660,
+     1149710
+    ],
+    [
+     2644300,
+     1150080
+    ],
+    [
+     2644900,
+     1150350
+    ],
+    [
+     2645850,
+     1150520
+    ]
+   ],
+   "sigma": 250,
+   "depth": [
+    4,
+    30
+   ],
+   "why": "Same way with poor sight; all or some of them may have fallen into a crevasse."
+  },
+  {
+   "name": "far off the line on the Grosser Aletschfirn",
+   "p": 0.14,
+   "kind": "area",
+   "line": [
+    [
+     2640100,
+     1147450
+    ],
+    [
+     2641200,
+     1148900
+    ],
+    [
+     2642300,
+     1149700
+    ],
+    [
+     2643300,
+     1150300
+    ],
+    [
+     2644600,
+     1151200
+    ],
+    [
+     2645900,
+     1151200
+    ],
+    [
+     2646200,
+     1150100
+    ],
+    [
+     2645200,
+     1149500
+    ],
+    [
+     2643800,
+     1149000
+    ],
+    [
+     2642200,
+     1147900
+    ],
+    [
+     2640700,
+     1147050
+    ]
+   ],
+   "sigma": 200,
+   "depth": [
+    0,
+    20
+   ],
+   "why": "In the storm they may have drifted to either side of the firn."
+  },
+  {
+   "name": "past Konkordiaplatz, missed the hut",
+   "p": 0.1,
+   "kind": "route",
+   "line": [
+    [
+     2645850,
+     1150520
+    ],
+    [
+     2646400,
+     1150250
+    ],
+    [
+     2646800,
+     1149900
+    ],
+    [
+     2647050,
+     1149300
+    ],
+    [
+     2647350,
+     1148500
+    ]
+   ],
+   "sigma": 350,
+   "depth": [
+    0,
+    25
+   ],
+   "why": "They may have reached the flat junction, missed the hut on the east side and gone on down the glacier, into the crevassed zone."
+  },
+  {
+   "name": "avalanche from the southern flank",
+   "p": 0.06,
+   "kind": "avalanche",
+   "line": [
+    [
+     2641000,
+     1146780
+    ],
+    [
+     2641900,
+     1147020
+    ],
+    [
+     2642500,
+     1147380
+    ],
+    [
+     2643100,
+     1147780
+    ],
+    [
+     2643700,
+     1147980
+    ],
+    [
+     2644300,
+     1148250
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    0,
+    6
+   ],
+   "why": "Fresh snow on the steep slopes south of the firn; the usual way keeps away from them, but they may have strayed."
+  },
+  {
+   "name": "turned back over the Lötschenlücke",
+   "p": 0.05,
+   "kind": "route",
+   "line": [
+    [
+     2640100,
+     1147200
+    ],
+    [
+     2639600,
+     1146850
+    ],
+    [
+     2639000,
+     1146500
+    ],
+    [
+     2638300,
+     1146150
+    ],
+    [
+     2637600,
+     1145650
+    ]
+   ],
+   "sigma": 250,
+   "depth": [
+    0,
+    20
+   ],
+   "why": "They may have tried to get home by the way they had come."
+  },
+  {
+   "name": "elsewhere around the Grosser Aletschfirn and Konkordiaplatz",
+   "p": 0.08,
+   "kind": "area",
+   "line": [
+    [
+     2639900,
+     1147300
+    ],
+    [
+     2641000,
+     1149300
+    ],
+    [
+     2643000,
+     1150500
+    ],
+    [
+     2644700,
+     1152500
+    ],
+    [
+     2646300,
+     1152300
+    ],
+    [
+     2647000,
+     1150300
+    ],
+    [
+     2647600,
+     1148300
+    ],
+    [
+     2646900,
+     1148200
+    ],
+    [
+     2646200,
+     1149600
+    ],
+    [
+     2643600,
+     1148300
+    ],
+    [
+     2641500,
+     1147200
+    ]
+   ],
+   "sigma": 200,
+   "depth": [
+    0,
+    25
+   ],
+   "why": "Wide remainder, with the side firns and the upper glacier tongue."
+  }
+ ]
+}

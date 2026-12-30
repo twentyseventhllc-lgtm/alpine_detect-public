@@ -1,0 +1,309 @@
+{
+ "id": "HUF1929",
+ "area": "HUF",
+ "date": 1929.67,
+ "date_note": "1 September 1929; search from the following Tuesday",
+ "grade": "B",
+ "summary": "A 49-year-old experienced climber went alone to the Schärhorn. Other climbers saw him on the way up towards the Chammlilücke, but not on the summit and not on the way down. A search a few days later found nothing. From which side he started is not reported.",
+ "hypotheses": [
+  {
+   "name": "between the Chammlilücke and the summit, over the firn south-east of the ridge",
+   "p": 0.25,
+   "kind": "route",
+   "line": [
+    [
+     2707000,
+     1187640
+    ],
+    [
+     2706880,
+     1187560
+    ],
+    [
+     2706840,
+     1187400
+    ],
+    [
+     2706850,
+     1187000
+    ],
+    [
+     2706720,
+     1186760
+    ],
+    [
+     2706600,
+     1186800
+    ],
+    [
+     2706500,
+     1186930
+    ],
+    [
+     2706330,
+     1186990
+    ],
+    [
+     2706230,
+     1187050
+    ],
+    [
+     2706130,
+     1187130
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    2,
+    25
+   ],
+   "why": "He was seen just before this stretch and not after it; the firn below the summit is steep and crevassed."
+  },
+  {
+   "name": "fall from the summit ridge to the north",
+   "p": 0.18,
+   "kind": "fall",
+   "line": [
+    [
+     2706170,
+     1187190
+    ],
+    [
+     2706300,
+     1187090
+    ],
+    [
+     2706550,
+     1187130
+    ],
+    [
+     2706660,
+     1187230
+    ]
+   ],
+   "sigma": 50,
+   "depth": [
+    0,
+    10
+   ],
+   "why": "The period map draws the way along this ridge; the north side drops to the upper Griessgletscher."
+  },
+  {
+   "name": "fall from the summit ridge to the south",
+   "p": 0.16,
+   "kind": "fall",
+   "line": [
+    [
+     2706150,
+     1187060
+    ],
+    [
+     2706260,
+     1186960
+    ],
+    [
+     2706420,
+     1186960
+    ],
+    [
+     2706560,
+     1187030
+    ]
+   ],
+   "sigma": 50,
+   "depth": [
+    0,
+    10
+   ],
+   "why": "The same ridge, falling to the Hüfifirn or to the steep gully west of it."
+  },
+  {
+   "name": "ascent over the Griessgletscher to the Chammlilücke",
+   "p": 0.13,
+   "kind": "route",
+   "line": [
+    [
+     2706350,
+     1189000
+    ],
+    [
+     2706450,
+     1188680
+    ],
+    [
+     2706480,
+     1188400
+    ],
+    [
+     2706600,
+     1188260
+    ],
+    [
+     2706580,
+     1188000
+    ],
+    [
+     2706620,
+     1187820
+    ],
+    [
+     2706800,
+     1187640
+    ],
+    [
+     2707000,
+     1187640
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    2,
+    25
+   ],
+   "why": "The usual way from the Klausen road, steep and crevassed; it is not reported how high he was when seen."
+  },
+  {
+   "name": "descent over the Hüfifirn to the Hüfi hut",
+   "p": 0.12,
+   "kind": "route",
+   "line": [
+    [
+     2706950,
+     1187450
+    ],
+    [
+     2706950,
+     1187000
+    ],
+    [
+     2707400,
+     1186750
+    ],
+    [
+     2707900,
+     1186450
+    ],
+    [
+     2708100,
+     1186000
+    ],
+    [
+     2708050,
+     1185500
+    ],
+    [
+     2707600,
+     1185050
+    ],
+    [
+     2707000,
+     1184720
+    ],
+    [
+     2706300,
+     1184620
+    ]
+   ],
+   "sigma": 250,
+   "depth": [
+    2,
+    30
+   ],
+   "why": "A descent on the other side would explain why nobody saw him come back."
+  },
+  {
+   "name": "way over the Chammlijoch",
+   "p": 0.06,
+   "kind": "route",
+   "line": [
+    [
+     2707750,
+     1189050
+    ],
+    [
+     2707850,
+     1188800
+    ],
+    [
+     2707730,
+     1188300
+    ],
+    [
+     2707720,
+     1187700
+    ],
+    [
+     2707680,
+     1187300
+    ],
+    [
+     2707450,
+     1187180
+    ],
+    [
+     2707000,
+     1187080
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    2,
+    25
+   ],
+   "why": "The other way from the Klausen road to the same firn, round the Chammlihorn."
+  },
+  {
+   "name": "elsewhere around the Schärhorn",
+   "p": 0.1,
+   "kind": "area",
+   "line": [
+    [
+     2705200,
+     1187700
+    ],
+    [
+     2706100,
+     1188400
+    ],
+    [
+     2706900,
+     1188400
+    ],
+    [
+     2707900,
+     1188700
+    ],
+    [
+     2709000,
+     1188000
+    ],
+    [
+     2709300,
+     1186800
+    ],
+    [
+     2708500,
+     1185200
+    ],
+    [
+     2706800,
+     1184500
+    ],
+    [
+     2706500,
+     1185500
+    ],
+    [
+     2705400,
+     1186600
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    0,
+    25
+   ],
+   "why": "Remainder for an unusual way, also over the western side of the mountain."
+  }
+ ]
+}

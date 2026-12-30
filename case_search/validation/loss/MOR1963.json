@@ -1,0 +1,227 @@
+{
+ "id": "MOR1963",
+ "area": "MOR",
+ "date": 1963.66,
+ "date_note": "30 August 1963, left the hut in the morning (about 07:00)",
+ "grade": "A",
+ "summary": "A 36-year-old man left the Boval hut in the morning to go up on ski over the Morteratsch glacier to the Marco e Rosa hut. He was last seen above the Labyrinth icefall at about 3200 m, still on the way up, and never reached the hut. No companion, no weather and no time of the last sighting are reported.",
+ "hypotheses": [
+  {
+   "name": "direct way from the last sighting to the Crast'Agüzza saddle",
+   "p": 0.4,
+   "kind": "route",
+   "line": [
+    [
+     2791300,
+     1139950
+    ],
+    [
+     2791270,
+     1139760
+    ],
+    [
+     2791160,
+     1139540
+    ],
+    [
+     2791000,
+     1139280
+    ],
+    [
+     2790820,
+     1139040
+    ],
+    [
+     2790680,
+     1138910
+    ],
+    [
+     2790540,
+     1138880
+    ],
+    [
+     2790330,
+     1138890
+    ],
+    [
+     2790190,
+     1138820
+    ]
+   ],
+   "sigma": 180,
+   "depth": [
+    3,
+    30
+   ],
+   "why": "He was still going up at 3200 m and this is the shortest way over the crevassed upper firn to the hut."
+  },
+  {
+   "name": "close to the last sighting, at the upper rim of the Labyrinth",
+   "p": 0.25,
+   "kind": "point",
+   "line": [
+    [
+     2791300,
+     1139980
+    ]
+   ],
+   "sigma": 260,
+   "depth": [
+    3,
+    30
+   ],
+   "why": "Most heavily crevassed ground of the whole ascent, exactly where he was last seen, late in summer with weak snow bridges."
+  },
+  {
+   "name": "way over the Buuch and the Bellavista terrace",
+   "p": 0.14,
+   "kind": "route",
+   "line": [
+    [
+     2791500,
+     1139900
+    ],
+    [
+     2791780,
+     1139990
+    ],
+    [
+     2791860,
+     1139830
+    ],
+    [
+     2791730,
+     1139560
+    ],
+    [
+     2791610,
+     1139380
+    ],
+    [
+     2791540,
+     1139220
+    ],
+    [
+     2791530,
+     1139000
+    ],
+    [
+     2791440,
+     1138860
+    ],
+    [
+     2791200,
+     1138980
+    ],
+    [
+     2791080,
+     1138960
+    ],
+    [
+     2790880,
+     1138850
+    ],
+    [
+     2790540,
+     1138880
+    ]
+   ],
+   "sigma": 180,
+   "depth": [
+    3,
+    30
+   ],
+   "why": "The other usual way up; it avoids the steepest crevasse zone but still crosses many crevasses."
+  },
+  {
+   "name": "turned back and lost on the way down through the Labyrinth",
+   "p": 0.1,
+   "kind": "route",
+   "line": [
+    [
+     2791300,
+     1139950
+    ],
+    [
+     2791290,
+     1140350
+    ],
+    [
+     2791260,
+     1140750
+    ],
+    [
+     2791200,
+     1141200
+    ],
+    [
+     2791200,
+     1141700
+    ],
+    [
+     2791200,
+     1142300
+    ]
+   ],
+   "sigma": 200,
+   "depth": [
+    2,
+    30
+   ],
+   "why": "He may have turned round; the way back leads through the same icefall."
+  },
+  {
+   "name": "elsewhere in the upper Morteratsch basin",
+   "p": 0.11,
+   "kind": "area",
+   "line": [
+    [
+     2790600,
+     1138800
+    ],
+    [
+     2790850,
+     1139250
+    ],
+    [
+     2791050,
+     1139700
+    ],
+    [
+     2791080,
+     1140700
+    ],
+    [
+     2791300,
+     1141300
+    ],
+    [
+     2791900,
+     1140900
+    ],
+    [
+     2792350,
+     1140400
+    ],
+    [
+     2792400,
+     1139500
+    ],
+    [
+     2791950,
+     1139050
+    ],
+    [
+     2791500,
+     1138600
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    0,
+    30
+   ],
+   "why": "Remainder for a fall, an avalanche or an unusual way."
+  }
+ ]
+}

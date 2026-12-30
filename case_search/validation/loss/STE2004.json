@@ -1,0 +1,300 @@
+{
+ "id": "STE2004",
+ "area": "STE",
+ "date": 2004.82,
+ "date_note": "set out on 25 October 2004, reported missing from 26 October 2004",
+ "grade": "C",
+ "summary": "A 27-year-old man set out alone for a mountain tour in the Sustenhorn region in late October. Only the region is named: start, route, goal, equipment, weather and any last sighting are unknown. The routes below are the usual ones of the area, not reported facts.",
+ "hypotheses": [
+  {
+   "name": "normal route Tierbergli hut to Sustenhorn",
+   "p": 0.44,
+   "kind": "route",
+   "line": [
+    [
+     2674640,
+     1172740
+    ],
+    [
+     2675080,
+     1172480
+    ],
+    [
+     2675180,
+     1172300
+    ],
+    [
+     2675420,
+     1172060
+    ],
+    [
+     2675760,
+     1171940
+    ],
+    [
+     2676060,
+     1171760
+    ],
+    [
+     2676400,
+     1171560
+    ],
+    [
+     2676800,
+     1171500
+    ],
+    [
+     2677180,
+     1171540
+    ],
+    [
+     2677480,
+     1171780
+    ],
+    [
+     2677560,
+     1172060
+    ],
+    [
+     2677690,
+     1172400
+    ]
+   ],
+   "sigma": 200,
+   "depth": [
+    3,
+    30
+   ],
+   "why": "By far the most used way to the peak named in the notice; alone on a glacier in autumn, with fresh snow over open crevasses, a crevasse fall is the most likely end."
+  },
+  {
+   "name": "direct way up the Steingletscher tongue",
+   "p": 0.1,
+   "kind": "route",
+   "line": [
+    [
+     2676250,
+     1173950
+    ],
+    [
+     2676400,
+     1173600
+    ],
+    [
+     2676430,
+     1173350
+    ],
+    [
+     2676250,
+     1173120
+    ],
+    [
+     2675900,
+     1172980
+    ],
+    [
+     2675550,
+     1172800
+    ],
+    [
+     2675150,
+     1172650
+    ],
+    [
+     2674750,
+     1172740
+    ]
+   ],
+   "sigma": 180,
+   "depth": [
+    2,
+    25
+   ],
+   "why": "Alternative ascent over the ice from the valley to the hut or the upper firn, through crevassed zones."
+  },
+  {
+   "name": "Gwächtenhorn and Tierberg side",
+   "p": 0.13,
+   "kind": "route",
+   "line": [
+    [
+     2674400,
+     1171700
+    ],
+    [
+     2674700,
+     1171510
+    ],
+    [
+     2675060,
+     1171330
+    ],
+    [
+     2675400,
+     1171390
+    ],
+    [
+     2675800,
+     1171260
+    ],
+    [
+     2676080,
+     1171360
+    ],
+    [
+     2676220,
+     1171560
+    ],
+    [
+     2675760,
+     1171940
+    ],
+    [
+     2675180,
+     1172280
+    ],
+    [
+     2674830,
+     1172350
+    ],
+    [
+     2674680,
+     1172120
+    ],
+    [
+     2674350,
+     1171950
+    ]
+   ],
+   "sigma": 200,
+   "depth": [
+    2,
+    30
+   ],
+   "why": "The other usual goals from the same hut, on the same glacier."
+  },
+  {
+   "name": "fall from the Sustenhorn ridge",
+   "p": 0.14,
+   "kind": "fall",
+   "line": [
+    [
+     2677560,
+     1171820
+    ],
+    [
+     2677620,
+     1172100
+    ],
+    [
+     2677740,
+     1172460
+    ],
+    [
+     2677650,
+     1172700
+    ],
+    [
+     2677550,
+     1172950
+    ]
+   ],
+   "sigma": 60,
+   "depth": [
+    0,
+    10
+   ],
+   "why": "Ridge of the named peak; the east side drops steeply to the Voralp glaciers, the west side to the Steingletscher."
+  },
+  {
+   "name": "Voralp side: Sustenjoch and Wallenburfirn",
+   "p": 0.07,
+   "kind": "route",
+   "line": [
+    [
+     2678500,
+     1174300
+    ],
+    [
+     2678800,
+     1173850
+    ],
+    [
+     2679000,
+     1173450
+    ],
+    [
+     2679250,
+     1173000
+    ],
+    [
+     2679450,
+     1172500
+    ]
+   ],
+   "sigma": 250,
+   "depth": [
+    0,
+    15
+   ],
+   "why": "Approach from the Reuss side, which is nearer to his home canton."
+  },
+  {
+   "name": "elsewhere in the Sustenhorn region",
+   "p": 0.12,
+   "kind": "area",
+   "line": [
+    [
+     2673200,
+     1172900
+    ],
+    [
+     2674500,
+     1173300
+    ],
+    [
+     2676100,
+     1174200
+    ],
+    [
+     2676900,
+     1173900
+    ],
+    [
+     2677300,
+     1173300
+    ],
+    [
+     2678500,
+     1174600
+    ],
+    [
+     2679600,
+     1173000
+    ],
+    [
+     2679300,
+     1171300
+    ],
+    [
+     2677000,
+     1171050
+    ],
+    [
+     2674500,
+     1171300
+    ],
+    [
+     2673300,
+     1171900
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    0,
+    30
+   ],
+   "why": "No route is known, so the other glaciers of the region must stay possible."
+  }
+ ]
+}

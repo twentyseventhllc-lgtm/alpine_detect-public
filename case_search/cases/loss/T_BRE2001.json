@@ -1,0 +1,162 @@
+{
+ "id": "T_BRE2001",
+ "area": "MAT",
+ "date": 2001.65,
+ "grade": "B",
+ "summary": "One person alone, last seen leaving the Theodul hut for the Breithorn on 24 Aug 2001. Route not stated; the normal way over the plateau is assumed. Nothing found.",
+ "hypotheses": [
+  {
+   "name": "crevasse on the normal way over the Theodul glacier and the plateau",
+   "p": 0.52,
+   "kind": "route",
+   "line": [
+    [
+     2620930,
+     1088060
+    ],
+    [
+     2621350,
+     1087450
+    ],
+    [
+     2621900,
+     1086950
+    ],
+    [
+     2622600,
+     1086650
+    ],
+    [
+     2623200,
+     1086650
+    ],
+    [
+     2623600,
+     1087000
+    ],
+    [
+     2623750,
+     1087400
+    ],
+    [
+     2623930,
+     1087720
+    ]
+   ],
+   "sigma": 200,
+   "why": "alone on glacier",
+   "depth": [
+    2,
+    30
+   ]
+  },
+  {
+   "name": "fall on the south-west flank of the summit",
+   "p": 0.1,
+   "kind": "fall",
+   "line": [
+    [
+     2623750,
+     1087450
+    ],
+    [
+     2623970,
+     1087740
+    ]
+   ],
+   "sigma": 60,
+   "why": "steep snow below the summit",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "fall north from the summit ridge",
+   "p": 0.1,
+   "kind": "fall",
+   "line": [
+    [
+     2623900,
+     1087780
+    ],
+    [
+     2624200,
+     1087680
+    ]
+   ],
+   "sigma": 40,
+   "why": "cornices on the north side",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "fall north from the ridge further east (traverse)",
+   "p": 0.13,
+   "kind": "fall",
+   "line": [
+    [
+     2624225,
+     1087640
+    ],
+    [
+     2624645,
+     1087540
+    ],
+    [
+     2625000,
+     1087480
+    ],
+    [
+     2625480,
+     1087390
+    ]
+   ],
+   "sigma": 40,
+   "why": "only if the traverse was the goal; the sources do not say so",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "elsewhere on the plateau and the upper Theodul glacier",
+   "p": 0.15,
+   "kind": "area",
+   "line": [
+    [
+     2620900,
+     1088300
+    ],
+    [
+     2622200,
+     1088300
+    ],
+    [
+     2623900,
+     1087600
+    ],
+    [
+     2623900,
+     1086300
+    ],
+    [
+     2621500,
+     1086400
+    ],
+    [
+     2620900,
+     1087200
+    ]
+   ],
+   "sigma": 0,
+   "why": "route not known",
+   "depth": [
+    0,
+    30
+   ]
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "id": "WEN1974",
+ "area": "WEN",
+ "date": 1974.1,
+ "date_note": "early February 1974, exact day not known",
+ "grade": "C",
+ "summary": "A 21-year-old man was reported missing after a mountain accident on the Titlis in winter; the search failed. The reports differ: accident, fall, or avalanche. No side of the mountain, route, start or altitude is given. A cable car already reached the Chli Titlis (about 3030 m) at that time.",
+ "hypotheses": [
+  {
+   "name": "fall over the south face near the Chli Titlis station",
+   "p": 0.21,
+   "kind": "fall",
+   "line": [
+    [
+     2675230,
+     1180345
+    ],
+    [
+     2675330,
+     1180335
+    ],
+    [
+     2675420,
+     1180350
+    ],
+    [
+     2675510,
+     1180440
+    ],
+    [
+     2675620,
+     1180500
+    ]
+   ],
+   "sigma": 60,
+   "depth": [
+    0,
+    10
+   ],
+   "why": "Easy access from the top station; a step or a cornice break on the south side means a fall of about 500 m to the Wendengletscher, where a winter search easily fails."
+  },
+  {
+   "name": "fall over the south face from the summit ridge",
+   "p": 0.21,
+   "kind": "fall",
+   "line": [
+    [
+     2675620,
+     1180500
+    ],
+    [
+     2675850,
+     1180550
+    ],
+    [
+     2676150,
+     1180580
+    ],
+    [
+     2676320,
+     1180540
+    ],
+    [
+     2676480,
+     1180440
+    ],
+    [
+     2676580,
+     1180400
+    ]
+   ],
+   "sigma": 60,
+   "depth": [
+    0,
+    10
+   ],
+   "why": "The usual way to the summit follows the corniced ridge above the south face."
+  },
+  {
+   "name": "avalanche on the north side below the summit ridge",
+   "p": 0.13,
+   "kind": "avalanche",
+   "line": [
+    [
+     2675550,
+     1180620
+    ],
+    [
+     2675800,
+     1180700
+    ],
+    [
+     2676100,
+     1180740
+    ]
+   ],
+   "sigma": 80,
+   "depth": [
+    0,
+    5
+   ],
+   "why": "One report speaks of an avalanche; the slopes above the Titlisgletscher are steep enough and much used, but a body there would more likely have been found."
+  },
+  {
+   "name": "ski run on the Titlisgletscher to Rotegg and Stand",
+   "p": 0.09,
+   "kind": "route",
+   "line": [
+    [
+     2675230,
+     1180560
+    ],
+    [
+     2675450,
+     1180760
+    ],
+    [
+     2675650,
+     1180970
+    ],
+    [
+     2675680,
+     1181150
+    ],
+    [
+     2675550,
+     1181350
+    ],
+    [
+     2675380,
+     1181560
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    2,
+    25
+   ],
+   "why": "Crevasse fall or slide beside the usual run from the top station."
+  },
+  {
+   "name": "off-piste run over the western Titlisgletscher (Steinberg)",
+   "p": 0.09,
+   "kind": "route",
+   "line": [
+    [
+     2675200,
+     1180600
+    ],
+    [
+     2674980,
+     1180780
+    ],
+    [
+     2674750,
+     1180920
+    ],
+    [
+     2674500,
+     1181030
+    ],
+    [
+     2674250,
+     1181090
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    2,
+    25
+   ],
+   "why": "Well-known steep and crevassed descent from the top station."
+  },
+  {
+   "name": "tour over the Wendengletscher",
+   "p": 0.11,
+   "kind": "route",
+   "line": [
+    [
+     2675700,
+     1179000
+    ],
+    [
+     2676050,
+     1179420
+    ],
+    [
+     2676350,
+     1179720
+    ],
+    [
+     2676620,
+     1179970
+    ],
+    [
+     2676900,
+     1180280
+    ]
+   ],
+   "sigma": 250,
+   "depth": [
+    0,
+    20
+   ],
+   "why": "Ski tour below the south face to the Wendenjoch, exposed to crevasses and to avalanches from the face."
+  },
+  {
+   "name": "elsewhere on the Titlis",
+   "p": 0.16,
+   "kind": "area",
+   "line": [
+    [
+     2674300,
+     1180900
+    ],
+    [
+     2675000,
+     1181300
+    ],
+    [
+     2675600,
+     1181900
+    ],
+    [
+     2676000,
+     1181800
+    ],
+    [
+     2676200,
+     1181000
+    ],
+    [
+     2676900,
+     1181000
+    ],
+    [
+     2677300,
+     1180500
+    ],
+    [
+     2676900,
+     1179300
+    ],
+    [
+     2676000,
+     1178900
+    ],
+    [
+     2675300,
+     1179500
+    ],
+    [
+     2675000,
+     1180300
+    ]
+   ],
+   "sigma": 150,
+   "depth": [
+    0,
+    20
+   ],
+   "why": "The side of the mountain is not reported, so all glaciers around the summit stay possible, also Galtiberg and Firnalpeli."
+  }
+ ]
+}

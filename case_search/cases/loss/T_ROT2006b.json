@@ -1,0 +1,55 @@
+{
+ "id": "T_ROT2006b",
+ "area": "ALE",
+ "date": 2006.56,
+ "grade": "B",
+ "summary": "Solo climber on the Innerer Rottalgrat, 24 July 2006, supposed to have fallen between the 2nd and 3rd fixed rope. Things of this person were recovered.",
+ "hypotheses": [
+  {
+   "name": "fell from the Innerer Rottalgrat to the east, into the couloir",
+   "p": 0.8,
+   "kind": "fall",
+   "line": [
+    [
+     2639450,
+     1153480
+    ],
+    [
+     2639700,
+     1153720
+    ],
+    [
+     2639950,
+     1153950
+    ]
+   ],
+   "sigma": 50,
+   "why": "supposed by other climbers",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "fell from the ridge to the west",
+   "p": 0.2,
+   "kind": "fall",
+   "line": [
+    [
+     2639350,
+     1153500
+    ],
+    [
+     2639600,
+     1153800
+    ]
+   ],
+   "sigma": 50,
+   "why": "other side of the ridge",
+   "depth": [
+    0,
+    6
+   ]
+  }
+ ]
+}

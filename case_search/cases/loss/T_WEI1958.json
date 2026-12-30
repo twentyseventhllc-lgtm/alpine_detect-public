@@ -1,0 +1,92 @@
+{
+ "id": "T_WEI1958",
+ "area": "WEI",
+ "date": 1958.55,
+ "grade": "B",
+ "summary": "Two people fell more than 1000 m down the north face of the Weisshorn to the Bis glacier, 21 July 1958. Searched in September 1958 without result.",
+ "hypotheses": [
+  {
+   "name": "north-east face from the summit and the east ridge",
+   "p": 0.7,
+   "kind": "fall",
+   "line": [
+    [
+     2621480,
+     1105640
+    ],
+    [
+     2621800,
+     1105520
+    ],
+    [
+     2622150,
+     1105520
+    ]
+   ],
+   "sigma": 60,
+   "why": "height of the fall fits only the upper part",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "from the north ridge",
+   "p": 0.15,
+   "kind": "fall",
+   "line": [
+    [
+     2621330,
+     1105900
+    ],
+    [
+     2621150,
+     1106250
+    ]
+   ],
+   "sigma": 50,
+   "why": "same basin",
+   "depth": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "elsewhere at the foot of the face",
+   "p": 0.15,
+   "kind": "area",
+   "line": [
+    [
+     2621300,
+     1106200
+    ],
+    [
+     2621600,
+     1105950
+    ],
+    [
+     2622600,
+     1105750
+    ],
+    [
+     2622900,
+     1106100
+    ],
+    [
+     2622300,
+     1106600
+    ],
+    [
+     2621500,
+     1106700
+    ]
+   ],
+   "sigma": 0,
+   "why": "place of the bodies was never seen",
+   "depth": [
+    0,
+    15
+   ]
+  }
+ ]
+}

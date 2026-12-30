@@ -1,0 +1,68 @@
+{
+ "id": "P02",
+ "area": "MAT",
+ "date": 1979.99,
+ "date_note": "Fall in the night of 28 to 29 December 1979 (about 03:30 on 29 December by the times given).",
+ "grade": "A",
+ "summary": "Two climbers were on a winter ascent of the Matterhorn north face. When the weather turned they traversed out of the face towards the Solvay emergency hut (4003 m) on the Hörnli ridge. About 20 m from the hut a block came loose and one of them fell into the dark; the partner survived. A guide was on the glacier below a few hours later and found nobody.",
+ "hypotheses": [
+  {
+   "name": "Fall just north-west of the emergency hut",
+   "p": 0.8,
+   "kind": "fall",
+   "line": [
+    [2617310, 1091955],
+    [2617345, 1091950],
+    [2617375, 1091942]
+   ],
+   "sigma": 30,
+   "depth": [0, 8],
+   "why": "The place of the fall is given to some tens of metres; the traverse came from the north face side."
+  },
+  {
+   "name": "Fall a little earlier on the traverse",
+   "p": 0.08,
+   "kind": "fall",
+   "line": [
+    [2617160, 1091950],
+    [2617230, 1091955],
+    [2617310, 1091955]
+   ],
+   "sigma": 40,
+   "depth": [0, 8],
+   "why": "The distance to the hut may be told too short; same face further west."
+  },
+  {
+   "name": "Fall over the ridge to the east",
+   "p": 0.04,
+   "kind": "fall",
+   "line": [
+    [2617360, 1091890],
+    [2617395, 1091905],
+    [2617430, 1091915]
+   ],
+   "sigma": 30,
+   "depth": [0, 8],
+   "why": "Small chance that the abseil and climb to the hut were already on the east side of the ridge."
+  },
+  {
+   "name": "Matterhorn glacier below the face",
+   "p": 0.08,
+   "kind": "area",
+   "line": [
+    [2617000, 1092180],
+    [2617220, 1092150],
+    [2617400, 1092390],
+    [2617760, 1092350],
+    [2617900, 1092380],
+    [2617780, 1092650],
+    [2617500, 1092850],
+    [2617150, 1092800],
+    [2616900, 1092500]
+   ],
+   "sigma": 50,
+   "depth": [0, 15],
+   "why": "Wide rest: other fall line, ending in the bergschrund or moved further by snow slides."
+  }
+ ]
+}
