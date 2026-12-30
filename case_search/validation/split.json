@@ -1,0 +1,49 @@
+{
+ "tuning": [
+  "ALE1926",
+  "JFF1968",
+  "P01",
+  "P02"
+ ],
+ "heldout": [
+  "GAU1946",
+  "P03",
+  "P04",
+  "P07",
+  "P09",
+  "P10",
+  "P11",
+  "STE2004",
+  "WEN1974"
+ ],
+ "not_used": {
+  "CLA1963": "find place not known well enough",
+  "HUF1929": "the dead person is not identified; the link is a press theory",
+  "MOR1963": "find place not known well enough",
+  "P05": "loss grade D: only a region known",
+  "P06": "loss grade D: only a region known",
+  "P08": "loss grade D: only a region known"
+ },
+ "aircraft": [
+  "GAU1946",
+  "JFF1968",
+  "CLA1963"
+ ],
+ "weak_find_place": [
+  "P02",
+  "P09"
+ ],
+ "find_id": {
+  "P01": "MH1970",
+  "P02": "MH1979",
+  "P03": "TSF1942",
+  "P04": "LAG1987",
+  "P05": "STO1990",
+  "P06": "CHE1971",
+  "P07": "COR1974",
+  "P08": "THE1986",
+  "P09": "OGH1994b",
+  "P10": "TRI1992",
+  "P11": "KMH2019"
+ }
+}
