@@ -1,0 +1,25 @@
+finds 21 | both dates known 20 | gap>=19 13 | gap>=18.5 14
+        found                                          place      missing_since   gap  both
+      2012-06        Grosser Aletschgletscher (about 2400 m)            1926-03  86.2  True
+      2013-08             Matterhorn: foot of the north face               1979  34.1  True
+      2014-09             Matterhorngletscher (about 2800 m)            1970-08  44.1  True
+2014 and 2015       Vadret da Morteratsch near the Boval hut         1963-08-30  50.9  True
+      2014-10                                Wendengletscher            1974-02  40.7  True
+      2017-07          Glacier de Tsanfleuron (about 2615 m)         1942-08-15  74.9  True
+      2017-07                           Lagginhorn / Hohsaas         1987-08-11  29.9  True
+   2022-07-26                               Stockjigletscher            1990-08  31.9  True
+   2022-08-03                              Chessjengletscher            1971-07  51.1  True
+   2022-09-05                         Glacier de Corbassière         1974-12-31  47.7  True
+   2023-07-12                Theodulgletscher (about 3000 m)            1986-09  36.8  True
+      2023-07                            Steingletscher area         2004-10-25  18.7  True
+   2025-10-15              Obergabelhorn glacier above Zinal         1994-11-04  30.9  True
+   2026-07-26                Triftgletscher above Saas-Grund         1992-09-04  33.9  True
+   2026-08-23 Hüfifirn below the Chammlilücke (about 2800 m) 1925 to about 1955 101.1 False
+missing rows 22 | 2017-07-08 in table: True
+places 156 | sum of remains chances 6.53 | without the first (Trift) 6.24 | not numeric 0
+Corbassiere {'A_2022': 4.23, 'A_2024': 12.18, 'B_2022': 6.41, 'B_2024': 0.07, 'ns3_2022_colour': 12.29, 'ns3_2024_colour': 13.98, 'std25': 5.6}
+Morteratsch {'std25': 29.21}
+Rottal {'std25': 16.84}
+Aletsch2012 {'std25': 3.08}
+Breithorn {'A_2020': 0.0, 'A_2024': 0.38, 'B_2023': 0.14, 'C_2024': 2.55, 'c25_2020': 2.94, 'ns3_2022_colour': 2.56, 'ns3_2023_colour': 3.2, 'ns3_2024_colour': 3.58, 'ns3_2025_colour': 3.09, 'ns3_2025_ir': 3.09, 'std25': 3.13}
+Trift {'C_2023': 2.5, 'X_2024': 0.38, 'c25_2020': 2.5, 'ns3_2022_colour': 3.08, 'ns3_2023_colour': 3.08, 'ns3_2024i_colour': 2.85, 'ns3_2024i_ir': 2.85, 'ns3_2025_colour': 2.98, 'ns3_2025_ir': 2.98}

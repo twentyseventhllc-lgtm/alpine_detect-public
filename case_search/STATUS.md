@@ -1,0 +1,47 @@
+# Status
+
+Branch `case-search`, made from `claude/glacier-search-finds` (78cef9a). One local commit per phase, nothing pushed.
+
+| Phase | State |
+|---|---|
+| 0 Audit | done, 30 Dec 2026 |
+| 1 Cases | open |
+| 2 Validation | open |
+| 3 Maps | open |
+| 4 Rescore | open |
+| 5 Plan 2027 | open |
+
+## Phase 0: audit
+
+**Tests.** `test_solver`, `test_track`, `test_evolue` pass (they need torch). `icetrack_test closure` passes on the stored vectors (442 points, median closing error 0.72 m). `icetrack_test synth` and `null` cannot run: they read the raw photos in `data/raw/`, which are not in the repo.
+
+**Facts of the mission, checked** (`audit/facts.py`)
+
+| Fact | Result |
+|---|---|
+| 21 finds; 14 with both dates and at least 19 years apart | **Slightly wrong: 13.** The 14th, Steingletscher (25 Oct 2004 to July 2023), is 18.7 years. With a limit of 18.5 years the number is 14. |
+| Aletsch find point E2648218 N1146353, 27 June 2012, 3 of 4 people | Confirmed, `docs/aletsch_1926.md`. The date of loss is 4 March 1926. |
+| Aletsch misses 3.4, 0.53 and 1.56 km | Confirmed, `docs/aletsch_cause.md`, `docs/surface_mobile.md`. All three are distances to a point that is itself a model result. |
+| 300 m x 1 km zone too narrow | Confirmed as a fair reading: `docs/zones_gorner_erreur.md` says itself that the measured error does not cover the Aletsch miss. |
+| Trift: only infrared showed the remains, the 10 cm colour detector missed them, link made after the news | Confirmed, work log "REAL-FIND TEST". "Very probably" is right: no source gives coordinates. |
+| Painted bodies at 10 cm: 60 / 44 / 39 / 29 %; about 40 % at 25 cm | Confirmed in the README and work log. The programs and raw scores of that test are not in the repo, so it is **not reproduced from the repo**. |
+| No infrared at Corbassière, Morteratsch, Rottal | Confirmed: 0 km2 in `coverage/`. |
+| Almost none around the 2012 Aletsch find | Confirmed: 0 km2 within 1 km, 0.84 km2 within 3 km, all of it to the south (N < 1145200). |
+| open_places.csv adds up to about 6.5 people | Confirmed: 6.53 over 156 places; 6.24 without the Trift place. The README says 153 places; the table has 156 rows. |
+| Person missing since 8 July 2017 not in missing.csv | Confirmed and fixed: one row added. |
+| Breithorn: missing since 24 Aug 2001 fits in time, place only if lost on the ridge | Confirmed by my own notes (ice travel and melt calculation). That calculation was not in the repo. |
+
+**Not reproducible from this repository alone**
+
+- Everything that reads `data/raw/` (photos), `/data/glacier_work` (raw infrared lists, painted tests and their keys, work windows).
+- The painted-body detection rates and the detector limits (models are here, test pictures are not).
+- `scripts/aletsch/*`: temporary paths are written into them.
+- `work/zones/*.pkl`, `work/**/evolue_*.npz`: not in the repo, they must be calculated again.
+
+On this machine the original work folder still exists, so the raw lists and the test keys can be used in phase 4.
+
+**Data limits found**
+
+- The ETH thickness maps exist here only for the Gorner and the Aletsch. Their server is blocked by this session's network settings. Replacement: the radar profiles in `data/glamos/icethickness_2020_r2020.zip` (273 files, Corbassière, Morteratsch, Theodul, Tsanfleuron and most others included), from which a thickness map can be made and tested against the two ETH maps.
+- Speeds for the whole Alps: ITS_LIVE v2 (120 m), reachable. Heights: DHM25 (about 1980) in the repo, swissALTI3D (2019, 2024) reachable.
+- Free disk: 7.4 GB, less than the 20 GB download cap. Photos are read in windows and not stored.
