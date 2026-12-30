@@ -1,0 +1,74 @@
+{
+ "case": "T_BRE2017",
+ "area": "MAT",
+ "method": "B1",
+ "bodies": 30000,
+ "effective": 28280.674494242176,
+ "not_seen_by_our_searches": 0.941011294734582,
+ "not_seen_so_far": 0.9084058199104658,
+ "kind": "whole",
+ "now": {
+  "at_surface": 0.10057101946766522,
+  "repeat_factor": 0.7204789916612182,
+  "at_surface_and_findable": 0.10057101946766522,
+  "on_ice": 0.09223196766699626,
+  "beside_ice": 0.008339051800668972,
+  "zone50_km2": 4.2375,
+  "zone80_km2": 9.512500000000001,
+  "peak": [
+   2624525.0,
+   1088675.0
+  ],
+  "centre": [
+   2624502.0107929697,
+   1088748.0855088178
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.09337617519387519,
+  "repeat_factor": 0.703030589717887,
+  "at_surface_and_findable": 0.09337617519387519,
+  "on_ice": 0.0837750208058501,
+  "beside_ice": 0.009601154388025085,
+  "zone50_km2": 4.315,
+  "zone80_km2": 9.675,
+  "peak": [
+   2624525.0,
+   1088775.0
+  ],
+  "centre": [
+   2624478.1449189587,
+   1088791.4773782133
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5001303484655157,
+  "in_zone80": 0.8000834622917025
+ },
+ "comes_out_between_now_and_2027": 0.013246649316402844,
+ "first_day_10_50_90": [
+  2026.8,
+  null,
+  null
+ ],
+ "loss_date": 2017.52,
+ "title": "Breithorn, July 2017",
+ "people": 1,
+ "still": 0.95,
+ "swiss": 0.8,
+ "still_there_now": 0.7420432219136056,
+ "chance_lying_open_2027": 0.06928915789083244,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.02597994535095878,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.019484959013219085,
+ "other_model_open_2027": 0.104,
+ "other_model_share_inside_our_80_zone": 0.81,
+ "other_model_peak": [
+  2624625.0,
+  1088725.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2026.2,
+  null,
+  null
+ ]
+}

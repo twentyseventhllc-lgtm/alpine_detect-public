@@ -1,0 +1,74 @@
+{
+ "case": "T_BER2011",
+ "area": "MOR",
+ "method": "B1",
+ "bodies": 30000,
+ "effective": 29361.24018403197,
+ "not_seen_by_our_searches": 0.9883527625,
+ "not_seen_so_far": 0.9643072209923046,
+ "kind": "torn",
+ "now": {
+  "at_surface": 0.03266232684423734,
+  "repeat_factor": 0.5797765679205527,
+  "at_surface_and_findable": 0.03266232684423734,
+  "on_ice": 0.02412220904942476,
+  "beside_ice": 0.008540117794812578,
+  "zone50_km2": 4.655,
+  "zone80_km2": 10.0425,
+  "peak": [
+   2790925.0,
+   1140725.0
+  ],
+  "centre": [
+   2790884.713067027,
+   1140683.12980282
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.03420674817136561,
+  "repeat_factor": 0.5987494918422079,
+  "at_surface_and_findable": 0.03420674817136561,
+  "on_ice": 0.025450862527402023,
+  "beside_ice": 0.008755885643963585,
+  "zone50_km2": 4.6675,
+  "zone80_km2": 10.085,
+  "peak": [
+   2790925.0,
+   1140725.0
+  ],
+  "centre": [
+   2790897.6636882345,
+   1140710.1295123163
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5000860335147925,
+  "in_zone80": 0.8000492323912014
+ },
+ "comes_out_between_now_and_2027": 0.0026271019009133294,
+ "first_day_10_50_90": [
+  null,
+  null,
+  null
+ ],
+ "loss_date": 2011.32,
+ "title": "Piz Bernina, April 2011",
+ "people": 1,
+ "still": 0.5,
+ "swiss": 0.95,
+ "still_there_now": 0.465945604377505,
+ "chance_lying_open_2027": 0.015938483950496064,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.0024600143628155237,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.0018450107721116426,
+ "other_model_open_2027": 0.046,
+ "other_model_share_inside_our_80_zone": 0.8,
+ "other_model_peak": [
+  2790725.0,
+  1140575.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2027.8,
+  null,
+  null
+ ]
+}

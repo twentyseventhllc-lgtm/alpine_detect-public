@@ -1,0 +1,112 @@
+{
+ "case": "T_ROT2006a",
+ "area": "ALE",
+ "method": "B1",
+ "bodies": 20000,
+ "effective": 11759.53541994636,
+ "not_seen_by_our_searches": 0.9191467255000001,
+ "not_seen_so_far": 0.6757435020660476,
+ "kind": "torn",
+ "now": {
+  "at_surface": 0.24718588172036185,
+  "repeat_factor": 0.6708323378951094,
+  "at_surface_and_findable": 0.24718588172036185,
+  "on_ice": 0.24695802960117663,
+  "beside_ice": 0.00022785211918522084,
+  "zone50_km2": 3.4925,
+  "zone80_km2": 8.445,
+  "peak": [
+   2639675.0,
+   1152825.0
+  ],
+  "centre": [
+   2639806.078866908,
+   1152709.323894686
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5001923113142847,
+  "in_zone80": 0.8000389647942872
+ },
+ "2027": {
+  "at_surface": 0.2539878139735757,
+  "repeat_factor": 0.679647627505103,
+  "at_surface_and_findable": 0.2539878139735757,
+  "on_ice": 0.2537599618543905,
+  "beside_ice": 0.00022785211918522084,
+  "zone50_km2": 3.49,
+  "zone80_km2": 8.445,
+  "peak": [
+   2639675.0,
+   1152825.0
+  ],
+  "centre": [
+   2639803.4893241054,
+   1152707.656243715
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5000206647995196,
+  "in_zone80": 0.8000742009873685
+ },
+ "comes_out_between_now_and_2027": 0.023004290758952238,
+ "first_day_10_50_90": {
+  "+0.0 m": [
+   2008.2,
+   null,
+   null
+  ],
+  "+1.0 m": [
+   2012.0,
+   null,
+   null
+  ],
+  "+1.8 m": [
+   2026.8,
+   null,
+   null
+  ]
+ },
+ "scenarios": [
+  {
+   "extra_m_per_year": 0.0,
+   "chance_before": 0.2,
+   "chance_after": 0.12466736478493909,
+   "not_seen_so_far": 0.42121580836560096,
+   "still": 0.5582350904504327,
+   "open_now": 0.21385725521106752,
+   "open_2027": 0.21425484362966216
+  },
+  {
+   "extra_m_per_year": 1.0,
+   "chance_before": 0.5,
+   "chance_after": 0.47268822229037055,
+   "not_seen_so_far": 0.6388319894317388,
+   "still": 0.6571227902006903,
+   "open_now": 0.2182571055180637,
+   "open_2027": 0.22407167523253135
+  },
+  {
+   "extra_m_per_year": 1.8,
+   "chance_before": 0.3,
+   "chance_after": 0.40264441292469044,
+   "not_seen_so_far": 0.9069478189235269,
+   "still": 0.7312437323369883,
+   "open_now": 0.07705268259497029,
+   "open_2027": 0.08164841477200781
+  }
+ ],
+ "loss_date": 2006.56,
+ "title": "Jungfrau, Rottal, July 2006 (guide and client)",
+ "people": 2,
+ "still": 0.75,
+ "swiss": 1.0,
+ "still_there_now": 0.66966506252083,
+ "chance_lying_open_2027": 0.17008676532414355,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.029798870481373956,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.022349152861030466,
+ "other_model_open_2027": 0.172,
+ "other_model_share_inside_our_80_zone": 0.8,
+ "other_model_peak": [
+  2639675.0,
+  1152825.0
+ ]
+}

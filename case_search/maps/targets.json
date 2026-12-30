@@ -1,0 +1,218 @@
+{
+ "_note": "still = chance that this person is still lying there to be found (not recovered unknown to us, not destroyed), judged. swiss = chance that the loss was on Swiss ice at all, judged. near = where the companion was lost relative to the one found: [chance, metres] pairs, null = anywhere on the loss map, judged. cone = the basin is fed by avalanches and falling stones from the walls, which the ice model does not know: extra supply in metres of ice per year with its chance (judged; added after an independent reviewer and photos of 2016, 2018, 2021 and 2024 showed snow and rubble fans at the best point).",
+ "T_ALE1926": {
+  "title": "Grosser Aletschgletscher, March 1926",
+  "loss": "../validation/loss/ALE1926.json",
+  "people": 1,
+  "still": 0.6,
+  "swiss": 1.0,
+  "find": "ALE1926",
+  "model": 300,
+  "near": [
+   [
+    0.25,
+    25
+   ],
+   [
+    0.45,
+    150
+   ],
+   [
+    0.3,
+    null
+   ]
+  ],
+  "why_near": "three lay together within 50 m2 in 2012 and the fourth was not with them",
+  "n": 150000
+ },
+ "T_COR1974": {
+  "title": "Glacier de Corbassiere, New Year 1975",
+  "loss": "../validation/loss/P07.json",
+  "people": 1,
+  "still": 0.85,
+  "swiss": 1.0,
+  "find": {
+   "date": 2022.68,
+   "E": 2589510,
+   "N": 1090375,
+   "sigma": 60
+  },
+  "model": 150,
+  "near": [
+   [
+    0.45,
+    25
+   ],
+   [
+    0.35,
+    120
+   ],
+   [
+    0.2,
+    null
+   ]
+  ],
+  "why_near": "two people on the same tour; the first was cut out of the ice in September 2022, the second was not reported there",
+  "find_how": "two independent estimates from the two recovery photos, 2589540/1090340 and 2589480/1090410 (92 m apart, both +-60 m); the middle is used. The scored test keeps the first one."
+ },
+ "T_MOR1963": {
+  "title": "Vadret da Morteratsch, August 1963",
+  "loss": "../validation/loss/MOR1963.json",
+  "people": 1,
+  "still": 0.4,
+  "swiss": 1.0,
+  "find": {
+   "date": 2014.9,
+   "distance": 3500,
+   "sigma": 200,
+   "from": [
+    2791300,
+    1139950
+   ]
+  },
+  "model": 300,
+  "near": [
+   [
+    0.5,
+    5
+   ],
+   [
+    0.5,
+    40
+   ]
+  ],
+  "why_near": "same person: only further parts can still come out"
+ },
+ "T_BRE2001": {
+  "title": "Breithorn, August 2001",
+  "people": 1,
+  "still": 0.9,
+  "swiss": 0.95
+ },
+ "T_BRE2017": {
+  "title": "Breithorn, July 2017",
+  "people": 1,
+  "still": 0.95,
+  "swiss": 0.8
+ },
+ "T_ROT2013": {
+  "title": "Jungfrau, Rottal, July 2013",
+  "people": 2,
+  "still": 0.85,
+  "swiss": 1.0,
+  "cone": {
+   "box": [
+    2638000,
+    1151300,
+    2640250,
+    1154200
+   ],
+   "extra": [
+    [
+     0.0,
+     0.2
+    ],
+    [
+     1.0,
+     0.5
+    ],
+    [
+     1.8,
+     0.3
+    ]
+   ]
+  }
+ },
+ "T_ROT2006a": {
+  "title": "Jungfrau, Rottal, July 2006 (guide and client)",
+  "people": 2,
+  "still": 0.75,
+  "swiss": 1.0,
+  "cone": {
+   "box": [
+    2638000,
+    1151300,
+    2640250,
+    1154200
+   ],
+   "extra": [
+    [
+     0.0,
+     0.2
+    ],
+    [
+     1.0,
+     0.5
+    ],
+    [
+     1.8,
+     0.3
+    ]
+   ]
+  }
+ },
+ "T_ROT2006b": {
+  "title": "Jungfrau, Rottal, July 2006 (solo climber)",
+  "people": 1,
+  "still": 0.75,
+  "swiss": 1.0,
+  "cone": {
+   "box": [
+    2638000,
+    1151300,
+    2640250,
+    1154200
+   ],
+   "extra": [
+    [
+     0.0,
+     0.2
+    ],
+    [
+     1.0,
+     0.5
+    ],
+    [
+     1.8,
+     0.3
+    ]
+   ]
+  }
+ },
+ "T_WEI1958": {
+  "title": "Weisshorn, Bis glacier, July 1958",
+  "people": 2,
+  "still": 0.5,
+  "swiss": 1.0
+ },
+ "T_PIG2014": {
+  "title": "Pigne d'Arolla, April 2014",
+  "people": 2,
+  "still": 0.9,
+  "swiss": 1.0
+ },
+ "T_BER2011": {
+  "title": "Piz Bernina, April 2011",
+  "people": 1,
+  "still": 0.5,
+  "swiss": 0.95
+ },
+ "T_DEB2025": {
+  "title": "Dent Blanche, west face, July 2025",
+  "people": 1,
+  "still": 0.9,
+  "swiss": 1.0
+ },
+ "T_KMH2018": {
+  "title": "Klein Matterhorn, April 2018",
+  "people": 1,
+  "still": 0.8,
+  "swiss": 0.6
+ },
+ "T_MAT1976": {
+  "title": "Matterhorn, August 1976",
+  "people": 5,
+  "still": 0.5,
+  "swiss": 0.7
+ }
+}

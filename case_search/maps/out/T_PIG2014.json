@@ -1,0 +1,74 @@
+{
+ "case": "T_PIG2014",
+ "area": "PIG",
+ "method": "B1",
+ "bodies": 30000,
+ "effective": 26725.941230661563,
+ "not_seen_by_our_searches": 0.9088425833333333,
+ "not_seen_so_far": 0.8300310514830715,
+ "kind": "whole",
+ "now": {
+  "at_surface": 0.1589655968048738,
+  "repeat_factor": 0.7124755372685111,
+  "at_surface_and_findable": 0.1589655968048738,
+  "on_ice": 0.14604806056408295,
+  "beside_ice": 0.012917536240790835,
+  "zone50_km2": 4.7225,
+  "zone80_km2": 10.137500000000001,
+  "peak": [
+   2602125.0,
+   1093125.0
+  ],
+  "centre": [
+   2601953.911856112,
+   1092942.1911864816
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.1629542409869994,
+  "repeat_factor": 0.7195952293867198,
+  "at_surface_and_findable": 0.1629542409869994,
+  "on_ice": 0.14984034714832364,
+  "beside_ice": 0.013113893838675754,
+  "zone50_km2": 4.73,
+  "zone80_km2": 10.1575,
+  "peak": [
+   2602175.0,
+   1093125.0
+  ],
+  "centre": [
+   2601961.1149699297,
+   1092937.8048691857
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5000738743963067,
+  "in_zone80": 0.8000785289058778
+ },
+ "comes_out_between_now_and_2027": 0.013453311953467818,
+ "first_day_10_50_90": [
+  2023.8,
+  null,
+  null
+ ],
+ "loss_date": 2014.3,
+ "title": "Pigne d'Arolla, April 2014",
+ "people": 2,
+ "still": 0.9,
+ "swiss": 1.0,
+ "still_there_now": 0.8819401408976916,
+ "chance_lying_open_2027": 0.14371588625595064,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.05515587527299548,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.04136690645474661,
+ "other_model_open_2027": 0.18,
+ "other_model_share_inside_our_80_zone": 0.79,
+ "other_model_peak": [
+  2602225.0,
+  1093075.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2022.8,
+  null,
+  null
+ ]
+}

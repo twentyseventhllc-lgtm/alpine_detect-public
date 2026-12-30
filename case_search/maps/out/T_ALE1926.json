@@ -1,0 +1,84 @@
+{
+ "case": "T_ALE1926",
+ "area": "ALE",
+ "method": "B1",
+ "bodies": 150000,
+ "effective": 76.9638387736787,
+ "not_seen_by_our_searches": 0.8244773780803465,
+ "not_seen_so_far": 0.2395023675587942,
+ "kind": "torn",
+ "part_of_the_loss_map_that_can_lead_there": 0.9928463333333334,
+ "runs_that_fit_the_find": 0.00048666666666666666,
+ "loss_place": [
+  2641590.4204976573,
+  1148149.3180822423
+ ],
+ "loss_spread": [
+  833.1550970243013,
+  643.7528201664273
+ ],
+ "now": {
+  "at_surface": 0.45173058043489295,
+  "repeat_factor": 0.5576107094665802,
+  "at_surface_and_findable": 0.45173058043489295,
+  "on_ice": 0.4451419461965658,
+  "beside_ice": 0.006588634238327203,
+  "zone50_km2": 1.68,
+  "zone80_km2": 4.47,
+  "peak": [
+   2648175.0,
+   1146175.0
+  ],
+  "centre": [
+   2647984.9107042826,
+   1145816.6339830125
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.45450746201676245,
+  "repeat_factor": 0.5603135532602719,
+  "at_surface_and_findable": 0.45450746201676245,
+  "on_ice": 0.4479188277750425,
+  "beside_ice": 0.006588634241719968,
+  "zone50_km2": 1.7175,
+  "zone80_km2": 4.6225000000000005,
+  "peak": [
+   2648175.0,
+   1146125.0
+  ],
+  "centre": [
+   2647979.9757932345,
+   1145778.0611114418
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.500186525249932,
+  "in_zone80": 0.8000745559530509
+ },
+ "comes_out_between_now_and_2027": 0.0028332573574689993,
+ "first_day_10_50_90": [
+  2003.0,
+  null,
+  null
+ ],
+ "loss_date": 1926.17,
+ "title": "Grosser Aletschgletscher, March 1926",
+ "people": 1,
+ "still": 0.6,
+ "swiss": 1.0,
+ "still_there_now": 0.26430208770431723,
+ "chance_lying_open_2027": 0.12012727108822098,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.01735074848977893,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.013013061367334197,
+ "other_model_open_2027": 0.169,
+ "other_model_share_inside_our_80_zone": 0.89,
+ "other_model_peak": [
+  2648625.0,
+  1145525.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2001.5,
+  2015.0,
+  null
+ ]
+}

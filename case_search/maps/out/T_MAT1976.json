@@ -1,0 +1,74 @@
+{
+ "case": "T_MAT1976",
+ "area": "MAT",
+ "method": "B1",
+ "bodies": 22500,
+ "effective": 19629.4289588618,
+ "not_seen_by_our_searches": 0.96302125,
+ "not_seen_so_far": 0.8436657189072879,
+ "kind": "torn",
+ "now": {
+  "at_surface": 0.10554357571905901,
+  "repeat_factor": 0.750529828743878,
+  "at_surface_and_findable": 0.10554357571905901,
+  "on_ice": 0.10397303813432987,
+  "beside_ice": 0.0015705375847291315,
+  "zone50_km2": 4.4525,
+  "zone80_km2": 9.2025,
+  "peak": [
+   2617925.0,
+   1092075.0
+  ],
+  "centre": [
+   2617421.2492543263,
+   1092220.5695508604
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.11581620677711797,
+  "repeat_factor": 0.7726572589250161,
+  "at_surface_and_findable": 0.11581620677711797,
+  "on_ice": 0.11407293969891728,
+  "beside_ice": 0.0017432670782006894,
+  "zone50_km2": 4.4775,
+  "zone80_km2": 9.24,
+  "peak": [
+   2617925.0,
+   1092075.0
+  ],
+  "centre": [
+   2617402.0547862076,
+   1092223.5517173647
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5000466433398278,
+  "in_zone80": 0.8000875826264442
+ },
+ "comes_out_between_now_and_2027": 0.0199657803641249,
+ "first_day_10_50_90": [
+  2026.8,
+  null,
+  null
+ ],
+ "loss_date": 1976.66,
+ "title": "Matterhorn, August 1976",
+ "people": 5,
+ "still": 0.5,
+ "swiss": 0.7,
+ "still_there_now": 0.3123752369526036,
+ "chance_lying_open_2027": 0.03617811503495396,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.007205735223852993,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.005404301417889745,
+ "other_model_open_2027": 0.081,
+ "other_model_share_inside_our_80_zone": 0.82,
+ "other_model_peak": [
+  2617575.0,
+  1093075.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2014.8,
+  null,
+  null
+ ]
+}

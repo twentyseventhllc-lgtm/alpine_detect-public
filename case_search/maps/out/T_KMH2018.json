@@ -1,0 +1,74 @@
+{
+ "case": "T_KMH2018",
+ "area": "MAT",
+ "method": "B1",
+ "bodies": 30000,
+ "effective": 26795.86448133791,
+ "not_seen_by_our_searches": 0.8848203704926386,
+ "not_seen_so_far": 0.8400739197143477,
+ "kind": "whole",
+ "now": {
+  "at_surface": 0.16134364274408453,
+  "repeat_factor": 0.720441517425269,
+  "at_surface_and_findable": 0.16134364274408453,
+  "on_ice": 0.12836485548337967,
+  "beside_ice": 0.0329787872607049,
+  "zone50_km2": 9.6775,
+  "zone80_km2": 20.017500000000002,
+  "peak": [
+   2625725.0,
+   1089275.0
+  ],
+  "centre": [
+   2624094.094738502,
+   1089015.9675636692
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.1794425327682756,
+  "repeat_factor": 0.7487359830778051,
+  "at_surface_and_findable": 0.1794425327682756,
+  "on_ice": 0.145961686161801,
+  "beside_ice": 0.0334808466064746,
+  "zone50_km2": 9.5025,
+  "zone80_km2": 19.7925,
+  "peak": [
+   2625725.0,
+   1089275.0
+  ],
+  "centre": [
+   2624158.416103062,
+   1089030.3691294126
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5000712845616351,
+  "in_zone80": 0.8000197017880666
+ },
+ "comes_out_between_now_and_2027": 0.02916410023576353,
+ "first_day_10_50_90": [
+  2025.0,
+  null,
+  null
+ ],
+ "loss_date": 2018.27,
+ "title": "Klein Matterhorn, April 2018",
+ "people": 1,
+ "still": 0.8,
+ "swiss": 0.6,
+ "still_there_now": 0.4367634147075364,
+ "chance_lying_open_2027": 0.07837393335564104,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.03129673815397881,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.023472553615484105,
+ "other_model_open_2027": 0.089,
+ "other_model_share_inside_our_80_zone": 0.79,
+ "other_model_peak": [
+  2625825.0,
+  1089625.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2024.8,
+  null,
+  null
+ ]
+}

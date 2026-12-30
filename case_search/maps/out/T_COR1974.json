@@ -1,0 +1,84 @@
+{
+ "case": "T_COR1974",
+ "area": "COR",
+ "method": "B1",
+ "bodies": 60000,
+ "effective": 203.6257526326753,
+ "not_seen_by_our_searches": 0.7138437780106921,
+ "not_seen_so_far": 0.4705400520474278,
+ "kind": "torn",
+ "part_of_the_loss_map_that_can_lead_there": 0.33949125,
+ "runs_that_fit_the_find": 0.0047,
+ "loss_place": [
+  2589547.172154755,
+  1090175.137068911
+ ],
+ "loss_spread": [
+  217.71106750688148,
+  171.52883851524388
+ ],
+ "now": {
+  "at_surface": 0.6466842663602753,
+  "repeat_factor": 0.45294069480831517,
+  "at_surface_and_findable": 0.6466842663602753,
+  "on_ice": 0.6335259343464885,
+  "beside_ice": 0.013158332013786847,
+  "zone50_km2": 0.5375,
+  "zone80_km2": 1.6175,
+  "peak": [
+   2589625.0,
+   1090325.0
+  ],
+  "centre": [
+   2589473.0605813735,
+   1090410.0539095083
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.654479001787793,
+  "repeat_factor": 0.4594560796189549,
+  "at_surface_and_findable": 0.654479001787793,
+  "on_ice": 0.6412997708397575,
+  "beside_ice": 0.01317923094803546,
+  "zone50_km2": 0.54,
+  "zone80_km2": 1.625,
+  "peak": [
+   2589625.0,
+   1090325.0
+  ],
+  "centre": [
+   2589475.592909129,
+   1090411.7496880495
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5003947009536541,
+  "in_zone80": 0.8000271391082593
+ },
+ "comes_out_between_now_and_2027": 0.039153916051348846,
+ "first_day_10_50_90": [
+  2016.8,
+  2024.5,
+  null
+ ],
+ "loss_date": 1975.0,
+ "title": "Glacier de Corbassiere, New Year 1975",
+ "people": 1,
+ "still": 0.85,
+ "swiss": 1.0,
+ "still_there_now": 0.7272524171191646,
+ "chance_lying_open_2027": 0.47597143600391045,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.05637289893254994,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.042279674199412455,
+ "other_model_open_2027": 0.468,
+ "other_model_share_inside_our_80_zone": 0.8,
+ "other_model_peak": [
+  2589525.0,
+  1090475.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2017.2,
+  2025.2,
+  null
+ ]
+}

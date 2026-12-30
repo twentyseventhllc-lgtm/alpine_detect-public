@@ -1,0 +1,74 @@
+{
+ "case": "T_DEB2025",
+ "area": "OGH",
+ "method": "B1",
+ "bodies": 30000,
+ "effective": 29999.988750361765,
+ "not_seen_by_our_searches": 1.0,
+ "not_seen_so_far": 0.9999893920880449,
+ "kind": "whole",
+ "now": {
+  "at_surface": 0.19939150721559806,
+  "repeat_factor": 1.0,
+  "at_surface_and_findable": 0.19939150721559806,
+  "on_ice": 0.19910211205767478,
+  "beside_ice": 0.0002893951579232913,
+  "zone50_km2": 3.5875,
+  "zone80_km2": 7.655,
+  "peak": [
+   2612475.0,
+   1097725.0
+  ],
+  "centre": [
+   2612623.9887557956,
+   1097710.3221791435
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.07695687510646707,
+  "repeat_factor": 1.0,
+  "at_surface_and_findable": 0.07695687510646707,
+  "on_ice": 0.07666747994854378,
+  "beside_ice": 0.0002893951579232913,
+  "zone50_km2": 3.4050000000000002,
+  "zone80_km2": 7.4275,
+  "peak": [
+   2612225.0,
+   1097825.0
+  ],
+  "centre": [
+   2612526.674396261,
+   1097783.559456473
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5002723213778629,
+  "in_zone80": 0.8000963361500752
+ },
+ "comes_out_between_now_and_2027": 0.20673552636559495,
+ "first_day_10_50_90": [
+  2026.8,
+  null,
+  null
+ ],
+ "loss_date": 2025.53,
+ "title": "Dent Blanche, west face, July 2025",
+ "people": 1,
+ "still": 0.9,
+ "swiss": 1.0,
+ "still_there_now": 0.8999990452788091,
+ "chance_lying_open_2027": 0.0692611141234609,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.03693926086584581,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.02770444564938436,
+ "other_model_open_2027": 0.072,
+ "other_model_share_inside_our_80_zone": 0.8,
+ "other_model_peak": [
+  2612175.0,
+  1097825.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2026.8,
+  null,
+  null
+ ]
+}

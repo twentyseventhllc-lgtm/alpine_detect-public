@@ -7,9 +7,13 @@ Branch `case-search`, made from `claude/glacier-search-finds` (78cef9a). One loc
 | 0 Audit | done, 30 Dec 2026 |
 | 1 Cases | done, 30 Dec 2026 |
 | 2 Validation | done, 30 Dec 2026: **not passed** |
-| 3 Maps | open |
+| 3 Maps | done, 30 Dec 2026 |
 | 4 Rescore | open |
 | 5 Plan 2027 | open |
+
+## Phase 3: maps
+
+14 cases in `maps/out/`, table in `maps/README.md`. Highest chance to lie open: the companion of Corbassiere (47 %). The Rottal looked best at first (62 %), but a reviewer found that the model ignores avalanche snow and rubble there; corrected to 45 % at the end of summer 2026 and 10 % in an average summer 2027.
 
 ## Phase 2: test on past finds
 

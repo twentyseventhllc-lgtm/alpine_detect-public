@@ -1,0 +1,74 @@
+{
+ "case": "T_BRE2001",
+ "area": "MAT",
+ "method": "B1",
+ "bodies": 30000,
+ "effective": 28552.88431644987,
+ "not_seen_by_our_searches": 0.9839810524742257,
+ "not_seen_so_far": 0.938245466021086,
+ "kind": "torn",
+ "now": {
+  "at_surface": 0.03416416655942292,
+  "repeat_factor": 0.6828619204849931,
+  "at_surface_and_findable": 0.03416416655942292,
+  "on_ice": 0.02769459760194383,
+  "beside_ice": 0.006469568957479096,
+  "zone50_km2": 6.715,
+  "zone80_km2": 13.6425,
+  "peak": [
+   2621475.0,
+   1087925.0
+  ],
+  "centre": [
+   2622996.108609617,
+   1088388.5422623197
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.037071740643030385,
+  "repeat_factor": 0.7077353805634379,
+  "at_surface_and_findable": 0.037071740643030385,
+  "on_ice": 0.030282425935782585,
+  "beside_ice": 0.006789314707247801,
+  "zone50_km2": 6.68,
+  "zone80_km2": 13.6725,
+  "peak": [
+   2621475.0,
+   1087925.0
+  ],
+  "centre": [
+   2622978.9887567786,
+   1088389.0775844823
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5000768514456027,
+  "in_zone80": 0.8000021536814051
+ },
+ "comes_out_between_now_and_2027": 0.005435677746067982,
+ "first_day_10_50_90": [
+  null,
+  null,
+  null
+ ],
+ "loss_date": 2001.65,
+ "title": "Breithorn, August 2001",
+ "people": 1,
+ "still": 0.9,
+ "swiss": 0.95,
+ "still_there_now": 0.846917209276891,
+ "chance_lying_open_2027": 0.03139669512843199,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.005727964509151078,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.004295973381863309,
+ "other_model_open_2027": 0.108,
+ "other_model_share_inside_our_80_zone": 0.69,
+ "other_model_peak": [
+  2622025.0,
+  1088875.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2026.2,
+  null,
+  null
+ ]
+}

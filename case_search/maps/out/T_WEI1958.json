@@ -1,0 +1,74 @@
+{
+ "case": "T_WEI1958",
+ "area": "WEI",
+ "method": "B1",
+ "bodies": 30000,
+ "effective": 21877.908199629786,
+ "not_seen_by_our_searches": 0.859033016583151,
+ "not_seen_so_far": 0.7079872582690729,
+ "kind": "torn",
+ "now": {
+  "at_surface": 0.05062879616581498,
+  "repeat_factor": 0.3482317403923301,
+  "at_surface_and_findable": 0.05062879616581498,
+  "on_ice": 0.038821784719376314,
+  "beside_ice": 0.011807011446438656,
+  "zone50_km2": 3.4725,
+  "zone80_km2": 8.8125,
+  "peak": [
+   2623675.0,
+   1106125.0
+  ],
+  "centre": [
+   2622744.5583761246,
+   1106034.939051256
+  ],
+  "middle_depth_if_in_ice": null
+ },
+ "2027": {
+  "at_surface": 0.055903223153372095,
+  "repeat_factor": 0.40972558465022535,
+  "at_surface_and_findable": 0.055903223153372095,
+  "on_ice": 0.042684229603524394,
+  "beside_ice": 0.013218993549847704,
+  "zone50_km2": 3.455,
+  "zone80_km2": 8.7575,
+  "peak": [
+   2623675.0,
+   1106125.0
+  ],
+  "centre": [
+   2622748.098309822,
+   1106040.1873563488
+  ],
+  "middle_depth_if_in_ice": null,
+  "in_zone50": 0.5000949808845722,
+  "in_zone80": 0.8000065401674501
+ },
+ "comes_out_between_now_and_2027": 0.008050992349686746,
+ "first_day_10_50_90": [
+  null,
+  null,
+  null
+ ],
+ "loss_date": 1958.55,
+ "title": "Weisshorn, Bis glacier, July 1958",
+ "people": 2,
+ "still": 0.5,
+ "swiss": 1.0,
+ "still_there_now": 0.41451553859164564,
+ "chance_lying_open_2027": 0.023172754654428987,
+ "chance_new_photo_search_of_80_zone_succeeds": 0.002447463493453531,
+ "chance_new_photo_search_of_50_zone_succeeds": 0.0018355976200901483,
+ "other_model_open_2027": 0.068,
+ "other_model_share_inside_our_80_zone": 0.8,
+ "other_model_peak": [
+  2623775.0,
+  1106175.0
+ ],
+ "other_model_first_day_10_50_90": [
+  2016.5,
+  null,
+  null
+ ]
+}
