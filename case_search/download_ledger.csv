@@ -15,3 +15,5 @@ time_utc,item,bytes,phase
 2026-12-30T12:43:52Z,grids WEI: swissALTI3D 10 m + ITS_LIVE + outlines,45156099,2
 2026-12-30T12:43:57Z,grids HUF: swissALTI3D 10 m + ITS_LIVE + outlines,90246533,2
 2026-12-30T12:44:13Z,grids PIG: swissALTI3D 10 m + ITS_LIVE + outlines,42182433,2
+2026-12-30T14:30:00Z,small windows of 12 places on older glacier flights + map backgrounds + STAC lists (bytes estimated),40000000,4
+2026-12-30T14:38:34Z,748 infrared windows of 16 m for the Trift test (bytes estimated: 1 MB each),748000000,4

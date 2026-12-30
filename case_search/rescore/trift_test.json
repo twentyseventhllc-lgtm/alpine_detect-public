@@ -1,0 +1,88 @@
+{
+ "infrared_km2": 386.4,
+ "groups_in_the_lists": 284575,
+ "strongest_groups_measured": 3290,
+ "rules": {
+  "pieces": "3 or more infrared-bright pieces within 2.6 m",
+  "size": "together 0.2 to 3 m2",
+  "colours": "pieces of clearly different colour (red/green or blue/green differ by 20 % or more)",
+  "bright": "strongest piece at least 1.5 times the infrared of the ground",
+  "alone": "no other such piece between 3.6 and 8 m",
+  "no_plants": "no plant-green infrared-bright patch",
+  "no_snow": "not on snow"
+ },
+ "passed_alone": {
+  "pieces": 3262,
+  "size": 3212,
+  "colours": 2903,
+  "bright": 3123,
+  "alone": 72,
+  "no_plants": 1864,
+  "no_snow": 2871
+ },
+ "points_of_the_real_place": 7,
+ "places_with_at_least": {
+  "3": {
+   "places": 3278,
+   "per_km2": 8.483
+  },
+  "4": {
+   "places": 3226,
+   "per_km2": 8.349
+  },
+  "5": {
+   "places": 2924,
+   "per_km2": 7.567
+  },
+  "6": {
+   "places": 1288,
+   "per_km2": 3.333
+  },
+  "7": {
+   "places": 12,
+   "per_km2": 0.031
+  }
+ },
+ "one_after_the_other": [
+  [
+   "pieces",
+   3262
+  ],
+  [
+   "size",
+   3193
+  ],
+  [
+   "colours",
+   2838
+  ],
+  [
+   "bright",
+   2772
+  ],
+  [
+   "alone",
+   33
+  ],
+  [
+   "no_plants",
+   17
+  ],
+  [
+   "no_snow",
+   12
+  ]
+ ],
+ "hidden_rule_found_by_the_reviewer": "only the 3,290 most crowded groups (sig >= 6) were measured at first",
+ "complete_count": {
+  "other_groups_that_fit_the_rules_in_the_raw_list": 748,
+  "measured_on_original_pixels": 746,
+  "passed": 52,
+  "passed_in_all": 64,
+  "real": 1,
+  "false_alarms": 63,
+  "false_per_km2_searched": 0.163,
+  "ground_km2_without_repeats": 248,
+  "false_per_km2_of_ground": 0.25
+ }
+}

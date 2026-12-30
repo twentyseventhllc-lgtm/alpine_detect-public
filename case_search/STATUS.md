@@ -8,8 +8,12 @@ Branch `case-search`, made from `claude/glacier-search-finds` (78cef9a). One loc
 | 1 Cases | done, 30 Dec 2026 |
 | 2 Validation | done, 30 Dec 2026: **not passed** |
 | 3 Maps | done, 30 Dec 2026 |
-| 4 Rescore | open |
+| 4 Rescore | done, 30 Dec 2026 |
 | 5 Plan 2027 | open |
+
+## Phase 4: new chances for the old list
+
+`rescore/README.md`. The list of 156 probably holds about 2 to 5 remains, not 6.5 (6.5 or more: 14 %). Trift rule: 63 false alarms on 386 km2 (0.16 per km2). No new spot looks like remains.
 
 ## Phase 3: maps
 
